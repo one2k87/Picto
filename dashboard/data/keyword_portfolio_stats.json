@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-24",
+ "updated": "2026-11-30",
  "shares": {
   "A": 40,
   "B": 30,
@@ -36,14 +36,14 @@
    "per_post": null
   },
   "X": {
-   "posts": 0,
+   "posts": 1,
    "mature": 0,
    "impr": 0,
    "clicks": 0,
    "per_post": null
   },
   "P": {
-   "posts": 1,
+   "posts": 2,
    "mature": 0,
    "impr": 0,
    "clicks": 0,
