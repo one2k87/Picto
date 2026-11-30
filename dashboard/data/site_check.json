@@ -1,6 +1,6 @@
 {
- "at": "2026-11-27T14:09:37",
- "n": 61,
+ "at": "2026-11-30T12:07:26",
+ "n": 62,
  "avg": 97,
  "fails": [],
  "auto_repair": true,
@@ -8,9 +8,13 @@
  "repair_fail": [],
  "defaults": [],
  "noimgv2": {
-  "n": 51,
-  "of": 61,
+  "n": 52,
+  "of": 62,
   "posts": [
+   {
+    "id": 988,
+    "title": "자동 회전 믹스컵 충전식 1년 만에 고장 나는 이유, IPX7 방수 등급"
+   },
    {
     "id": 982,
     "title": "3만 원으로 해결하는 무선물걸레청소기 배터리 수명, 교체 비용과 새 제품"
@@ -86,10 +90,6 @@
    {
     "id": 663,
     "title": "욕실 온풍기 전기요금 줄이는 법, 소비전력 1000W 미만과 타이머 활용"
-   },
-   {
-    "id": 625,
-    "title": "직수 정수기, 월 2만원대 렌탈 vs 50만원대 구매 시 필터 교체 주기"
    }
   ]
  },
@@ -98,9 +98,9 @@
   "posts": []
  },
  "link_coverage": {
-  "of": 61,
-  "matched": 44,
-  "linked": 44,
+  "of": 62,
+  "matched": 45,
+  "linked": 45,
   "unmatched": 17
  },
  "link_fill": {
@@ -306,11 +306,22 @@
     "title": "픽담 주제별 가이드"
    }
   ],
-  "of": 61
+  "of": 62
  },
  "seo": {
-  "cat_set": [],
-  "bc_added": [],
+  "cat_set": [
+   {
+    "id": 988,
+    "title": "자동 회전 믹스컵 충전식 1년 만에 고장 나는 이유, IPX7 방수 등급",
+    "cat": "가전 구매·렌탈"
+   }
+  ],
+  "bc_added": [
+   {
+    "id": 988,
+    "title": "자동 회전 믹스컵 충전식 1년 만에 고장 나는 이유, IPX7 방수 등급"
+   }
+  ],
   "title_set": [],
   "desc_set": [],
   "romaja_slug": [
@@ -330,13 +341,13 @@
  },
  "sitemap": {
   "checked": true,
-  "urls": 62,
-  "posts": 61,
+  "urls": 63,
+  "posts": 62,
   "missing_n": 0,
   "missing": [],
   "ghost_urls": [],
   "cached_suspect": false,
-  "lastmod_max": "2026-11-27T03:58:00+00:00",
-  "post_modified_max": "2026-11-27T03:58:00"
+  "lastmod_max": "2026-11-30T03:07:23+00:00",
+  "post_modified_max": "2026-11-30T03:00:04"
  }
 }
