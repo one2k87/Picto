@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30T12:07:26",
+ "at": "2026-11-30T13:21:02",
  "n": 62,
  "avg": 97,
  "fails": [],
@@ -309,19 +309,8 @@
   "of": 62
  },
  "seo": {
-  "cat_set": [
-   {
-    "id": 988,
-    "title": "자동 회전 믹스컵 충전식 1년 만에 고장 나는 이유, IPX7 방수 등급",
-    "cat": "가전 구매·렌탈"
-   }
-  ],
-  "bc_added": [
-   {
-    "id": 988,
-    "title": "자동 회전 믹스컵 충전식 1년 만에 고장 나는 이유, IPX7 방수 등급"
-   }
-  ],
+  "cat_set": [],
+  "bc_added": [],
   "title_set": [],
   "desc_set": [],
   "romaja_slug": [
@@ -348,6 +337,6 @@
   "ghost_urls": [],
   "cached_suspect": false,
   "lastmod_max": "2026-11-30T03:07:23+00:00",
-  "post_modified_max": "2026-11-30T03:00:04"
+  "post_modified_max": "2026-11-30T03:07:23"
  }
 }

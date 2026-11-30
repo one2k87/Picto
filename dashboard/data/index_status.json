@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-11-30T12:06:04",
+ "updated_at": "2026-11-30T13:19:41",
  "site": "https://pickdam.com",
- "checked": 40,
+ "checked": 42,
  "indexed": 17,
  "ghosts": [],
  "site_form": "sc-domain:pickdam.com",
@@ -9,7 +9,7 @@
  "intended": 42,
  "posts_diag": {
   "http": 200,
-  "body_head": "[{\"modified\":\"2026-11-30T12:00:04\",\"link\":\"https:\\/\\/pickdam.com\\/auto-mixing-cup-battery-waterproof\\/\"},{\"modified\":\"20"
+  "body_head": "[{\"modified\":\"2026-11-30T12:07:23\",\"link\":\"https:\\/\\/pickdam.com\\/auto-mixing-cup-battery-waterproof\\/\"},{\"modified\":\"20"
  },
  "posts_n": 62,
  "results": [
@@ -22,13 +22,13 @@
   {
    "url": "https://pickdam.com/auto-mixing-cup-battery-waterproof/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
    "url": "https://pickdam.com/vacuum-replacement-criteria/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -40,7 +40,7 @@
   {
    "url": "https://pickdam.com/trend-auto-dispenser/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -64,19 +64,19 @@
   {
    "url": "https://pickdam.com/trend-cutting-board-scissors/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
    "url": "https://pickdam.com/trend-auto-mix-cup/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
    "url": "https://pickdam.com/mini-dishwasher-3pin-comparison/",
-   "verdict": "ERROR",
-   "state": "<HttpError 500 when requesting https://searchconsole.googleapis.com/v1/urlInspection/index:inspect?a",
+   "verdict": "NEUTRAL",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -93,8 +93,8 @@
   },
   {
    "url": "https://pickdam.com/weekly-trend-20261123/",
-   "verdict": "ERROR",
-   "state": "<HttpError 500 when requesting https://searchconsole.googleapis.com/v1/urlInspection/index:inspect?a",
+   "verdict": "NEUTRAL",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -112,7 +112,7 @@
   {
    "url": "https://pickdam.com/trend-carbon-mat/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -130,7 +130,7 @@
   {
    "url": "https://pickdam.com/trend-folding-measuring-spoon-top3/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -166,7 +166,7 @@
   {
    "url": "https://pickdam.com/bathroom-mini-heater-tips/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -214,7 +214,7 @@
   {
    "url": "https://pickdam.com/one-room-single-electric-blanket-emf-washable/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
