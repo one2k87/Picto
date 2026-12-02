@@ -214,7 +214,8 @@
       "category": "생활·주방",
       "intent": "revenue",
       "date": "2026-09-07",
-      "series_id": ""
+      "series_id": "",
+      "last_refreshed": "2026-12-03"
     },
     {
       "title": "음식물처리기 보상 판매, 렌탈 약정 18개월 미만이라면 위약금 30% 발생, 설치 전 배수관 규격 40mm 재야 하는 이유",
@@ -918,6 +919,19 @@
       "category": "생활·주방",
       "intent": "evergreen",
       "date": "2026-11-30",
+      "series_id": ""
+    },
+    {
+      "title": "자동 디스펜서 손세정기 배터리 방전 주기와 노즐 막힘 해결을 위한 4가지 관리법",
+      "slug": "auto-dispenser-cleaning-battery",
+      "url": "https://pickdam.com/auto-dispenser-cleaning-battery/",
+      "post_id": 996,
+      "status": "게시됨",
+      "kind": "long",
+      "keyword": "자동 디스펜서 손세정기 건전지 교체 주기와 내부 물때 청소하는 방법",
+      "category": "생활·주방",
+      "intent": "evergreen",
+      "date": "2026-12-03",
       "series_id": ""
     }
   ],

@@ -1,16 +1,20 @@
 {
- "at": "2026-11-30T13:21:02",
- "n": 62,
- "avg": 97,
+ "at": "2026-12-03T02:16:24",
+ "n": 63,
+ "avg": 98,
  "fails": [],
  "auto_repair": true,
  "repaired": [],
  "repair_fail": [],
  "defaults": [],
  "noimgv2": {
-  "n": 52,
-  "of": 62,
+  "n": 53,
+  "of": 63,
   "posts": [
+   {
+    "id": 996,
+    "title": "자동 디스펜서 손세정기 배터리 방전 주기와 노즐 막힘 해결을 위한 4가지"
+   },
    {
     "id": 988,
     "title": "자동 회전 믹스컵 충전식 1년 만에 고장 나는 이유, IPX7 방수 등급"
@@ -86,10 +90,6 @@
    {
     "id": 697,
     "title": "비데 분기밸브 누수가 걱정된다면, 2026년 10월 재질과 연결 규격 확"
-   },
-   {
-    "id": 663,
-    "title": "욕실 온풍기 전기요금 줄이는 법, 소비전력 1000W 미만과 타이머 활용"
    }
   ]
  },
@@ -98,9 +98,9 @@
   "posts": []
  },
  "link_coverage": {
-  "of": 62,
-  "matched": 45,
-  "linked": 45,
+  "of": 63,
+  "matched": 46,
+  "linked": 46,
   "unmatched": 17
  },
  "link_fill": {
@@ -306,11 +306,22 @@
     "title": "픽담 주제별 가이드"
    }
   ],
-  "of": 62
+  "of": 63
  },
  "seo": {
-  "cat_set": [],
-  "bc_added": [],
+  "cat_set": [
+   {
+    "id": 996,
+    "title": "자동 디스펜서 손세정기 배터리 방전 주기와 노즐 막힘 해결을 위한 4가지",
+    "cat": "가전 구매·렌탈"
+   }
+  ],
+  "bc_added": [
+   {
+    "id": 996,
+    "title": "자동 디스펜서 손세정기 배터리 방전 주기와 노즐 막힘 해결을 위한 4가지"
+   }
+  ],
   "title_set": [],
   "desc_set": [],
   "romaja_slug": [
@@ -330,13 +341,13 @@
  },
  "sitemap": {
   "checked": true,
-  "urls": 63,
-  "posts": 62,
+  "urls": 64,
+  "posts": 63,
   "missing_n": 0,
   "missing": [],
   "ghost_urls": [],
   "cached_suspect": false,
-  "lastmod_max": "2026-11-30T03:07:23+00:00",
-  "post_modified_max": "2026-11-30T03:07:23"
+  "lastmod_max": "2026-12-02T17:16:21+00:00",
+  "post_modified_max": "2026-12-02T17:09:13"
  }
 }
