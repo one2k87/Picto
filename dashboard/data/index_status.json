@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T02:15:22",
+ "updated_at": "2026-12-03T03:20:19",
  "site": "https://pickdam.com",
  "checked": 43,
  "indexed": 17,
@@ -9,7 +9,7 @@
  "intended": 43,
  "posts_diag": {
   "http": 200,
-  "body_head": "[{\"modified\":\"2026-12-03T02:09:13\",\"link\":\"https:\\/\\/pickdam.com\\/kitchen-ventilation-rental-vs-buy-2026-september\\/\"},{"
+  "body_head": "[{\"modified\":\"2026-12-03T02:16:21\",\"link\":\"https:\\/\\/pickdam.com\\/auto-dispenser-cleaning-battery\\/\"},{\"modified\":\"2026-"
  },
  "posts_n": 63,
  "results": [
@@ -20,21 +20,21 @@
    "lastCrawl": "2026-12-01"
   },
   {
-   "url": "https://pickdam.com/kitchen-ventilation-rental-vs-buy-2026-september/",
-   "verdict": "PASS",
-   "state": "Submitted and indexed",
-   "lastCrawl": "2026-11-30"
-  },
-  {
    "url": "https://pickdam.com/auto-dispenser-cleaning-battery/",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
+   "url": "https://pickdam.com/kitchen-ventilation-rental-vs-buy-2026-september/",
+   "verdict": "PASS",
+   "state": "Submitted and indexed",
+   "lastCrawl": "2026-11-30"
+  },
+  {
    "url": "https://pickdam.com/trend-auto-mix-cup-top3/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
@@ -76,7 +76,7 @@
   {
    "url": "https://pickdam.com/weekly-trend-20261117/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
@@ -118,7 +118,7 @@
   {
    "url": "https://pickdam.com/weekly-trend-20261123/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -136,7 +136,7 @@
   {
    "url": "https://pickdam.com/trend-carbon-mat/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
@@ -148,13 +148,13 @@
   {
    "url": "https://pickdam.com/trend-carbon-mat-top3/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
    "url": "https://pickdam.com/trend-folding-measuring-spoon-top3/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
@@ -172,7 +172,7 @@
   {
    "url": "https://pickdam.com/window-insulation-bubble-wrap-4mm-8mm/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -220,13 +220,13 @@
   {
    "url": "https://pickdam.com/studio-single-electric-blanket-carbon-mat/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
    "url": "https://pickdam.com/one-room-single-electric-blanket-emf-washable/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
@@ -244,7 +244,7 @@
   {
    "url": "https://pickdam.com/direct-water-purifier-cost-comparison/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
