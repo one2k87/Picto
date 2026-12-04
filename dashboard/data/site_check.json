@@ -1,6 +1,6 @@
 {
- "at": "2026-12-03T03:21:15",
- "n": 63,
+ "at": "2026-12-04T19:59:36",
+ "n": 64,
  "avg": 98,
  "fails": [],
  "auto_repair": true,
@@ -8,9 +8,13 @@
  "repair_fail": [],
  "defaults": [],
  "noimgv2": {
-  "n": 53,
-  "of": 63,
+  "n": 54,
+  "of": 64,
   "posts": [
+   {
+    "id": 1005,
+    "title": "주방 서랍 속 굴러다니는 계량스푼, 일반형 링 세트 대신 15mm 납작한"
+   },
    {
     "id": 996,
     "title": "자동 디스펜서 손세정기 배터리 방전 주기와 노즐 막힘 해결을 위한 4가지"
@@ -86,10 +90,6 @@
    {
     "id": 705,
     "title": "차량용 공기청정기 필터, 3개월 교체 놓치면 실내 미세먼지 2배 폭증하는"
-   },
-   {
-    "id": 697,
-    "title": "비데 분기밸브 누수가 걱정된다면, 2026년 10월 재질과 연결 규격 확"
    }
   ]
  },
@@ -98,9 +98,9 @@
   "posts": []
  },
  "link_coverage": {
-  "of": 63,
-  "matched": 46,
-  "linked": 46,
+  "of": 64,
+  "matched": 47,
+  "linked": 47,
   "unmatched": 17
  },
  "link_fill": {
@@ -306,11 +306,22 @@
     "title": "픽담 주제별 가이드"
    }
   ],
-  "of": 63
+  "of": 64
  },
  "seo": {
-  "cat_set": [],
-  "bc_added": [],
+  "cat_set": [
+   {
+    "id": 1005,
+    "title": "주방 서랍 속 굴러다니는 계량스푼, 일반형 링 세트 대신 15mm 납작한",
+    "cat": "가전 구매·렌탈"
+   }
+  ],
+  "bc_added": [
+   {
+    "id": 1005,
+    "title": "주방 서랍 속 굴러다니는 계량스푼, 일반형 링 세트 대신 15mm 납작한"
+   }
+  ],
   "title_set": [],
   "desc_set": [],
   "romaja_slug": [
@@ -330,13 +341,13 @@
  },
  "sitemap": {
   "checked": true,
-  "urls": 64,
-  "posts": 63,
+  "urls": 65,
+  "posts": 64,
   "missing_n": 0,
   "missing": [],
   "ghost_urls": [],
   "cached_suspect": false,
-  "lastmod_max": "2026-12-02T17:16:21+00:00",
-  "post_modified_max": "2026-12-02T17:16:21"
+  "lastmod_max": "2026-12-04T10:59:33+00:00",
+  "post_modified_max": "2026-12-04T10:52:30"
  }
 }

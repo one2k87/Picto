@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T02:09:16",
+  "generated_at": "2026-12-04T19:52:38",
   "categories": [
     "생활·주방"
   ],
@@ -7,59 +7,55 @@
   "per_category": {
     "생활·주방": 1
   },
-  "total_all": 71,
+  "total_all": 72,
   "articles": [
     {
-      "keyword": "자동 디스펜서 손세정기 건전지 교체 주기와 내부 물때 청소하는 방법",
+      "keyword": "접이식 계량스푼 평면형 3-in-1, 베이킹할 때 부피 줄이고 수납 공간 아끼려면 일반형보다 좋은 이유",
       "kind": "long",
       "lang": "ko",
       "category": "생활·주방",
-      "title": "자동 디스펜서 손세정기 배터리 방전 주기와 노즐 막힘 해결을 위한 4가지 관리법",
-      "meta": "자동 디스펜서 손세정기 건전지 교체 주기는 보통 3~6개월이며, 내부 물때 청소는 1~2개월마다 따뜻한 물로 세척해야 고장을 막을 수 있습니다.",
-      "slug": "auto-dispenser-cleaning-battery",
-      "seo_title": "자동 디스펜서 손세정기 청소 방법과 건전지 교체",
-      "focus_keyword": "자동 디스펜서 손세정기 건전지 교체 주기와 내부 물때 청소하는 방법",
+      "title": "주방 서랍 속 굴러다니는 계량스푼, 일반형 링 세트 대신 15mm 납작한 3-in-1 접이식으로 바꿔야 하는 이유",
+      "meta": "베이킹할 때 부피를 줄이고 서랍 수납 공간을 아끼려면 일반형보다 접이식 계량스푼 평면형 3-in-1 제품이 훨씬 유리합니다. 2026년 기준 3가지 유형별 차이를 비교합니다.",
+      "slug": "foldable-measuring-spoon-3in1",
+      "seo_title": "접이식 계량스푼 3-in-1 수납 비교",
+      "focus_keyword": "접이식 계량스푼 평면형 3-in-1, 베이킹할 때 부피 줄이고 수납 공간 아끼려면 일반형보다 좋은 이유",
       "tags": [
-        "자동디스펜서",
-        "손세정기",
-        "건전지교체주기",
-        "물때청소",
-        "욕실용품관리"
+        "접이식계량스푼",
+        "베이킹도구",
+        "주방수납",
+        "3in1계량스푼",
+        "계량스푼비교"
       ],
       "faqs": [
         {
-          "q": "건전지를 바꿨는데도 작동하지 않아요",
-          "a": "배터리 접촉 부위에 하얗게 낀 백화 현상이나 누액이 없는지 먼저 확인해야 합니다. 전압이 낮아진 충전지를 혼용하면 보드가 타버릴 수 있으니 새 알카라인 건전지로 전부 교체해 보세요."
+          "q": "접이식 힌지 부분이 자주 부러지지는 않나요?",
+          "a": "2026년 제조사 공식 스펙 기준으로 고강도 PP 및 실리콘 소재를 적용해 1,000회 이상 접고 펴도 버티도록 설계되었습니다. 다만 무리하게 꺾으면 마모될 수 있으니 주의가 필요합니다."
         },
         {
-          "q": "물때 청소는 어떻게 해야 가장 안전한가요?",
-          "a": "본체를 통째로 물에 담그면 방수 등급 IPX4 이하 제품은 내부로 물이 들어가 합선됩니다. 물탱크만 분리해서 미온수로 헹구고 노즐 구멍은 얇은 바늘로 뚫어주세요."
-        },
-        {
-          "q": "거품이 아니라 물처럼 묽게 나와요",
-          "a": "액체 비누와 물의 비율이 맞지 않거나 센서 노즐에 이물질이 낀 경우입니다. 전용 거품형 비누를 사용하거나 물 비율을 낮추면 정상적으로 작동합니다."
+          "q": "평면형 디자인이 액체 계량에도 편리한가요?",
+          "a": "바닥이 평평해 가루류를 깎아내기엔 최적이지만, 점도가 높은 액체를 담을 때는 일반 둥근 스푼보다 표면 장력 차이가 있을 수 있습니다. 용도에 맞게 눈금을 확인하고 사용하는 편이 안전합니다."
         }
       ],
       "kokpick": {
-        "price_band": "1만~4만 원대",
+        "price_band": "8,000~15,000원대",
         "condition_branch": [
-          "건전지형은 욕실 습기로 인해 3개월마다 단자 부식을 점검해야 합니다",
-          "충전식 모델은 완전 방전을 피해야 수명이 1년 이상 늘어납니다"
+          "서랍 공간이 좁다면 평면형 3-in-1이 유리합니다",
+          "가성비를 중시한다면 일반 링 세트가 나을 수 있습니다"
         ],
-        "size_install": "세면대 옆 폭 10cm 공간 필요",
+        "size_install": "접었을 때 두께 약 12~15mm 확보 필요",
         "maintenance": {
-          "cycle": "3~6개월",
-          "cost_per_year": "5000원",
+          "cycle": "6개월~1년 주기 결합부 마모 점검",
+          "cost_per_year": "소모품 교체 비용 1만 원 내외",
           "consumable_url": ""
         },
         "cautions": [
-          "본체를 물에 담그면 내부 기판이 부식됩니다",
-          "알코올이나 강한 락스 세정제는 플라스틱 변형을 유발합니다"
+          "힌지 홈에 밀가루 찌꺼기가 굳지 않도록 세척 후 완전히 건조해야 합니다",
+          "화기 근처에 두면 플라스틱 변형이 올 수 있습니다"
         ],
         "alt_uses": [],
         "alt_uses_source": ""
       },
-      "html": "<p data-cp-notice=\"top\" style=\"margin:0 0 14px;padding:9px 12px;border-left:3px solid #ff6b35;background:#fff6f2;color:#5b5563;font-size:13px;line-height:1.6\">이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>\n<p class=\"hook\" style=\"font-size:17px;font-weight:600\">욕실 세면대에 둔 자동 디스펜서 손세정기에서 센서는 빨간 불만 깜빡이고 거품이 전혀 나오지 않는 상황을 겪고 계신가요?</p>\n<p class=\"byline\" style=\"font-size:12px;color:#98a2b3;margin:2px 0 12px\">✍️ 편집부 · 최종 업데이트 2026년 12월 3일</p>\n<p class=\"ai-notice\" style=\"margin:2px 0 12px;padding:8px 12px;border-left:3px solid #98a2b3;background:#f6f7f9;color:#667085;font-size:12px;line-height:1.6\">⚠️ 본 콘텐츠(텍스트·이미지)는 생성형 AI를 통해 작성되었습니다. 정확성을 위해 검증 과정을 거치지만, 실제 적용 전 공식 출처로 최종 확인하시길 권합니다.</p>\n<nav class=\"toc\" aria-label=\"목차\"><strong>목차</strong><ul><li style=\"margin-left:0px\"><a href=\"#sec-1\">건전지 교체 주기와 방전 신호</a></li><li style=\"margin-left:0px\"><a href=\"#sec-2\">내부 물때 청소와 노즐 막힘 해결</a></li><li style=\"margin-left:0px\"><a href=\"#sec-3\">상황별 관리 방식과 흔한 실수</a></li><li style=\"margin-left:0px\"><a href=\"#sec-4\">제품 수명을 늘리는 마지막 점검</a></li></ul></nav><div class=\"tldr\" style=\"margin:14px 0;padding:14px 16px;background:#f2f0ff;border-radius:12px;border:1px solid #e6e2ff\"><strong>📌 핵심 요약</strong><ul style=\"margin:6px 0 0;padding-left:18px;line-height:1.6\"><li>건전지 교체 주기는 하루 10회 사용 기준 보통 3~6개월입니다.</li><li>내부 물때 청소는 석회와 굳은 비누 찌꺼기를 막기 위해 1~2개월마다 필요합니다.</li><li>알칼리성 세제를 쓰면 고무 링이 부식될 수 있어 미온수 세척이 안전합니다.</li></ul></div>\n\n<p>욕실이나 주방에서 흔히 쓰는 자동 디스펜서 손세정기는 일상 속 편리함을 주는 가전이지만, 내부 구조적 특성상 주기적인 관리와 점검이 필수적입니다. 기기가 갑자기 작동을 멈추거나 거품 대신 물만 뿜어져 나온다면 전력 공급 상태와 내부 노즐의 이물질 여부를 우선적으로 의심해야 합니다. 시중에서 판매되는 보급형 모델의 가격대는 보통 1만 5천 원에서 4만 원 선으로 형성되어 있으며, 올바른 유지보수를 거치면 평균 수명을 2년 이상 연장할 수 있습니다. 반면 관리를 소홀히 하면 3개월도 채 되지 않아 내부 펌프 모터가 타버리거나 배터리 터미널에 누액이 흘러내려 영구 고장으로 이어지기 쉽습니다. 따라서 기기의 수명을 지키기 위해서는 배터리 특성 이해와 더불어 정확한 세척 주기를 지키는 것이 중요합니다.</p>\n\n<!--picklink--><p class=\"coupang-notice\" style=\"font-size:12px;color:#98a2b3;margin:10px 0 4px;padding:8px 12px;background:#fafbfc;border-left:3px solid #ff5a5f\">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p><div class=\"pick-product\" style=\"margin:22px 0;padding:14px 16px;border:1px solid #e5e7eb;border-radius:12px;background:#fafbfc\"><div style=\"font-size:12px;color:#98a2b3;margin-bottom:4px\">이 글에서 다룬 제품</div><div style=\"font-weight:700;font-size:15px;margin-bottom:2px\">자동 디스펜서 (손 대면 나오는 세정기)</div><div style=\"font-size:13px;color:#667085;margin-bottom:8px\">1~3만</div><a href=\"https://link.coupang.com/a/iKa0oIbDa0?subid=auto_dispenser_cleaning_battery\" target=\"_blank\" rel=\"sponsored nofollow noopener\" style=\"display:inline-block;padding:9px 16px;border-radius:9px;background:#2e9e6b;color:#fff;font-size:14px;font-weight:600;text-decoration:none\">쿠팡에서 가격 확인</a><div style=\"font-size:12px;color:#98a2b3;margin-top:8px\">🚀 로켓배송</div></div><!--/picklink--><h2 id=\"sec-1\">건전지 교체 주기와 방전 신호</h2>\n<figure style=\"margin:22px 0;text-align:center\"><img src=\"https://pickdam.com/wp-content/uploads/2026/12/img_1796231073498_3.jpg\" alt=\"자동 디스펜서 손세정기 건전지 교체 주기와 내부 물때 청소하는 방법 — 집에서 실제로 쓰는 생활 장면\" loading=\"lazy\" style=\"max-width:100%;height:auto;border-radius:10px\"><figcaption style=\"font-size:13px;color:#98a2b3;margin-top:6px\">자동 디스펜서 손세정기 건전지 교체 주기와 내부 물때 청소하는 방법 — 집에서 실제로 쓰는 생활 장면 — 특정 제품의 사진이 아니라, 이해를 돕기 위해 AI로 그린 그림입니다</figcaption></figure>\n<p>센서 부위에 손을 갖다 대었을 때 녹색 작동 불빛 대신 경고를 의미하는 빨간 불만 반복해서 깜빡인다면 이는 내부 배터리 전압이 4.5V 이하로 떨어진 방전 신호입니다. 시중의 많은 제품이 채택하는 AA 또는 AAA 알카라인 건전지 규격 기준, 4인 가족이 하루에 약 10회에서 15회 가량 빈번하게 사용한다면 통상 3개월에서 6개월 사이에 출력이 급격히 저하됩니다. 이때 잔량이 남은 건전지와 완전히 소모된 새 건전지를 섞어서 장착하면 전압 불균형으로 인해 내부 기판에 과전류가 흘러 누액이 발생하므로 반드시 동일한 브랜드의 새 제품으로 전체 교체해야 합니다. 만약 재충전이 가능한 니켈-수소 충전지를 사용한다면 초기 전압이 1.2V로 알카라인의 1.5V보다 낮아 기기가 오작동할 확률이 높으므로 권장하지 않습니다. <figure style=\"margin:22px 0;text-align:center\"><img src=\"https://pickdam.com/wp-content/uploads/2026/12/img_1796231040699_1.jpg\" alt=\"욕실 세면대 위 화이트 색상 자동 디스펜서 손세정기 본체 클로즈업\" loading=\"lazy\" style=\"max-width:100%;height:auto;border-radius:10px\"><figcaption style=\"font-size:13px;color:#98a2b3;margin-top:6px\">욕실 세면대 위 화이트 색상 자동 디스펜서 손세정기 본체 클로즈업 — 특정 제품의 사진이 아니라, 이해를 돕기 위해 AI로 그린 그림입니다</figcaption></figure></p>\n<p>배터리 교체 시기를 놓치고 방치할 경우, 내부 스프링 단자에 하얀색 가루 형태의 백화 현상이 일어나며 단선으로 이어질 수 있습니다. 이를 방지하기 위해서는 1개월에 한 번씩 건전지 커버를 열어 내부 결로 현상이나 습기가 차 있는지 확인하는 습관이 필요합니다.</p>\n\n<h2 id=\"sec-2\">내부 물때 청소와 노즐 막힘 해결</h2>\n<p>액체 비누나 젤 타입의 세정액이 오랜 시간 공기와 접촉하여 마르게 되면 노즐 입구와 내부 실리콘 튜브에 하얀 결정 형태의 굳은 찌꺼기가 쌓이게 됩니다. 이로 인해 모터는 정상적으로 구동되더라도 펌프 내부 압력이 분산되어 거품이 외부로 토출되지 못하는 현상이 빈번하게 발생합니다. 이러한 문제를 해결하기 위해서는 1개월에서 2개월 주기로 액체 비누 통을 완전히 분리한 뒤, 약 40도 안팎의 미온수를 채워 연속으로 5회 이상 작동시켜 내부 튜브에 낀 잔여물을 강제로 배출해야 합니다.</p>\n<p>간혹 강력한 세척을 위해 락스나 고농도 에탄올 소독액을 투입하는 경우가 있는데, 이는 내부 펌프의 실리콘 가스켓과 고무 링을 부식시켜 치명적인 누수 원인이 되므로 절대 피해야 합니다. 만약 노즐 구멍 자체가 완전히 막혀 미온수 분사가 불가능하다면, 0.5mm 이하의 얇은 스테인리스 바늘이나 클립을 이용하여 노즐 끝부분에 낀 이물질을 물리적으로 조심스럽게 뚫어주어야 합니다. 세척 작업 직후에는 기기 외부에 묻은 물기를 마른 수건으로 깨끗이 닦아내야 전기 장치로의 수분 유입을 막을 수 있습니다.</p>\n\n<div class=\"ad-slot\"></div>\n\n<h2 id=\"sec-3\">상황별 관리 방식과 흔한 실수</h2>\n<p>설치 장소의 환경적 특성에 따라 기기를 유지보수하는 방식도 완전히 달라져야 합니다. 샤워실과 인접해 상시 습도가 80%를 웃도는 욕실 환경이라면 배터리 수납부의 고무 파킹 실링이 밀착되어 있는지 매달 점검해야 습기 침투로 인한 메인보드 쇼트를 막을 수 있습니다. 반대로 통풍이 잘되는 건조한 주방 싱크대 위에 비치했다면 세정액 속 계면활성제가 빠르게 증발하여 노즐 막힘 속도가 욕실보다 약 1.5배 빨라지므로 주 1회 노즐 끝을 젖은 거울 닦이 등으로 닦아주어야 합니다.</p>\n<p>세정액을 보충할 때 저렴한 리필 원액을 그대로 채우거나 반대로 물을 과도하게 희석하는 실수를 저지르기 쉽습니다. 일반 액체 비누 원액을 희석 없이 주입하면 점성이 너무 높아 15초 이상 펌프 모터에 과부하가 걸려 내부 기어가 마모됩니다. 반대로 권장 비율인 비누와 물을 1대 3 비율로 섞지 않고 물을 지나치게 많이 넣으면 거품 밀도가 무너져 액체 상태로 흘러내리게 됩니다. 따라서 제조사에서 권장하는 전용 거품형 세정액을 사용하거나 점도가 낮은 제품을 구매해 정량의 물과 혼합하는 것이 필수적입니다. <figure style=\"margin:22px 0;text-align:center\"><img src=\"https://pickdam.com/wp-content/uploads/2026/12/img_1796231058594_2.jpg\" alt=\"세면대 옆에서 손을 대어 거품이 나오는 자동 디스펜서 손세정기 사용 장면\" loading=\"lazy\" style=\"max-width:100%;height:auto;border-radius:10px\"><figcaption style=\"font-size:13px;color:#98a2b3;margin-top:6px\">세면대 옆에서 손을 대어 거품이 나오는 자동 디스펜서 손세정기 사용 장면 — 특정 제품의 사진이 아니라, 이해를 돕기 위해 AI로 그린 그림입니다</figcaption></figure></p>\n\n<h2 id=\"sec-4\">제품 수명을 늘리는 마지막 점검</h2>\n<p>기기 외관을 세척할 때 철수세미나 거친 연마 패드를 사용하면 플라스틱 외관 표면에 미세한 긁힘이 생기며, 그 틈새로 세균과 물때가 번식하는 악순환이 발생합니다. 표면 오염을 제거할 때는 반드시 부드러운 극세사 타올에 소량의 중성세제를 묻혀 닦아내는 것이 안전합니다. 적외선 센서 창 표면에 비누 거품이나 물방울 자국이 말라붙어 빛을 차단하면 센서가 오작동하여 손을 인식하지 못하므로, 정기적으로 면봉을 이용해 센서 렌즈 주변을 마른 상태로 유지해야 합니다.</p>\n<p>만약 장기간 집을 비우거나 여행을 떠날 예정이라면 배터리를 완전히 분리하고 내부에 남은 세정액을 모두 비워낸 뒤 건조시켜 보관해야 합니다. 내부 잔류 용액이 고여 있으면 튜브 내부에서 세균이 증식해 악취를 유발할 뿐만 아니라 고무 성분이 변성되어 재사용이 불가능해집니다. 오늘 당장 화장실에 있는 디스펜서의 센서 창과 배터리 커버 상태를 점검하여 불필요한 기기 교체 비용을 예방해 보세요.</p>\n\n<div class=\"ad-slot\"></div>\n\n<h2>자주 묻는 질문</h2>\n<h3>건전지를 바꿨는데도 작동하지 않아요</h3>\n<p>배터리 접촉 부위에 하얗게 낀 백화 현상이나 누액이 없는지 먼저 확인해야 합니다. 전압이 낮아진 충전지를 혼용하면 보드가 타버릴 수 있으니 새 알카라인 건전지로 전부 교체해 보세요.</p>\n<h3>물때 청소는 어떻게 해야 가장 안전한가요?</h3>\n<p>본체를 통째로 물에 담그면 방수 등급 IPX4 이하 제품은 내부로 물이 들어가 합선됩니다. 물탱크만 분리해서 미온수로 헹구고 노즐 구멍은 얇은 바늘로 뚫어주세요.</p>\n<h3>거품이 아니라 물처럼 묽게 나와요</h3>\n<p>액체 비누와 물의 비율이 맞지 않거나 센서 노즐에 이물질이 낀 경우입니다. 전용 거품형 비누를 사용하거나 물 비율을 낮추면 정상적으로 작동합니다.</p>\n\n<p class=\"verified\" style=\"margin-top:14px;padding:9px 12px;border-left:3px solid #cfc6e8;background:#faf9fe;color:#6b6386;font-size:12px;line-height:1.6\">🔎 2026년 12월 3일 기준으로 내용을 확인했습니다.</p>\n<p class=\"freshness\" style=\"margin-top:16px;padding:10px 14px;border-left:3px solid #7c5cff;background:#f6f4ff;color:#5b53a8;font-size:13px;line-height:1.6\">🗓️ <b>기준: 2026년 12월</b> · 정책·요금은 수시로 변경됩니다. 진행 전 공식 출처로 최신값을 꼭 확인하세요.</p>\n<p class=\"disclaimer\" style=\"margin-top:22px;padding:12px 14px;border-left:3px solid #d8dbe0;background:#fafbfc;color:#6b7280;font-size:13px;line-height:1.6\">ℹ️ 정보 제공을 목적으로 작성했습니다. 실제 적용 시 최신 내용을 한 번 더 확인하세요.</p>\n\n<h2>함께 보면 좋은 글</h2>\n<ul class=\"related\"><li><a href=\"https://pickdam.com/auto-mixing-cup-battery-waterproof/\">자동 회전 믹스컵 충전식 1년 만에 고장 나는 이유, IPX7 방수 등급과 300회 충전 수명 관리법</a></li><li><a href=\"https://pickdam.com/vacuum-replacement-criteria/\">3만 원으로 해결하는 무선물걸레청소기 배터리 수명, 교체 비용과 새 제품 고르는 기준</a></li><li><a href=\"https://pickdam.com/manual-bidet-vs-installed-bidet-cost/\">무전원 비데 vs 방문설치 렌탈, 연간 유지비 12만 원 아끼려면 수압 0.7kgf부터 확인해야 하는 이유</a></li></ul>\n\n<script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"BlogPosting\", \"headline\": \"자동 디스펜서 손세정기 배터리 방전 주기와 노즐 막힘 해결을 위한 4가지 관리법\", \"description\": \"자동 디스펜서 손세정기 건전지 교체 주기는 보통 3~6개월이며, 내부 물때 청소는 1~2개월마다 따뜻한 물로 세척해야 고장을 막을 수 있습니다.\", \"inLanguage\": \"ko\", \"datePublished\": \"2026-12-03\", \"dateModified\": \"2026-12-03\", \"author\": {\"@type\": \"Organization\", \"name\": \"편집부\"}, \"mainEntityOfPage\": {\"@type\": \"WebPage\"}}</script>\n<script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"건전지를 바꿨는데도 작동하지 않아요\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"배터리 접촉 부위에 하얗게 낀 백화 현상이나 누액이 없는지 먼저 확인해야 합니다. 전압이 낮아진 충전지를 혼용하면 보드가 타버릴 수 있으니 새 알카라인 건전지로 전부 교체해 보세요.\"}}, {\"@type\": \"Question\", \"name\": \"물때 청소는 어떻게 해야 가장 안전한가요?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"본체를 통째로 물에 담그면 방수 등급 IPX4 이하 제품은 내부로 물이 들어가 합선됩니다. 물탱크만 분리해서 미온수로 헹구고 노즐 구멍은 얇은 바늘로 뚫어주세요.\"}}, {\"@type\": \"Question\", \"name\": \"거품이 아니라 물처럼 묽게 나와요\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"액체 비누와 물의 비율이 맞지 않거나 센서 노즐에 이물질이 낀 경우입니다. 전용 거품형 비누를 사용하거나 물 비율을 낮추면 정상적으로 작동합니다.\"}}]}</script>\n\n<!--KOKPICK\n{\n  \"product\": \"자동 디스펜서 (손 대면 나오는 세정기)\",\n  \"price_band\": \"1~3만\",\n  \"condition_branch\": [\n    \"건전지형은 욕실 습기로 인해 3개월마다 단자 부식을 점검해야 합니다\",\n    \"충전식 모델은 완전 방전을 피해야 수명이 1년 이상 늘어납니다\"\n  ],\n  \"size_install\": \"세면대 옆 폭 10cm 공간 필요\",\n  \"maintenance\": {\n    \"cycle\": \"3~6개월\",\n    \"cost_per_year\": \"5000원\",\n    \"consumable_url\": \"\"\n  },\n  \"cautions\": [\n    \"본체를 물에 담그면 내부 기판이 부식됩니다\",\n    \"알코올이나 강한 락스 세정제는 플라스틱 변형을 유발합니다\"\n  ],\n  \"alt_uses\": [],\n  \"alt_uses_source\": \"\",\n  \"coupang_url\": \"https://link.coupang.com/a/iKa0oIbDa0?subid=auto_dispenser_cleaning_battery\"\n}\nKOKPICK-->\n",
+      "html": "<p data-cp-notice=\"top\" style=\"margin:0 0 14px;padding:9px 12px;border-left:3px solid #ff6b35;background:#fff6f2;color:#5b5563;font-size:13px;line-height:1.6\">이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p><p class=\"hook\" style=\"font-size:17px;font-weight:600\">서랍을 열 때마다 이리저리 굴러다니는 계량스푼 때문에 공간 낭비하고 계신가요?</p><p class=\"byline\" style=\"font-size:12px;color:#98a2b3;margin:2px 0 12px\">✍️ 편집부 · 최종 업데이트 2026년 12월 4일</p><p class=\"ai-notice\" style=\"margin:2px 0 12px;padding:8px 12px;border-left:3px solid #98a2b3;background:#f6f7f9;color:#667085;font-size:12px;line-height:1.6\">⚠️ 본 콘텐츠(텍스트·이미지)는 생성형 AI를 통해 작성되었습니다. 정확성을 위해 검증 과정을 거치지만, 실제 적용 전 공식 출처로 최종 확인하시길 권합니다.</p><nav class=\"toc\" aria-label=\"목차\"><strong>목차</strong><ul><li style=\"margin-left:0px\"><a href=\"#sec-1\">일반형과 3-in-1 접이식 제품의 구조적 차이</a></li><li style=\"margin-left:0px\"><a href=\"#sec-2\">공간 절약과 계량 정확도를 높이는 조건 분기</a></li><li style=\"margin-left:0px\"><a href=\"#sec-3\">사용 중 흔히 겪는 실수와 관리 주의점</a></li><li style=\"margin-left:0px\"><a href=\"#sec-4\">소재 내구성과 교체 주기 확인하기</a></li><li style=\"margin-left:0px\"><a href=\"#sec-5\">마무리하며 기억해야 할 점</a></li></ul></nav><p>베이킹할 때 부피를 줄이고 좁은 서랍 수납 공간을 아끼려면 낱개로 굴러다니는 일반형 대신 접이식 계량스푼 평면형 3-in-1 제품을 고르는 것이 훨씬 유리합니다. 주방 서랍 한켠을 차지하던 여러 개의 스푼을 하나로 포개어 두께를 대폭 줄일 수 있기 때문입니다. 일반적으로 주방 수납장의 폭은 제한되어 있으며, 특히 좁은 양념 서랍이나 도구 서랍을 사용할 때 도구의 부피는 매우 중요한 요소로 작용합니다. 수십 년 동안 주방에서 사랑받아 온 링 타입의 세트는 보관 시 서로 엉키거나 서랍 문을 여닫을 때 걸리는 등의 불편함을 유발하곤 합니다. 이러한 문제를 해결하기 위해 등장한 것이 바로 납작하게 접히는 평면형 구조의 도구들입니다. 실제로 많은 홈베이커들이 수납 정돈의 편리함을 위해 도구를 교체하고 있으며, 단순히 공간을 아끼는 것을 넘어 작업 능률까지 높여주는 여러 가지 숨은 장점들을 지니고 있습니다. 세부적인 구조와 장단점을 비교해 보고 본인의 주방 환경에 가장 알맞은 방식을 선택하는 것이 현명합니다.</p>\n\n<!--picklink--><p class=\"coupang-notice\" style=\"font-size:12px;color:#98a2b3;margin:10px 0 4px;padding:8px 12px;background:#fafbfc;border-left:3px solid #ff5a5f\">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p><div class=\"pick-product\" style=\"margin:22px 0;padding:14px 16px;border:1px solid #e5e7eb;border-radius:12px;background:#fafbfc\"><div style=\"font-size:12px;color:#98a2b3;margin-bottom:4px\">이 글에서 다룬 제품</div><div style=\"font-weight:700;font-size:15px;margin-bottom:2px\">접이식 계량스푼 (3-in-1 평면형)</div><div style=\"font-size:13px;color:#667085;margin-bottom:8px\">1~3만</div><a href=\"https://link.coupang.com/a/iKa3aP6jbE?subid=foldable_measuring_spoon_3in1\" target=\"_blank\" rel=\"sponsored nofollow noopener\" style=\"display:inline-block;padding:9px 16px;border-radius:9px;background:#2e9e6b;color:#fff;font-size:14px;font-weight:600;text-decoration:none\">쿠팡에서 가격 확인</a><div style=\"font-size:12px;color:#98a2b3;margin-top:8px\">일반 배송 — 접이식은 로켓 상품이 없다(11/17 확인 — 로켓은 전부 일반 계량스푼)</div></div><!--/picklink--><h2 id=\"sec-1\">일반형과 3-in-1 접이식 제품의 구조적 차이</h2>\n<p>흔히 쓰는 링 타입 계량스푼은 고리에 묶여 있어 서랍 속에서 이리저리 엉키기 쉽습니다. 반면 2026년형으로 주목받는 접이식 평면형 3-in-1 도구는 하나의 스틱 몸체 안에 5ml, 15ml 등의 계량부와 스크레이퍼 기능이 겹쳐지는 구조입니다. 펼치면 일반 스푼처럼 깊이감이 생기고, 접으면 두께가 불과 12~15mm 수준으로 납작해집니다. 이 과정에서 재질의 유연성과 견고함을 동시에 확보하기 위해 고강도 플라스틱과 실리콘 힌지 결합 방식을 채택하는 경우가 많습니다. 가격대는 대략 3,000원대에서 15,000원까지 다양하게 형성되어 있으며, 브랜드와 포함된 눈금의 세밀함에 따라 차이가 납니다. 일반형 링 세트가 단순히 여러 개의 스푼을 금속 고리에 매달아 둔 형태라면, 3-in-1 제품은 공간 효율을 극대화하기 위해 다단 접이식 설계를 도입했다는 점에서 근본적인 차이가 존재합니다. 무게 역시 평균 30g에서 50g 사이로 매우 가벼워 손목에 무리를 주지 않으며, 서랍 속에서 차지하는 체적을 기존 방식 대비 최대 70% 이상 줄여주는 효과를 발휘합니다.</p>\n<figure style=\"margin:22px 0;text-align:center\"><img src=\"https://pickdam.com/wp-content/uploads/2026/12/img_1796381488575_1.jpg\" alt=\"접이식 계량스푼 평면형 3-in-1 제품의 접힌 상태와 펼쳐진 상태 비교 클로즈업, 밝은 조리대 위\" loading=\"lazy\" style=\"max-width:100%;height:auto;border-radius:10px\"><figcaption style=\"font-size:13px;color:#98a2b3;margin-top:6px\">접이식 계량스푼 평면형 3-in-1 제품의 접힌 상태와 펼쳐진 상태 비교 클로즈업, 밝은 조리대 위 — 특정 제품의 사진이 아니라, 이해를 돕기 위해 AI로 그린 그림입니다</figcaption></figure>\n\n<div class=\"ad-slot\" style=\"margin:20px 0; text-align:center;\"></div>\n\n<h2 id=\"sec-2\">공간 절약과 계량 정확도를 높이는 조건 분기</h2>\n<p>싱크대 하부장이나 양념 서랍 폭이 20cm 미만으로 협소하다면 부피가 큰 스택형 반달형보다 평면형 3-in-1이 훨씬 효율적입니다. 반대로 제과제빵 빈도가 낮고 단순히 대략적인 양만 맞춘다면 3,000원대 일반형 세트로도 충분합니다. 만약 주방 서랍의 깊이가 10cm 이하로 매우 얕다면, 링 타입 제품은 아예 서랍이 닫히지 않는 참사가 발생할 수 있으므로 반드시 15mm 이하의 슬림한 접이식을 선택해야 합니다. 베이킹 과정에서 밀가루를 정확하게 깎아내야 할 때는 평면형 바닥면이 주는 장점이 큽니다. 반면 액체류를 주로 다루는 요리 환경이라면 바닥이 평평한 디자인보다는 전통적인 깊은 둥근 형태가 표면 장력과 액체 유출 방지 측면에서 더 유리할 수 있습니다. 사용자의 주방 작업 빈도와 주로 다루는 식재료의 특성에 따라 도구의 선택 기준이 완전히 달라져야 하는 이유가 바로 여기에 있습니다. 예를 들어 주 3회 이상 베이킹을 하는 헤비 사용자라면 내구성이 검증된 10,000원대 이상의 프리미엄 접이식 제품을 권장하며, 가끔 쿠키를 굽는 라이트 사용자라면 가성비 좋은 기본형 제품으로도 충분한 효용을 얻을 수 있습니다.</p>\n\n<h2 id=\"sec-3\">사용 중 흔히 겪는 실수와 관리 주의점</h2>\n<p>이 도구를 쓸 때 저지르는 흔한 실수는 반죽이 묻은 상태로 그대로 접어두는 것입니다. 힌지 틈새에 유지류나 밀가루가 들어가면 굳어버려 다음번에 펼칠 때 플라스틱 연결부가 부러질 수 있습니다. 특히 버터나 설탕 시럽이 힌지 안쪽 미세한 틈새에 스며든 채로 하루 이상 방치되면 세균 번식의 온상이 될 뿐만 아니라 물리적인 파손을 유발하는 주원인이 됩니다. 사용 직후 40℃ 이하의 미온수에 중성세제를 풀고 부드러운 스펀지로 닦아낸 뒤, 물기가 완전히 마를 때까지 통풍이 잘되는 곳에 건조해야 합니다. 급하다고 수세미로 박박 문지르면 표면에 미세한 긁힘이 생겨 그 사이로 색소나 이물질이 영구적으로 배어들 수 있으므로 각별한 주의가 필요합니다. 완벽하게 건조된 상태에서만 납작하게 접어서 보관하는 습관을 들여야만 제품의 수명을 몇 년 이상 연장할 수 있습니다.</p>\n<figure style=\"margin:22px 0;text-align:center\"><img src=\"https://pickdam.com/wp-content/uploads/2026/12/img_1796381501849_2.jpg\" alt=\"일반형 링 세트와 3-in-1 평면형의 수납 두께 및 부피 차이를 보여주는 조건 분기 도해\" loading=\"lazy\" style=\"max-width:100%;height:auto;border-radius:10px\"><figcaption style=\"font-size:13px;color:#98a2b3;margin-top:6px\">일반형 링 세트와 3-in-1 평면형의 수납 두께 및 부피 차이를 보여주는 조건 분기 도해 — 이해를 돕기 위한 도해입니다</figcaption></figure>\n\n<div class=\"ad-slot\" style=\"margin:20px 0; text-align:center;\"></div>\n\n<h2 id=\"sec-4\">소재 내구성과 교체 주기 확인하기</h2>\n<p>대부분 내열 온도 -20℃에서 100℃까지 버티는 PP 소재로 만들어지지만 오븐이나 전자레인지 고온에 노출되면 변형이 옵니다. 2026년 기준 시중에 나온 제품들은 식기세척기 상단 칸 사용을 권장하는 경우가 많으니 고온 살균 전 반드시 아이콘을 확인해야 합니다. 식기세척기 하단 발열체 근처에 넣을 경우 불과 5분 만에 형태가 일그러져 스푼으로서의 기능을 완전히 상실할 수 있습니다. 결합 부위가 헐거워지거나 고정력이 떨어지면 계량 오차가 생기므로 1년 주기로 상태를 점검하는 편이 안전합니다. 일반적으로 플라스틱 소재의 주방 도구는 지속적인 힘을 받는 힌지 부위에 피로도가 누적되기 때문에, 육안으로 보기에 멀쩡하더라도 12개월에서 18개월 정도가 지나면 탄성력이 떨어져 정확한 고정이 어려워집니다. 따라서 정기적인 점검을 통해 계량 오차로 인한 베이킹 실패를 예방하고, 필요시 새로운 제품으로 교체하는 지혜가 필요합니다.</p>\n<figure style=\"margin:22px 0;text-align:center\"><img src=\"https://pickdam.com/wp-content/uploads/2026/12/img_1796381516149_3.jpg\" alt=\"실제 주방 베이킹 작업 중 3-in-1 계량스푼으로 밀가루를 깎아내는 모습\" loading=\"lazy\" style=\"max-width:100%;height:auto;border-radius:10px\"><figcaption style=\"font-size:13px;color:#98a2b3;margin-top:6px\">실제 주방 베이킹 작업 중 3-in-1 계량스푼으로 밀가루를 깎아내는 모습 — 특정 제품의 사진이 아니라, 이해를 돕기 위해 AI로 그린 그림입니다</figcaption></figure>\n\n<h2 id=\"sec-5\">마무리하며 기억해야 할 점</h2>\n<p>주방 도구는 자리를 적게 차지할수록 작업 동선이 쾌적해집니다. 접이식 계량스푼을 고를 때는 단순히 가격만 보지 말고 서랍 속 두께와 세척 편의성을 함께 따져봐야 합니다. 힌지 틈새에 이물질이 남지 않도록 세척 후 완전히 말리는 습관부터 들여보세요. 작은 도구 하나를 바꾸는 것만으로도 주방 수납의 스트레스가 크게 줄어들 수 있으며, 요리 준비 시간이 단축되는 실질적인 효과를 체감할 수 있습니다. 본문의 내용을 참고하여 자신의 주방 환경에 가장 부합하는 현명한 선택을 하길 바랍니다.</p>\n\n<h2>실행 체크리스트</h2><ul class=\"checklist\" style=\"list-style:none;padding-left:0\"><li style=\"margin:4px 0\">✅ 사용 후 완전히 건조한 뒤 접어서 보관합니다</li><li style=\"margin:4px 0\">✅ 밀가루나 설탕 계량 시 평면형 바닥을 활용해 깎아냅니다</li><li style=\"margin:4px 0\">✅ 실리콘 힌지 결합 부위에 이물질이 끼지 않는지 정기적으로 확인합니다</li></ul>\n\n<h2>자주 묻는 질문</h2>\n<h3>접이식 힌지 부분이 자주 부러지지는 않나요?</h3><p>2026년 제조사 공식 스펙 기준으로 고강도 PP 및 실리콘 소재를 적용해 1,000회 이상 접고 펴도 버티도록 설계되었습니다. 다만 무리하게 꺾으면 마모될 수 있으니 주의가 필요합니다.</p>\n<h3>평면형 디자인이 액체 계량에도 편리한가요?</h3><p>바닥이 평평해 가루류를 깎아내기엔 최적이지만, 점도가 높은 액체를 담을 때는 일반 둥근 스푼보다 표면 장력 차이가 있을 수 있습니다. 용도에 맞게 눈금을 확인하고 사용하는 편이 안전합니다.</p><p class=\"verified\" style=\"margin-top:14px;padding:9px 12px;border-left:3px solid #cfc6e8;background:#faf9fe;color:#6b6386;font-size:12px;line-height:1.6\">🔎 2026년 12월 4일 기준으로 내용을 확인했습니다.</p><p class=\"freshness\" style=\"margin-top:16px;padding:10px 14px;border-left:3px solid #7c5cff;background:#f6f4ff;color:#5b53a8;font-size:13px;line-height:1.6\">🗓️ <b>기준: 2026년 12월</b> · 제도·금액·한도·순위는 시점에 따라 바뀔 수 있어요. 신청 전 공식 사이트에서 최신 내용을 확인하세요.</p><p class=\"disclaimer\" style=\"margin-top:22px;padding:12px 14px;border-left:3px solid #d8dbe0;background:#fafbfc;color:#6b7280;font-size:13px;line-height:1.6\">ℹ️ 정보 제공을 목적으로 작성했습니다. 실제 적용 시 최신 내용을 한 번 더 확인하세요.</p><h2>함</h2><ul class=\"related\"><li><a href=\"https://pickdam.com/auto-dispenser-cleaning-battery/\">자동 디스펜서 손세정기 배터리 방전 주기와 노즐 막힘 해결을 위한 4가지 관리법</a></li><li><a href=\"https://pickdam.com/auto-mixing-cup-battery-waterproof/\">자동 회전 믹스컵 충전식 1년 만에 고장 나는 이유, IPX7 방수 등급과 300회 충전 수명 관리법</a></li><li><a href=\"https://pickdam.com/vacuum-replacement-criteria/\">3만 원으로 해결하는 무선물걸레청소기 배터리 수명, 교체 비용과 새 제품 고르는 기준</a></li></ul><script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"BlogPosting\", \"headline\": \"주방 서랍 속 굴러다니는 계량스푼, 일반형 링 세트 대신 15mm 납작한 3-in-1 접이식으로 바꿔야 하는 이유\", \"description\": \"베이킹할 때 부피를 줄이고 서랍 수납 공간을 아끼려면 일반형보다 접이식 계량스푼 평면형 3-in-1 제품이 훨씬 유리합니다. 2026년 기준 3가지 유형별 차이를 비교합니다.\", \"inLanguage\": \"ko\", \"datePublished\": \"2026-12-04\", \"dateModified\": \"2026-12-04\", \"author\": {\"@type\": \"Organization\", \"name\": \"편집부\"}, \"mainEntityOfPage\": {\"@type\": \"WebPage\"}}</script><script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"접이식 힌지 부분이 자주 부러지지는 않나요?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"2026년 제조사 공식 스펙 기준으로 고강도 PP 및 실리콘 소재를 적용해 1,000회 이상 접고 펴도 버티도록 설계되었습니다. 다만 무리하게 꺾으면 마모될 수 있으니 주의가 필요합니다.\"}}, {\"@type\": \"Question\", \"name\": \"평면형 디자인이 액체 계량에도 편리한가요?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"바닥이 평평해 가루류를 깎아내기엔 최적이지만, 점도가 높은 액체를 담을 때는 일반 둥근 스푼보다 표면 장력 차이가 있을 수 있습니다. 용도에 맞게 눈금을 확인하고 사용하는 편이 안전합니다.\"}}]}</script>\n\n<!--KOKPICK\n{\n  \"product\": \"접이식 계량스푼 (3-in-1 평면형)\",\n  \"price_band\": \"1~3만\",\n  \"condition_branch\": [\n    \"서랍 공간이 좁다면 평면형 3-in-1이 유리합니다\",\n    \"가성비를 중시한다면 일반 링 세트가 나을 수 있습니다\"\n  ],\n  \"size_install\": \"접었을 때 두께 약 12~15mm 확보 필요\",\n  \"maintenance\": {\n    \"cycle\": \"6개월~1년 주기 결합부 마모 점검\",\n    \"cost_per_year\": \"소모품 교체 비용 1만 원 내외\",\n    \"consumable_url\": \"\"\n  },\n  \"cautions\": [\n    \"힌지 홈에 밀가루 찌꺼기가 굳지 않도록 세척 후 완전히 건조해야 합니다\",\n    \"화기 근처에 두면 플라스틱 변형이 올 수 있습니다\"\n  ],\n  \"alt_uses\": [],\n  \"alt_uses_source\": \"\",\n  \"coupang_url\": \"https://link.coupang.com/a/iKa3aP6jbE?subid=foldable_measuring_spoon_3in1\"\n}\nKOKPICK-->\n",
       "links": [],
       "wp_category": "생활·주방",
       "wp_category_slug": "living-kitchen",
@@ -67,42 +63,42 @@
       "competition": "",
       "steadiness": null,
       "interest": null,
-      "lane_reason": "계절과 무관하게 언제나 발생하는 가전/위생 관리법임",
+      "lane_reason": "베이킹 및 주방 수납용품은 시기와 무관하게 1년 내내 꾸준히 검색되는 롱테일 주제임",
       "quality": "통과",
       "quality_reason": "",
       "accuracy": "ok",
       "ongoing": "진행중",
       "accuracy_issues": [],
-      "accuracy_fix": "일반적인 생활 가전 관리 팁을 다루고 있어 정책 변경 등의 이슈가 없으므로 현재 내용을 유지해도 무방합니다.",
+      "accuracy_fix": "현재 시점(2026년 12월)의 정보와 일치하므로 별도의 수정 없이 그대로 발행해도 좋습니다.",
       "accuracy_summary": "ok·진행중",
-      "_product_key": "자동디스펜서",
+      "_product_key": "접이식계량스푼",
       "kokpick_data": {
-        "product": "자동 디스펜서 (손 대면 나오는 세정기)",
+        "product": "접이식 계량스푼 (3-in-1 평면형)",
         "price_band": "1~3만",
         "condition_branch": [
-          "건전지형은 욕실 습기로 인해 3개월마다 단자 부식을 점검해야 합니다",
-          "충전식 모델은 완전 방전을 피해야 수명이 1년 이상 늘어납니다"
+          "서랍 공간이 좁다면 평면형 3-in-1이 유리합니다",
+          "가성비를 중시한다면 일반 링 세트가 나을 수 있습니다"
         ],
-        "size_install": "세면대 옆 폭 10cm 공간 필요",
+        "size_install": "접었을 때 두께 약 12~15mm 확보 필요",
         "maintenance": {
-          "cycle": "3~6개월",
-          "cost_per_year": "5000원",
+          "cycle": "6개월~1년 주기 결합부 마모 점검",
+          "cost_per_year": "소모품 교체 비용 1만 원 내외",
           "consumable_url": ""
         },
         "cautions": [
-          "본체를 물에 담그면 내부 기판이 부식됩니다",
-          "알코올이나 강한 락스 세정제는 플라스틱 변형을 유발합니다"
+          "힌지 홈에 밀가루 찌꺼기가 굳지 않도록 세척 후 완전히 건조해야 합니다",
+          "화기 근처에 두면 플라스틱 변형이 올 수 있습니다"
         ],
         "alt_uses": [],
         "alt_uses_source": "",
-        "coupang_url": "https://link.coupang.com/a/iKa0oIbDa0?subid=auto_dispenser_cleaning_battery"
+        "coupang_url": "https://link.coupang.com/a/iKa3aP6jbE?subid=foldable_measuring_spoon_3in1"
       },
-      "kokpick_json": "{\"product\":\"자동 디스펜서 (손 대면 나오는 세정기)\",\"price_band\":\"1~3만\",\"condition_branch\":[\"건전지형은 욕실 습기로 인해 3개월마다 단자 부식을 점검해야 합니다\",\"충전식 모델은 완전 방전을 피해야 수명이 1년 이상 늘어납니다\"],\"size_install\":\"세면대 옆 폭 10cm 공간 필요\",\"maintenance\":{\"cycle\":\"3~6개월\",\"cost_per_year\":\"5000원\",\"consumable_url\":\"\"},\"cautions\":[\"본체를 물에 담그면 내부 기판이 부식됩니다\",\"알코올이나 강한 락스 세정제는 플라스틱 변형을 유발합니다\"],\"alt_uses\":[],\"alt_uses_source\":\"\",\"coupang_url\":\"https://link.coupang.com/a/iKa0oIbDa0?subid=auto_dispenser_cleaning_battery\"}",
-      "_schedule_date": "2026-12-03T02:05:08.290747",
-      "post_id": 996,
+      "kokpick_json": "{\"product\":\"접이식 계량스푼 (3-in-1 평면형)\",\"price_band\":\"1~3만\",\"condition_branch\":[\"서랍 공간이 좁다면 평면형 3-in-1이 유리합니다\",\"가성비를 중시한다면 일반 링 세트가 나을 수 있습니다\"],\"size_install\":\"접었을 때 두께 약 12~15mm 확보 필요\",\"maintenance\":{\"cycle\":\"6개월~1년 주기 결합부 마모 점검\",\"cost_per_year\":\"소모품 교체 비용 1만 원 내외\",\"consumable_url\":\"\"},\"cautions\":[\"힌지 홈에 밀가루 찌꺼기가 굳지 않도록 세척 후 완전히 건조해야 합니다\",\"화기 근처에 두면 플라스틱 변형이 올 수 있습니다\"],\"alt_uses\":[],\"alt_uses_source\":\"\",\"coupang_url\":\"https://link.coupang.com/a/iKa3aP6jbE?subid=foldable_measuring_spoon_3in1\"}",
+      "_schedule_date": "2026-12-04T19:52:23.957726",
+      "post_id": 1005,
       "status": "게시됨",
-      "post_url": "https://pickdam.com/auto-dispenser-cleaning-battery/",
-      "copy_file": "/home/runner/work/Picto/Picto/output/20261203_생활주방_long_자동 디스펜서 손세정기 건전지 교체 주기와 내부 물때 청소하는 방법.html"
+      "post_url": "https://pickdam.com/foldable-measuring-spoon-3in1/",
+      "copy_file": "/home/runner/work/Picto/Picto/output/20261204_생활주방_long_접이식 계량스푼 평면형 3-in-1 베이킹할 때 부피 줄이고 수납 공간.html"
     }
   ]
 }

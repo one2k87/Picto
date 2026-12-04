@@ -4,5 +4,21 @@
  "widget_len": 211,
  "env_COUPANG_ENABLED": "",
  "file_loaded": true,
- "file_enabled": false
+ "file_enabled": false,
+ "apply_trace": [
+  {
+   "stage": "진입",
+   "title": "주방 서랍 속 굴러다니는 계량스푼, 일반형 링 세트",
+   "enabled": false,
+   "widget_len": 211,
+   "h2": 8
+  },
+  {
+   "stage": "중단:enabled=False",
+   "title": "주방 서랍 속 굴러다니는 계량스푼, 일반형 링 세트",
+   "enabled": false,
+   "widget_len": 211,
+   "h2": 8
+  }
+ ]
 }

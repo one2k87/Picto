@@ -1,23 +1,41 @@
 {
- "updated_at": "2026-12-03T03:20:19",
+ "updated_at": "2026-12-04T19:58:19",
  "site": "https://pickdam.com",
- "checked": 43,
- "indexed": 17,
+ "checked": 41,
+ "indexed": 14,
  "ghosts": [],
  "site_form": "sc-domain:pickdam.com",
  "form_err": "https://pickdam.com/ → <HttpError 403 when requesting https://searchconsole.googleapis.com/v1/urlInspection/index:inspect?alt=json returned \"You do not own this site, or the inspected",
- "intended": 43,
+ "intended": 41,
  "posts_diag": {
   "http": 200,
-  "body_head": "[{\"modified\":\"2026-12-03T02:16:21\",\"link\":\"https:\\/\\/pickdam.com\\/auto-dispenser-cleaning-battery\\/\"},{\"modified\":\"2026-"
+  "body_head": "[{\"modified\":\"2026-12-04T19:52:30\",\"link\":\"https:\\/\\/pickdam.com\\/foldable-measuring-spoon-3in1\\/\"},{\"modified\":\"2026-12"
  },
- "posts_n": 63,
+ "posts_n": 64,
  "results": [
   {
    "url": "https://pickdam.com/",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "lastCrawl": "2026-12-01"
+  },
+  {
+   "url": "https://pickdam.com/foldable-measuring-spoon-3in1/",
+   "verdict": "NEUTRAL",
+   "state": "URL is unknown to Google",
+   "lastCrawl": ""
+  },
+  {
+   "url": "https://pickdam.com/trend-carbon-mat/",
+   "verdict": "NEUTRAL",
+   "state": "Discovered - currently not indexed",
+   "lastCrawl": ""
+  },
+  {
+   "url": "https://pickdam.com/trend-cutting-board-scissors-top3/",
+   "verdict": "NEUTRAL",
+   "state": "Discovered - currently not indexed",
+   "lastCrawl": ""
   },
   {
    "url": "https://pickdam.com/auto-dispenser-cleaning-battery/",
@@ -34,7 +52,7 @@
   {
    "url": "https://pickdam.com/trend-auto-mix-cup-top3/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -52,13 +70,13 @@
   {
    "url": "https://pickdam.com/vacuum-replacement-criteria/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
    "url": "https://pickdam.com/trend-folding-measuring-spoon/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -76,7 +94,7 @@
   {
    "url": "https://pickdam.com/weekly-trend-20261117/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -88,13 +106,13 @@
   {
    "url": "https://pickdam.com/trend-cutting-board-scissors/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
    "url": "https://pickdam.com/trend-auto-mix-cup/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
@@ -134,12 +152,6 @@
    "lastCrawl": "2026-09-25"
   },
   {
-   "url": "https://pickdam.com/trend-carbon-mat/",
-   "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
-   "lastCrawl": ""
-  },
-  {
    "url": "https://pickdam.com/sink-door-hinge-replace-cost/",
    "verdict": "PASS",
    "state": "Submitted and indexed",
@@ -158,12 +170,6 @@
    "lastCrawl": ""
   },
   {
-   "url": "https://pickdam.com/trend-cutting-board-scissors-top3/",
-   "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
-   "lastCrawl": ""
-  },
-  {
    "url": "https://pickdam.com/window-insulation-bubble-wrap-windproof-vinyl-comparison/",
    "verdict": "PASS",
    "state": "Submitted and indexed",
@@ -172,7 +178,7 @@
   {
    "url": "https://pickdam.com/window-insulation-bubble-wrap-4mm-8mm/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
@@ -191,7 +197,7 @@
    "url": "https://pickdam.com/high-efficiency-appliance-energy-cashback-2026-09/",
    "verdict": "PASS",
    "state": "Submitted and indexed",
-   "lastCrawl": "2026-11-30"
+   "lastCrawl": "2026-12-03"
   },
   {
    "url": "https://pickdam.com/bidet-self-installation-check-valve/",
@@ -226,7 +232,7 @@
   {
    "url": "https://pickdam.com/one-room-single-electric-blanket-emf-washable/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -238,13 +244,13 @@
   {
    "url": "https://pickdam.com/standby-power-cutoff-multi-tap-4-way/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
    "url": "https://pickdam.com/direct-water-purifier-cost-comparison/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -252,24 +258,6 @@
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "lastCrawl": "2026-09-28"
-  },
-  {
-   "url": "https://pickdam.com/door-draft-stopper-guide-2026/",
-   "verdict": "PASS",
-   "state": "Submitted and indexed",
-   "lastCrawl": "2026-10-01"
-  },
-  {
-   "url": "https://pickdam.com/washer-filter-cleaning-guide/",
-   "verdict": "PASS",
-   "state": "Submitted and indexed",
-   "lastCrawl": "2026-10-19"
-  },
-  {
-   "url": "https://pickdam.com/folding-bluetooth-keyboard-fix/",
-   "verdict": "PASS",
-   "state": "Submitted and indexed",
-   "lastCrawl": "2026-11-17"
   }
  ],
  "extra": [
