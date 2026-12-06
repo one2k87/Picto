@@ -35,7 +35,11 @@ check("영문 통과", _slug_core("bidet-self-installation-guide-2026")
 # ③ 한글 제목도 읽을 수 있는 주소가 나온다 — 'post'로 떨어지지 않는다
 KO = "현관문 문풍지, 틈새 3mm 이상이라면 모헤어, 1mm 미만이라면 실리콘 틈막이"
 s = make_slug("", KO, "현관문 문풍지 방풍")
-check("한글 제목 → 로마자", s.startswith("hyeongwanmun-munpungji"))
+# 2026-09-30 부터 로마자 표기(hyeongwanmun-…)는 쓰지 않는다 — 사람이 못 읽고 검색에도 도움이 안 된다.
+# 이 검사는 그 전 동작을 기대하고 있어 계속 실패했다(2026-12-07 CI 에 넣으며 현재 규칙으로 고침).
+from generator import _looks_romanized
+check("한글 제목 → 읽을 수 있는 주소(로마자·post·3-2 아님)",
+      len(s) >= 6 and s not in ("post", "3-2") and not _looks_romanized(s))
 check("'post'로 안 떨어짐", not s.startswith("post-"))
 
 # ④ LLM이 준 영문 슬러그가 최우선
@@ -44,7 +48,9 @@ check("LLM 슬러그 우선",
       "bidet-self-installation-guide-2026")
 
 # ⑤ LLM이 쓰레기를 줘도 제목으로 폴백
-check("LLM 쓰레기 → 폴백", make_slug("3-2", KO, "문풍지").startswith("hyeongwanmun"))
+_s5 = make_slug("3-2", KO, "문풍지")
+check("LLM 쓰레기 → 폴백(3-2 를 쓰지 않고, 로마자도 아님)",
+      _s5 != "3-2" and len(_s5) >= 6 and not _looks_romanized(_s5))
 
 # ⑥ 아무 근거가 없으면 날짜+해시(그래도 유일하고 'post-2'가 아니다)
 last = make_slug("", "", "")
@@ -84,14 +90,20 @@ def _c(name, cond):
     _ok += 1
 
 generator.SLUG_TRANSLATOR = None
-_c("갈고리 없으면 기존 로마자 폴백 유지", generator.make_slug("", _T, "제습기 20L").startswith("jeseupgi"))
+_s6 = generator.make_slug("", _T, "제습기 20L")
+_c("갈고리 없어도 로마자는 쓰지 않는다", (not _s6.startswith("jeseupgi")) and len(_s6) >= 6
+   and not generator._looks_romanized(_s6))
 generator.SLUG_TRANSLATOR = lambda t: "dehumidifier-20l-apartment-size-guide"
 _c("갈고리가 영문을 주면 그걸 쓴다",
    generator.make_slug("", _T, "제습기 20L") == "dehumidifier-20l-apartment-size-guide")
 generator.SLUG_TRANSLATOR = lambda t: (_ for _ in ()).throw(RuntimeError("boom"))
-_c("갈고리가 터져도 로마자로 계속 간다", generator.make_slug("", _T, "제습기 20L").startswith("jeseupgi"))
+_s7 = generator.make_slug("", _T, "제습기 20L")
+_c("갈고리가 터져도 주소는 나오고 로마자는 아니다", len(_s7) >= 6 and not _s7.startswith("jeseupgi")
+   and not generator._looks_romanized(_s7))
 generator.SLUG_TRANSLATOR = lambda t: "한글 슬러그"
-_c("갈고리가 한글을 주면 버린다", generator.make_slug("", _T, "제습기 20L").startswith("jeseupgi"))
+_s8 = generator.make_slug("", _T, "제습기 20L")
+_c("갈고리가 한글을 주면 버린다", re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", _s8) is not None
+   and not generator._looks_romanized(_s8))
 generator.SLUG_TRANSLATOR = None
 print(f"test_slug 추가 {_ok}건 통과")
 sys.exit(1 if fail else 0)

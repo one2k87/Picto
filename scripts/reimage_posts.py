@@ -115,8 +115,13 @@ def main():
                or (cfg.get("llm") or {}).get("api_key", ""))
     llm_model = (cfg.get("llm") or {}).get("model") or "gemini-2.5-flash"
     img_key = (cfg.get("images") or {}).get("api_key") or llm_key
-    limit = int(os.getenv("REIMAGE_LIMIT") or "100")
+    # 2026-12-07(코드리뷰 P1): 기본 100편 × 3장이면 한 번 눌러 수백 장이 유료로 그려진다.
+    # 기본을 10편으로 낮추고, 편수와 별개로 '이번 실행에서 그릴 그림 수' 상한을 둔다.
+    limit = int(os.getenv("REIMAGE_LIMIT") or "10")
     per_post = int(os.getenv("REIMAGE_PER_POST") or "3")   # 글당 교체할 최대 장수
+    max_images = int(os.getenv("REIMAGE_MAX_IMAGES")
+                     or (cfg.get("images") or {}).get("max_per_run") or 20)
+    drawn = 0
     dry = (os.getenv("REIMAGE_DRY") or "").lower() == "true"
     force = (os.getenv("REIMAGE_FORCE") or "").lower() == "true"   # imgv2 마커 무시하고 재교체
 
@@ -145,11 +150,11 @@ def main():
         missing = only - {str(x.get("id")) for x in posts}
         print(f"[ids] 지정 {len(only)}건 → 대상 {len(posts)}건"
               + (f" · 못 찾음 {sorted(missing)}" if missing else ""))
-    print(f"발행 글 {len(posts)}개 발견 (limit={limit}, dry={dry})")
+    print(f"발행 글 {len(posts)}개 발견 (limit={limit}, 그림 상한={max_images}장, dry={dry})")
 
     done = skipped = failed = 0
     for p in posts:
-        if done >= limit:
+        if done >= limit or drawn >= max_images:
             break
         pid = p["id"]
         title = strip_html(p["title"].get("rendered") or p["title"].get("raw", ""))
@@ -179,10 +184,14 @@ def main():
         # 원래 묘사(alt/figcaption)가 남아 있으면 그 장면을 그대로 다시 그린다.
         made = 0
         for _slot in range(per_post):
+            if drawn >= max_images:
+                print(f"  ⏹ 이번 실행 그림 상한({max_images}장) 도달 — 여기서 멈춥니다")
+                break
             tgt = next_target(content)
             if tgt is None and _slot:
                 break                                   # 더 바꿀 자리가 없다
             d = (tgt[2] if (tgt and tgt[2]) else desc)
+            drawn += 1                                  # 실패해도 호출은 나갔으므로 센다
             path = images.generate_image(f"{style}|{d}", imgcfg,
                                          "output/reimg", f"{pid}_{_slot}", category="")
             if not path:

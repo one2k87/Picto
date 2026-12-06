@@ -72,6 +72,41 @@ def save_history(hist):
         json.dump(hist, f, ensure_ascii=False, indent=2)
 
 
+def _hist_entry(a, today=None):
+    """글 한 편의 발행 기록 한 줄."""
+    return {
+        "title": a["title"], "slug": a.get("slug", ""), "url": a.get("post_url", ""),
+        "post_id": a.get("post_id"), "status": a.get("status", ""),
+        "kind": a["kind"], "keyword": a["keyword"], "category": a.get("category", ""),
+        "intent": a.get("intent") or strategy.classify_intent(f"{a.get('title','')} {a.get('keyword','')}"),
+        "date": today or datetime.now().strftime("%Y-%m-%d"), "series_id": a.get("series_id", ""),
+    }
+
+
+def _record_history(hist, a, today=None, save=False):
+    """발행 기록에 글을 적는다. 같은 글(post_id)이 이미 있으면 그 줄을 고친다.
+
+    2026-12-07(코드리뷰 P0): 기록은 실행 맨 끝에 한 번만 저장됐다. 글을 올린 뒤 뒤 단계에서 죽으면
+    워드프레스에는 글이 있는데 기록에는 없어, 다음 실행이 같은 주제를 다시 쓴다.
+    그래서 글을 올린 직후에도 한 번 적어 저장한다(save=True). 끝에서 다시 부르면 같은 줄을 갱신한다.
+    """
+    e = _hist_entry(a, today)
+    with _HIST_LOCK:
+        arts = hist.setdefault("articles", [])
+        pid = e.get("post_id")
+        for i in range(len(arts) - 1, max(-1, len(arts) - 60), -1):
+            if pid and arts[i].get("post_id") == pid:
+                arts[i] = e
+                break
+        else:
+            arts.append(e)
+        if save:
+            try:
+                save_history(hist)
+            except Exception as ex:
+                print(f"  · 발행 기록 중간 저장 실패(계속 진행): {type(ex).__name__}")
+
+
 def get_categories(cfg):
     """config에서 카테고리 목록을 만든다(구버전 site.category 호환)."""
     if cfg.get("categories"):
@@ -293,17 +328,24 @@ def make_image_resolver(cfg, auto_publish, category="", budget=None):
         return None
 
     def resolver(desc, idx):
-        if budget is not None and budget.get("used", 0) >= budget.get("max", 10 ** 9):
-            return None                      # 비용 상한 초과 → 자리표시로 대체
-        path = images.generate_image(desc, imgcfg, out, idx, category=category)
-        if not path:
-            err = getattr(images, "LAST_ERR", "")
-            if err:
-                IMG_ERRS.append(err[:180])
-            return None
-        if budget is not None:
-            budget["used"] = budget.get("used", 0) + 1
-        alt = getattr(images, "LAST_DESC", "") or desc   # 스타일 태그 뗀 순수 묘사
+        # 2026-12-07(코드리뷰 P1): images 모듈은 마지막 결과를 전역(LAST_KIND·LAST_DESC·LAST_ATTRIB)에
+        # 남긴다. 글 여러 편을 스레드로 만들 때 다른 글의 값이 섞이면 캡션과 사진 출처가 뒤바뀐다
+        # (스톡 사진 출처 표기는 약관 사항). 그림을 그리고 그 값을 읽는 동안은 한 스레드만 들어온다.
+        with _IMG_LOCK:
+            if budget is not None and budget.get("used", 0) >= budget.get("max", 10 ** 9):
+                return None                      # 비용 상한 초과 → 자리표시로 대체
+            path = images.generate_image(desc, imgcfg, out, idx, category=category)
+            if not path:
+                err = getattr(images, "LAST_ERR", "")
+                if err:
+                    IMG_ERRS.append(err[:180])
+                return None
+            if budget is not None:
+                budget["used"] = budget.get("used", 0) + 1
+            alt = getattr(images, "LAST_DESC", "") or desc   # 스타일 태그 뗀 순수 묘사
+            _style = getattr(images, "LAST_STYLE", "")
+            _kind = getattr(images, "LAST_KIND", "")
+            at = getattr(images, "LAST_ATTRIB", None)
         src = None
         if auto_publish and wp_cfg.get("enabled"):
             src = upload_media(path, wp_cfg, alt=alt)
@@ -315,28 +357,36 @@ def make_image_resolver(cfg, auto_publish, category="", budget=None):
                   # 사진이 아니라는 사실을 캡션에서 분명히 말한다(사용자 지적).
                   "photo": "특정 제품의 사진이 아니라, 이해를 돕기 위해 AI로 그린 그림입니다",
                   "object": "특정 제품의 사진이 아니라, 이해를 돕기 위해 AI로 그린 그림입니다"}
-        note = (_notes.get(getattr(images, "LAST_STYLE", ""), None)
-                if getattr(images, "LAST_KIND", "") == "ai" else None)
+        note = (_notes.get(_style, None) if _kind == "ai" else None)
         # Pexels·Unsplash 약관: 쓴 사진마다 작가 이름과 사진 페이지 링크를
         # 보이게 둬야 한다. 모아 뒀다가 글 끝에 한 번에 붙인다(2026-11-09).
-        at = getattr(images, "LAST_ATTRIB", None)
-        if at and at.get("url"):
-            PHOTO_CREDITS.append(at)
+        if _kind != "ai" and at and at.get("url"):
+            _credits().append(at)
         return images.figure_html(src, alt, note)
 
     return resolver
 
 
 # 이 글에서 쓴 무료 스톡 사진의 출처. 글 하나를 만들 때마다 비운다.
-PHOTO_CREDITS = []
+# 스레드마다 따로 둔다 — 글 여러 편을 동시에 만들 때 다른 글의 출처가 섞이지 않게(2026-12-07).
+import threading as _threading
+_IMG_LOCK = _threading.Lock()
+_HIST_LOCK = _threading.Lock()
+_TL = _threading.local()
+
+
+def _credits():
+    if not hasattr(_TL, "credits"):
+        _TL.credits = []
+    return _TL.credits
 
 
 def photo_credit_html():
     """무료 스톡 출처 블록. 쓴 사진이 없으면 빈 문자열."""
-    if not PHOTO_CREDITS:
+    if not _credits():
         return ""
     seen, items = set(), []
-    for c in PHOTO_CREDITS:
+    for c in _credits():
         key = c.get("url")
         if not key or key in seen:
             continue
@@ -346,7 +396,7 @@ def photo_credit_html():
                      f'rel="nofollow noopener">{who}</a>')
     if not items:
         return ""
-    src = "Pexels" if any(c.get("src") == "pexels" for c in PHOTO_CREDITS) else "Unsplash"
+    src = "Pexels" if any(c.get("src") == "pexels" for c in _credits()) else "Unsplash"
     home = "https://www.pexels.com" if src == "Pexels" else "https://unsplash.com"
     return ('<p style="margin:22px 0 0;font-size:12px;color:#98a2b3;line-height:1.7">'
             f'사진 제공: <a href="{home}" target="_blank" rel="nofollow noopener">'
@@ -588,7 +638,7 @@ def _run_category(cfg, cat, hist, auto_publish, img_budget=None):
     def gen_job(job):
         lane, mode, n_parts, kw = job
         comp = bool(kw.get("competitive"))
-        PHOTO_CREDITS.clear()        # 글 한 편마다 출처 목록을 새로 모은다
+        _credits().clear()        # 글 한 편마다 출처 목록을 새로 모은다
         try:
             if mode == "series":
                 print(f"-> [시리즈 {n_parts}편][{lane}]{'[상위노출강화]' if comp else ''} {kw['keyword']}")
@@ -772,6 +822,8 @@ def _run_category(cfg, cat, hist, auto_publish, img_budget=None):
             else:
                 a["status"] = "게시됨"
             a["post_url"] = url or ""
+            if url:                                   # 올린 직후 기록부터 남긴다(중간에 죽어도 중복 발행이 안 나게)
+                _record_history(hist, a, save=True)
         elif auto_publish and a["quality"] == "보류":
             # 보류 사유를 두 갈래로 나눈다.
             #   discard(주제 중복) = 고쳐도 또 겹침 → 즉시 폐기, 다시 쓰지 않음
@@ -1131,6 +1183,14 @@ def _refresh_old_posts(cfg, hist, wp_cfg):
         print(f"  · 오래된 글 {done}편 최신화 완료(주기 {days}일)")
 
 
+def _notify_fatal(cfg, start_t, error):
+    """글을 한 편도 못 만들고 끝날 때 상태 파일과 텔레그램에 사유를 남긴다. 실패해도 조용히 넘어간다."""
+    try:
+        _save_status_and_notify(cfg, [], start_t, ok=False, error=str(error)[:300])
+    except Exception as ex:
+        print(f"  · 실패 알림을 보내지 못했습니다: {type(ex).__name__}")
+
+
 def run():
     start_t = time.time()
     cfg = load_config()
@@ -1163,6 +1223,7 @@ def run():
     # --- LLM 사전 점검: 키/모델이 유효한지 먼저 확인(문제 시 명확히 실패) ---
     lcfg = cfg.get("llm", {})
     if not lcfg.get("api_key") or "여기에" in str(lcfg.get("api_key")):
+        _notify_fatal(cfg, start_t, "LLM api_key 가 비어 있습니다(시크릿 LLM_API_KEY 확인)")
         raise SystemExit("[치명적] LLM api_key 가 비어 있습니다. GitHub 시크릿 LLM_API_KEY 를 확인하세요.")
     try:
         # max_tokens=8 이었다가 2026-10-30 에 발행을 멈췄다 — 2.5 계열은 사고
@@ -1210,8 +1271,14 @@ def run():
                          encoding="utf-8"), ensure_ascii=False, indent=1)
         except Exception:
             pass
+        _why = ("결제 문제(크레딧 소진)" if billing else "오늘 무료 한도 소진" if daily
+                else "출력 토큰 부족" if budget else "키 또는 모델명 문제")
         print("::error::LLM_BLOCKED " + ("billing" if billing else
               "daily_quota" if daily else "output_budget" if budget else "unknown"))
+        # 2026-12-07(코드리뷰 P1): 여기서 SystemExit 으로 나가면 맨 아래 예외 처리가 알림을 건너뛴다.
+        # 10/23~10/30 에 결제 문제로 발행이 멈췄을 때 텔레그램이 조용했던 이유다. 나가기 전에 알린다.
+        _notify_fatal(cfg, start_t, "LLM 사전 점검 실패 — " + _why + ": "
+                      + images._redact(str(e), lcfg.get("api_key"), lcfg.get("api_key_paid"))[:160])
         raise SystemExit(1)
 
     hist = load_history()
@@ -1347,13 +1414,7 @@ def run():
 
     today = datetime.now().strftime("%Y-%m-%d")
     for a in all_articles:
-        hist["articles"].append({
-            "title": a["title"], "slug": a.get("slug", ""), "url": a.get("post_url", ""),
-            "post_id": a.get("post_id"), "status": a.get("status", ""),
-            "kind": a["kind"], "keyword": a["keyword"], "category": a.get("category", ""),
-            "intent": a.get("intent") or strategy.classify_intent(f"{a.get('title','')} {a.get('keyword','')}"),
-            "date": today, "series_id": a.get("series_id", ""),
-        })
+        _record_history(hist, a, today)        # 올린 직후 적어 둔 줄이 있으면 그 줄을 최신 상태로 고친다
     save_history(hist)
     log_rows(all_articles, cfg.get("sheets"))
     try:

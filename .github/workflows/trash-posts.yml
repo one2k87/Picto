@@ -33,9 +33,13 @@ jobs:
           WP_STATUS: ${{ secrets.WP_STATUS }}
         run: python build_config.py
       - name: 실행
+        # 입력값은 env 로 받아 따옴표 안에서만 쓴다(2026-12-07 코드리뷰 P0: ${{ }} 를 셸에 바로 끼우면 입력이 곧 명령이 된다).
+        env:
+          IN_APPLY: ${{ github.event.inputs.apply }}
+          IN_IDS: ${{ github.event.inputs.ids }}
         run: |
-          if [ "${{ github.event.inputs.apply }}" = "true" ]; then
-            python scripts/trash_posts.py "${{ github.event.inputs.ids }}" --apply
+          if [ "$IN_APPLY" = "true" ]; then
+            python scripts/trash_posts.py "$IN_IDS" --apply
           else
-            python scripts/trash_posts.py "${{ github.event.inputs.ids }}"
+            python scripts/trash_posts.py "$IN_IDS"
           fi

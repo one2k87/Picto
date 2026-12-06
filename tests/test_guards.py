@@ -1,0 +1,236 @@
+# -*- coding: utf-8 -*-
+"""돈과 중복 발행을 막는 장치가 살아 있는지 (2026-12-07 신설 — 코드리뷰 P0·P1 후속).
+
+네트워크를 쓰지 않는다. requests 와 LLM 호출은 가짜로 바꿔 끼운다.
+  · llm      모든 키가 소진 표시면 다시 두드리지 않고 바로 멈춘다 / 한 키가 막히면 다음 키로 넘어간다
+  · images   키는 URL 이 아니라 헤더로 간다 / 오류 문구에 키가 남지 않는다 / 끄는 스위치·호출 상한이 듣는다
+  · publisher 같은 주소의 글이 있으면 새로 올리지 않는다
+  · main     발행 기록은 같은 글을 두 줄로 적지 않는다
+실행: pytest tests/  또는  python tests/test_guards.py
+"""
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+FAKE_KEY = "AIzaFAKE-KEY-FOR-TEST-0000000000"
+
+
+class _Resp:
+    def __init__(self, status=200, payload=None, text=""):
+        self.status_code, self._p, self.text = status, payload if payload is not None else {}, text
+
+    def json(self):
+        return self._p
+
+
+# ── llm ────────────────────────────────────────────────────────────
+def test_llm_stops_when_everything_is_exhausted():
+    import llm
+    cfg = {"provider": "gemini", "api_key": "free-key", "api_key_paid": "paid-key", "model": "m-lite",
+           "fallback_models": []}
+    calls = []
+    orig_call, orig_ex = llm._call, set(llm._exhausted)
+    try:
+        llm._call = lambda *a, **k: calls.append(1) or "OK"
+        llm._exhausted.clear()
+        for m in llm._models(cfg):
+            for k in llm._keys(cfg, m):
+                llm._mark_exhausted(m, k)
+        try:
+            llm.chat("hi", cfg)
+            assert False, "소진 상태인데 예외가 나지 않았다"
+        except RuntimeError as e:
+            assert "per day" in str(e)
+        assert calls == [], "소진 표시뿐인데 API 를 다시 불렀다"
+        assert llm._exhausted, "소진 표시를 비워 버렸다"
+    finally:
+        llm._call = orig_call
+        llm._exhausted.clear(); llm._exhausted.update(orig_ex)
+
+
+def test_llm_falls_back_to_next_key():
+    import llm
+    cfg = {"provider": "gemini", "api_key": "free-key", "api_key_paid": "paid-key", "model": "m-lite",
+           "fallback_models": []}
+    seen = []
+    orig_call, orig_ex = llm._call, set(llm._exhausted)
+
+    def fake(provider, prompt, c, model, system, max_tokens, temperature):
+        seen.append(c["api_key"])
+        if c["api_key"] == "free-key":
+            raise Exception("429 quota: generate_content_free_tier_requests per day")
+        return "OK"
+    try:
+        llm._call = fake
+        llm._exhausted.clear()
+        assert llm.chat("hi", cfg) == "OK"
+        assert seen == ["free-key", "paid-key"]
+        assert ("m-lite", "free-key") in llm._exhausted
+    finally:
+        llm._call = orig_call
+        llm._exhausted.clear(); llm._exhausted.update(orig_ex)
+
+
+# ── images ─────────────────────────────────────────────────────────
+def _patch_requests_post(fn):
+    import requests
+    orig = requests.post
+    requests.post = fn
+    return orig
+
+
+def test_gemini_key_goes_in_header_not_url():
+    import images
+    import requests
+    got = {}
+
+    def fake_post(url, **kw):
+        got["url"], got["headers"] = url, kw.get("headers") or {}
+        return _Resp(500, {"error": {"message": f"boom key={FAKE_KEY}"}})
+    orig = _patch_requests_post(fake_post)
+    n0 = images.GEMINI_CALLS["n"]
+    try:
+        assert images._gemini("p", {"api_key": FAKE_KEY, "max_gemini_calls": 999}) is None
+    finally:
+        requests.post = orig
+        images.GEMINI_CALLS["n"] = n0
+    assert FAKE_KEY not in got["url"] and "key=" not in got["url"]
+    assert got["headers"].get("x-goog-api-key") == FAKE_KEY
+    assert FAKE_KEY not in images.LAST_ERR, "오류 문구에 키가 남았다"
+
+
+def test_gemini_exception_text_is_redacted():
+    import images
+    import requests
+
+    def fake_post(url, **kw):
+        raise RuntimeError(f"HTTPSConnectionPool: Max retries exceeded with url: /v1beta/x?key={FAKE_KEY}")
+    orig = _patch_requests_post(fake_post)
+    n0 = images.GEMINI_CALLS["n"]
+    try:
+        assert images._gemini("p", {"api_key": FAKE_KEY, "max_gemini_calls": 999}) is None
+    finally:
+        requests.post = orig
+        images.GEMINI_CALLS["n"] = n0
+    assert FAKE_KEY not in images.LAST_ERR and "AIzaFAKE" not in images.LAST_ERR
+
+
+def test_gemini_call_cap():
+    import images
+    import requests
+    hit = []
+    orig = _patch_requests_post(lambda url, **kw: hit.append(1) or _Resp(500, {"error": {"message": "x"}}))
+    n0 = images.GEMINI_CALLS["n"]
+    try:
+        images.GEMINI_CALLS["n"] = 0
+        cfg = {"api_key": FAKE_KEY, "max_gemini_calls": 2}
+        for _ in range(5):
+            images._gemini("p", cfg)
+    finally:
+        requests.post = orig
+        images.GEMINI_CALLS["n"] = n0
+    assert len(hit) == 2, f"상한 2회인데 {len(hit)}회 불렀다"
+
+
+def test_paid_switch():
+    import images
+    assert images._paid_allowed({}) is True                    # 비어 있으면 허용(11/20 결정)
+    assert images._paid_allowed({"allow_paid": "0"}) is True   # 옛 값은 보지 않는다
+    for on in ("1", "true", "yes", "on", "TRUE"):
+        assert images._paid_allowed({"paid_off": on}) is False
+
+
+def test_free_path_skips_gemini_when_switched_off(tmp_path=None):
+    import images
+    import tempfile
+    called = []
+    orig_g, orig_s, orig_t = images._gemini, images._stock, images._thumbnail
+    try:
+        images._stock = lambda *a, **k: None
+        images._gemini = lambda *a, **k: called.append(1) or None
+        images._thumbnail = lambda *a, **k: b"PNGDATA"
+        out = tempfile.mkdtemp()
+        p = images.generate_image("object|머그컵", {"provider": "free", "api_key": FAKE_KEY, "paid_off": "1"}, out)
+        assert p and os.path.exists(p)
+        assert called == [], "꺼 뒀는데 Gemini 를 불렀다"
+    finally:
+        images._gemini, images._stock, images._thumbnail = orig_g, orig_s, orig_t
+
+
+# ── publisher ──────────────────────────────────────────────────────
+def test_publish_skips_when_slug_exists():
+    import publisher
+    import requests
+    posted = []
+    orig_get, orig_post = requests.get, requests.post
+    try:
+        requests.get = lambda url, **kw: _Resp(200, [{"id": 77, "link": "https://ex.test/a-b/", "status": "publish",
+                                                       "slug": "a-b", "title": {"raw": "T — 제목!"}}])
+        requests.post = lambda url, **kw: posted.append(url) or _Resp(201, {"id": 99, "link": "x"})
+        art = {"title": "t 제목", "html": "<p>x</p>", "slug": "a-b"}
+        url = publisher.publish_to_wordpress(art, {"site_url": "https://ex.test", "username": "u",
+                                                   "app_password": "p", "status": "publish"})
+    finally:
+        requests.get, requests.post = orig_get, orig_post
+    assert url == "https://ex.test/a-b/" and art["post_id"] == 77
+    assert posted == [], "같은 주소의 글이 있는데 새로 올렸다"
+
+
+def test_publish_goes_ahead_when_only_slug_collides():
+    import publisher
+    import requests
+    posted = []
+    orig_get, orig_post = requests.get, requests.post
+    try:
+        requests.get = lambda url, **kw: _Resp(200, [{"id": 77, "link": "https://ex.test/a-b/", "status": "publish",
+                                                       "slug": "a-b", "title": {"raw": "전혀 다른 글"}}])
+        requests.post = lambda url, **kw: posted.append(url) or _Resp(201, {"id": 99, "link": "https://ex.test/a-b-2/",
+                                                                              "featured_media": 1})
+        art = {"title": "새로 쓴 글", "html": "<p>x</p>", "slug": "a-b"}
+        url = publisher.publish_to_wordpress(art, {"site_url": "https://ex.test", "username": "u",
+                                                   "app_password": "p", "status": "publish"})
+    finally:
+        requests.get, requests.post = orig_get, orig_post
+    assert len(posted) == 1 and url == "https://ex.test/a-b-2/" and art["post_id"] == 99
+
+
+def test_find_existing_post_is_quiet_on_failure():
+    import publisher
+    import requests
+    orig_get = requests.get
+    try:
+        requests.get = lambda url, **kw: (_ for _ in ()).throw(RuntimeError("down"))
+        assert publisher.find_existing_post("https://ex.test", {}, "a-b") is None
+        requests.get = lambda url, **kw: _Resp(200, [{"id": 5, "slug": "other", "link": "l"}])
+        assert publisher.find_existing_post("https://ex.test", {}, "a-b") is None
+    finally:
+        requests.get = orig_get
+
+
+# ── main ───────────────────────────────────────────────────────────
+def test_history_same_post_is_one_row():
+    import main
+    hist = {"articles": [{"post_id": 1, "title": "old"}]}
+    a = {"title": "새 글", "slug": "s", "post_url": "u", "post_id": 42, "status": "게시됨",
+         "kind": "long", "keyword": "k", "intent": "info"}
+    main._record_history(hist, a, "2026-12-07")
+    a["status"] = "게시됨(점검 끝)"
+    main._record_history(hist, a, "2026-12-07")
+    rows = [x for x in hist["articles"] if x.get("post_id") == 42]
+    assert len(rows) == 1 and rows[0]["status"] == "게시됨(점검 끝)"
+    b = dict(a, post_id=None, title="글번호 없는 글")
+    main._record_history(hist, b, "2026-12-07")
+    main._record_history(hist, b, "2026-12-07")
+    assert len(hist["articles"]) == 4            # 글번호가 없으면 합치지 않는다
+
+
+if __name__ == "__main__":
+    fails = 0
+    for name, fn in sorted(globals().items()):
+        if name.startswith("test_") and callable(fn):
+            try:
+                fn(); print("PASS", name)
+            except Exception as e:
+                fails += 1; print("FAIL", name, "—", type(e).__name__, e)
+    sys.exit(1 if fails else 0)

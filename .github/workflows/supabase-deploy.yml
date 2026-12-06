@@ -38,6 +38,7 @@ jobs:
           version: latest
 
       - name: 필요한 시크릿 확인
+        id: sec
         env:
           TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
           DBPW: ${{ secrets.SUPABASE_DB_PASSWORD }}
@@ -46,14 +47,18 @@ jobs:
           [ -z "$TOKEN" ] && MISSING="$MISSING SUPABASE_ACCESS_TOKEN"
           [ -z "$DBPW" ]  && MISSING="$MISSING SUPABASE_DB_PASSWORD"
           if [ -n "$MISSING" ]; then
-            echo "::error::GitHub Secrets가 없습니다:$MISSING"
-            echo "등록 위치: 저장소 → Settings → Secrets and variables → Actions → New repository secret"
-            echo "또는 Scripto 앱 → 설정 → 고급 → Supabase 연동 → '4-5) GitHub에 자동 등록'"
-            exit 1
+            # 2026-12-07: 픽담은 Supabase 를 아직 연결하지 않았다(시크릿 없음). 예전에는 여기서 실패로 끝나
+            # 마이그레이션 파일을 고칠 때마다 실패 메일이 나갔다. 연결 전에는 배포를 건너뛰고 초록으로 끝낸다.
+            echo "::notice::Supabase 시크릿이 없어 스키마 배포를 건너뜁니다(연결 전):$MISSING"
+            echo "연결하려면: 저장소 → Settings → Secrets and variables → Actions 에 위 두 값을 등록"
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+            exit 0
           fi
+          echo "ok=true" >> "$GITHUB_OUTPUT"
           echo "시크릿 확인 완료"
 
       - name: 프로젝트 ref 확인 (config.toml)
+        if: steps.sec.outputs.ok == 'true'
         id: ref
         run: |
           REF=$(grep -E '^\s*project_id\s*=' supabase/config.toml | head -1 | sed -E 's/.*=\s*"([^"]+)".*/\1/')
@@ -70,6 +75,7 @@ jobs:
           echo "project ref: $REF"
 
       - name: 비밀번호 형태 점검 (값은 출력하지 않음)
+        if: steps.sec.outputs.ok == 'true'
         env:
           DBPW: ${{ secrets.SUPABASE_DB_PASSWORD }}
         run: |
@@ -93,19 +99,21 @@ jobs:
           fi
 
       - name: Supabase 프로젝트 연결
+        if: steps.sec.outputs.ok == 'true'
         env:
           SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
           SUPABASE_DB_PASSWORD: ${{ secrets.SUPABASE_DB_PASSWORD }}
         run: supabase link --project-ref "${{ steps.ref.outputs.ref }}"
 
       - name: 마이그레이션 배포 (db push)
+        if: steps.sec.outputs.ok == 'true'
         env:
           SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
           SUPABASE_DB_PASSWORD: ${{ secrets.SUPABASE_DB_PASSWORD }}
         run: supabase db push --include-all
 
       - name: 반영된 마이그레이션 목록
-        if: always()
+        if: always() && steps.sec.outputs.ok == 'true'
         env:
           SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
           SUPABASE_DB_PASSWORD: ${{ secrets.SUPABASE_DB_PASSWORD }}

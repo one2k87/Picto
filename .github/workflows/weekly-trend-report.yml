@@ -54,10 +54,13 @@ jobs:
           # 그때 아래 두 줄을 켜면 coupang_api.py 가 그대로 동작한다.
           # COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}
           # COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
+          IN_UPDATE_ID: ${{ github.event.inputs.update_id }}
+          IN_DRY_RUN: ${{ github.event.inputs.dry_run }}
+          EVENT_NAME: ${{ github.event_name }}
         run: |
-          if [ -n "${{ github.event.inputs.update_id }}" ]; then
-            python scripts/weekly_trend_report.py --update ${{ github.event.inputs.update_id }}
-          elif [ "${{ github.event.inputs.dry_run }}" = "false" ] || [ "${{ github.event_name }}" = "schedule" ]; then
+          if [ -n "$IN_UPDATE_ID" ]; then
+            python scripts/weekly_trend_report.py --update "$IN_UPDATE_ID"
+          elif [ "$IN_DRY_RUN" = "false" ] || [ "$EVENT_NAME" = "schedule" ]; then
             python scripts/weekly_trend_report.py --publish
           else
             python scripts/weekly_trend_report.py

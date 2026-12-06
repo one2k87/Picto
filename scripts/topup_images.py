@@ -12,7 +12,7 @@
   - 소제목(H2) 뒤에 흩어 넣는다. 한 자리에 몰면 그것대로 단조롭다.
   - 첫 이미지는 대표이미지로 승격돼 있으므로 **건드리지 않는다**.
 
-환경: TOPUP_DRY(기본 true) / TOPUP_LIMIT(기본 100) / TOPUP_TARGET(기본 3)
+환경: TOPUP_DRY(기본 true) / TOPUP_LIMIT(기본 10) / TOPUP_TARGET(기본 3) / TOPUP_MAX_IMAGES(기본 images.max_per_run)
 """
 import json
 import os
@@ -101,8 +101,19 @@ def main():
     model = llm.get("model") or "gemini-2.5-flash"
     img_key = (cfg.get("images") or {}).get("api_key") or key
     dry = (os.getenv("TOPUP_DRY") or "true").lower() == "true"
-    limit = int(os.getenv("TOPUP_LIMIT") or "100")
+    # 2026-12-07(코드리뷰 P1): 기본 100편을 10편으로 낮추고 그림 수 상한을 둔다(유료 과금 폭주 방지).
+    limit = int(os.getenv("TOPUP_LIMIT") or "10")
     target = int(os.getenv("TOPUP_TARGET") or "3")
+    max_images = int(os.getenv("TOPUP_MAX_IMAGES")
+                     or (cfg.get("images") or {}).get("max_per_run") or 20)
+    drawn = 0
+    # 그림 설정은 본편과 같은 것을 쓴다. 예전에는 provider 가 "gemini" 로 박혀 있어 설정을 따르지 않았다.
+    imgcfg = dict(cfg.get("images") or {})
+    imgcfg["provider"] = imgcfg.get("provider") or "free"
+    if imgcfg["provider"] in ("none", ""):
+        imgcfg["provider"] = "free"
+    imgcfg["api_key"] = (cfg.get("images") or {}).get("api_key") or llm.get("api_key_paid") or key
+    imgcfg["check_api_key"] = llm.get("api_key_paid") or imgcfg["api_key"]
 
     base = wp["site_url"].rstrip("/")
     headers = _auth_header(wp["username"], wp["app_password"])
@@ -118,11 +129,11 @@ def main():
         if len(b) < 50:
             break
         page += 1
-    print(f"발행 글 {len(posts)}개 (target={target}장, dry={dry}, limit={limit})")
+    print(f"발행 글 {len(posts)}개 (target={target}장, dry={dry}, limit={limit}, 그림 상한={max_images}장)")
 
     done = skipped = added = failed = 0
     for p in posts:
-        if done >= limit:
+        if done >= limit or drawn >= max_images:
             break
         pid = p["id"]
         title = strip_html((p.get("title") or {}).get("rendered") or "")
@@ -139,8 +150,11 @@ def main():
             print(f"  + {style} / {desc[:56]}")
             if dry:
                 continue
-            path = images.generate_image(f"{style}|{desc}",
-                                         {"provider": "gemini", "api_key": img_key},
+            if drawn >= max_images:
+                print(f"  ⏹ 이번 실행 그림 상한({max_images}장) 도달 — 여기서 멈춥니다")
+                break
+            drawn += 1
+            path = images.generate_image(f"{style}|{desc}", imgcfg,
                                          "output/topup", f"{pid}_{i}", category="")
             if not path:
                 print(f"  ✗ 생성 실패: {getattr(images,'LAST_ERR','')[:90]}")

@@ -235,6 +235,43 @@ def _to_utc_iso(local_iso):
     return dt.astimezone(timezone.utc).replace(tzinfo=None).isoformat(timespec="seconds")
 
 
+def find_existing_post(base_url, headers, slug):
+    """같은 주소(slug)의 글이 워드프레스에 이미 있으면 {id, link, status} 를, 없으면 None 을 돌려준다.
+
+    2026-12-07(코드리뷰 P0): 게시는 무조건 POST 였다. 실행이 중간에 죽거나 결과 push 가 실패한 뒤
+    다시 돌면 같은 글이 한 번 더 올라가고, 워드프레스는 주소 끝에 -2 를 붙여 조용히 받아 준다.
+    조회가 실패하면 None 을 돌려준다 — 확인을 못 했다고 발행을 막지는 않는다.
+    """
+    slug = (slug or "").strip().lower()
+    if not slug:
+        return None
+    try:
+        r = requests.get(f"{base_url}/wp-json/wp/v2/posts", headers=headers, timeout=20,
+                         params={"slug": slug, "status": "publish,future,draft,pending,private",
+                                 "context": "edit", "_fields": "id,link,status,slug,title"})
+        if r.status_code != 200:
+            return None
+        for it in r.json() or []:
+            if (it.get("slug") or "").lower() == slug:
+                t = it.get("title") or {}
+                return {"id": it.get("id"), "link": it.get("link"), "status": it.get("status"),
+                        "title": (t.get("raw") or t.get("rendered") or "") if isinstance(t, dict) else str(t)}
+    except Exception:
+        return None
+    return None
+
+
+def _same_title(a, b):
+    """제목 비교 — 태그·엔티티·공백·문장부호 차이는 무시한다."""
+    import html as _h
+    import re as _re
+
+    def n(t):
+        t = _h.unescape(_re.sub(r"<[^>]+>", "", str(t or "")))
+        return _re.sub(r"[\s\W_]+", "", t).lower()
+    return bool(n(a)) and n(a) == n(b)
+
+
 def publish_to_wordpress(article, wp_cfg):
     """
     article: generator가 만든 dict
@@ -244,6 +281,16 @@ def publish_to_wordpress(article, wp_cfg):
     base_url = wp_cfg["site_url"].rstrip("/")
     headers = _auth_header(wp_cfg["username"], wp_cfg["app_password"])
     headers["Content-Type"] = "application/json"
+
+    # 같은 주소의 글이 이미 있으면 새로 만들지 않는다(재실행·중복 실행 대비).
+    # 주소만 우연히 같은 다른 글(예: 둘 다 'draft-stopper')은 예전처럼 올린다 — 워드프레스가 -2 를 붙인다.
+    # 제목까지 같을 때만 '이미 올라간 그 글'로 본다.
+    dup = find_existing_post(base_url, headers, article.get("slug"))
+    if dup and dup.get("id") and _same_title(dup.get("title"), article.get("title")):
+        article["post_id"] = dup["id"]
+        article["_already_posted"] = True
+        print(f"[wp] 같은 주소의 글이 이미 있습니다(#{dup['id']}, {dup.get('status')}) — 새로 올리지 않습니다: {dup.get('link')}")
+        return dup.get("link")
 
     # 태그는 만들지 않는다.
     # 근거: 글마다 붙는 태그는 '글 1개짜리 태그 아카이브'를 무한히 만들어

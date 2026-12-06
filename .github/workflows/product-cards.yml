@@ -33,8 +33,10 @@ jobs:
           WP_STATUS: ${{ secrets.WP_STATUS }}
         run: python build_config.py
       - name: 상품 카드 삽입
+        env:
+          IN_APPLY: ${{ github.event.inputs.apply }}
         run: |
-          if [ "${{ github.event.inputs.apply }}" = "true" ]; then
+          if [ "$IN_APPLY" = "true" ]; then
             python scripts/insert_product_cards.py --apply
           else
             python scripts/insert_product_cards.py

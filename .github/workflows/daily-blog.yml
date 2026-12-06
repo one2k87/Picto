@@ -82,6 +82,11 @@ on:
 permissions:
   contents: write   # 결과 latest.json 을 저장소에 커밋하기 위함
 
+# 같은 워크플로가 겹쳐 돌지 않게 한다(2026-12-07 코드리뷰 P0). 먼저 돌던 것이 끝난 뒤에 다음 것이 돈다.
+concurrency:
+  group: daily-blog
+  cancel-in-progress: false
+
 jobs:
   generate:
     runs-on: ubuntu-latest
@@ -156,6 +161,9 @@ jobs:
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
           # 비워 두면 Gemini 이미지(유료)를 쓰지 않는다. 쓰려면 '1'.
           IMAGE_ALLOW_PAID: ${{ secrets.IMAGE_ALLOW_PAID }}
+          # 그림에 유료 키(Gemini)를 쓰지 않으려면 레포 변수 IMAGE_PAID_OFF 를 1 로 둔다(기본: 비어 있음 = 씀).
+          IMAGE_PAID_OFF: ${{ vars.IMAGE_PAID_OFF }}
+          IMAGE_MAX_GEMINI_CALLS: ${{ vars.IMAGE_MAX_GEMINI_CALLS }}
           METRICS_PROVIDER: ${{ secrets.METRICS_PROVIDER }}
           NAVER_API_KEY: ${{ secrets.NAVER_API_KEY }}
           NAVER_SECRET_KEY: ${{ secrets.NAVER_SECRET_KEY }}

@@ -125,7 +125,7 @@ if AUTO_REPAIR and fails:
 1. 실전 신호 3개 이상: 자주 나는 실수·실패 시나리오, 조건 분기("벽이 석고보드라면 A, 콘크리트라면 B"),
    순서를 어기면 생기는 문제, 방법·부품 2가지 장단 비교.
    ⚠️ 겪지 않은 1인칭 경험담을 창작하지 말고, 원문에 있는 것("제가 경험했던"류)은 관찰형으로 바꾸세요.
-2. 실측형 수치 4개 이상(규격·가격대·시간·개수). 원문에 없는 수치는 범위로.
+2. 규격·시간·개수 같은 수치는 원문에 있는 것을 살린다(4개 이상이면 좋다). 원문에 없는 금액·요금·절감액은 지어내지 않는다.
 3. 금지 문구: 알아보겠습니다/살펴보겠습니다/이번 글에서는/도움이 되셨기를/마무리하겠습니다.
 4. 같은 어미 3문장 연속 금지, 10자 이하 짧은 문장 3개 이상.
 5. 완충 표현 마무리 문장은 전체의 1/4 이하.
@@ -133,19 +133,54 @@ if AUTO_REPAIR and fails:
 7. 마지막 문단을 "결론적으로/요약하자면"으로 시작하지 말 것.
 8. 이 글만의 정보 이득 1가지(비교표/실패 시나리오/분기표/실측 범위 중 택1).
 9. 분량은 원문 이상(최소 1,300자). 소제목(h2/h3) 구조 유지.
-10. 광고 자리(<div class="ad-slot">…</div>)와 기존 이미지·링크는 그대로 둘 것.
+10. 광고 자리(<div class="ad-slot">…</div>), 기존 이미지(<figure>·<img>), 링크(<a href>), HTML 주석(<!-- … -->),
+    상품 카드 블록은 글자 하나 바꾸지 말고 원래 자리에 그대로 둘 것. 하나라도 빠지면 이 수정은 버려진다.
 [출력] 순수 HTML 본문만. 코드블록 금지. <p>로 시작."""
+
+    # 2026-12-07(코드리뷰 P1): 예전에는 화면용 HTML(content.rendered)을 받아 통째로 다시 쓰고 덮었다.
+    # 그러면 워드프레스가 화면용으로 바꿔 넣은 태그가 원문으로 굳고, 다시 쓰는 과정에서
+    # 상품 카드·제휴 링크·그림·마커(<!--pcard-->·<!--KOKPICK…-->·<!--imgv2-->)가 빠져도 그대로 올라갔다.
+    # 이제 ① 원문(content.raw)을 받고 ② 덮기 전 원문을 남기고 ③ 지켜야 할 것이 전부 남았을 때만 올린다.
+    from publisher import _auth_header
+    _hdr = _auth_header(wp.get("username", ""), wp.get("app_password", ""))
+
+    def _must_keep(html):
+        """다시 쓴 글에도 그대로 있어야 하는 조각들."""
+        keep = set(re.findall(r'href="(https?://link\.coupang\.com/[^"]+)"', html))
+        keep |= set(re.findall(r'<img[^>]+src="([^"]+)"', html))
+        keep |= set(m.strip() for m in re.findall(r"<!--(.{1,60}?)(?:-->|\{)", html, flags=re.S))
+        return keep
+
+    def _backup(pid, title, raw):
+        path = os.path.join("dashboard", "data", "repair_backup.json")
+        try:
+            b = json.load(open(path, encoding="utf-8"))
+        except Exception:
+            b = {"_설명": "자동 수리로 덮기 직전의 원문. 최근 5편만 남긴다. 되돌릴 때 이 raw 를 그대로 다시 올린다.", "items": []}
+        b["items"] = ([{"id": pid, "title": title, "at": datetime.datetime.now().strftime("%Y-%m-%d %H:%M"),
+                        "raw": raw}] + [x for x in b.get("items", []) if x.get("id") != pid])[:5]
+        json.dump(b, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
     for f in fails[:REPAIR_CAP]:
         try:
-            r = requests.get(f"{site}/wp-json/wp/v2/posts/{f['id']}?_fields=content", timeout=30)
-            orig = r.json().get("content", {}).get("rendered", "")
+            r = requests.get(f"{site}/wp-json/wp/v2/posts/{f['id']}", headers=_hdr, timeout=30,
+                             params={"context": "edit", "_fields": "content"})
+            orig = (r.json().get("content", {}) or {}).get("raw", "") if r.status_code == 200 else ""
+            if not orig:
+                repair_fail.append(f"{f['title'][:20]}(원문 조회 {r.status_code})")
+                continue
             prompt = (f"아래 한국어 블로그 글 HTML을 '가치 있는 실전 글'로 다시 쓰세요. "
                       f"현재 감점 사유: {', '.join(f['issues'][:5])}\n\n{RULES}\n\n[원문]\n{orig}")
             neo = chat(prompt, cfg["llm"], max_tokens=16000, temperature=0.7)
             neo = re.sub(r"^```html?\s*|\s*```$", "", (neo or "").strip())
             nsc, nis, nlen = score_post(neo)
+            lost = sorted(k for k in _must_keep(orig) if k not in neo)
+            if lost:
+                repair_fail.append(f"{f['title'][:20]}(링크·그림·마커 {len(lost)}개 빠짐)")
+                print(f"[repair] #{f['id']} 반영 안 함 — 빠진 것: {lost[:3]}")
+                continue
             if nsc >= 70 and nlen >= max(1100, int(f["len"] * 0.85)) and neo.lstrip().startswith("<"):
+                _backup(f["id"], f["title"], orig)
                 if update_post_content(wp, f["id"], neo):
                     repaired.append(f"{f['title'][:24]} {f['score']}→{nsc}점")
                 else:

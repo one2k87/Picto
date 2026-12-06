@@ -55,3 +55,15 @@ jobs:
 
       - name: 핵심 함수 스모크 테스트
         run: python tests/smoke_test.py
+
+      # 2026-12-07(코드리뷰 P1): 지금까지는 스모크 테스트만 돌아 나머지 테스트가 CI 에서 빠져 있었다.
+      # 스크립트형 테스트(실패하면 0 이 아닌 값으로 끝남)는 하나씩 실행하고,
+      # 돈·중복 발행을 막는 장치(test_guards)는 pytest 로 돌린다.
+      - name: 나머지 테스트 (콕픽·대기 상품·슬러그·가드)
+        run: |
+          set -e
+          for t in tests/test_kokpick.py tests/test_pending_products.py tests/test_slug.py; do
+            echo "── $t"; python "$t"
+          done
+          pip install pytest >/dev/null
+          python -m pytest tests/test_guards.py -q

@@ -18,6 +18,14 @@ on:
         default: "false"
         required: false
 
+# 발행 기록을 레포에 남긴다 — 권한이 없으면 push 가 거절된다(2026-12-07 코드리뷰 P0: 빠져 있었다).
+permissions:
+  contents: write
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
 jobs:
   pages:
     runs-on: ubuntu-latest
@@ -42,12 +50,17 @@ jobs:
           INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
         run: python build_config.py
       - name: 생성
+        # 입력값은 env 로 받아 따옴표 안에서만 쓴다(2026-12-07 코드리뷰 P0: ${{ }} 를 셸에 바로 끼우면 입력이 곧 명령이 된다).
+        env:
+          IN_PUBLISH: ${{ github.event.inputs.publish }}
+          IN_COMPARE_ONLY: ${{ github.event.inputs.compare_only }}
+          IN_ONLY: ${{ github.event.inputs.only }}
         run: |
-          ARGS=""
-          [ "${{ github.event.inputs.publish }}" = "true" ] && ARGS="--publish"
-          [ "${{ github.event.inputs.compare_only }}" = "true" ] && ARGS="$ARGS --compare-only"
-          [ -n "${{ github.event.inputs.only }}" ] && ARGS="$ARGS --only ${{ github.event.inputs.only }}"
-          python scripts/trend_item_pages.py $ARGS
+          ARGS=()
+          [ "$IN_PUBLISH" = "true" ] && ARGS+=(--publish)
+          [ "$IN_COMPARE_ONLY" = "true" ] && ARGS+=(--compare-only)
+          [ -n "$IN_ONLY" ] && ARGS+=(--only "$IN_ONLY")
+          python scripts/trend_item_pages.py "${ARGS[@]}"
       - name: 한글 폰트 설치
         # 대표 이미지에 제목이 한글로 들어간다. 폰트가 없으면 글자가 통째로 빠진다
         # (2026-11-13 에 같은 누락으로 라이브 9장이 빈 배경으로 나갔다).
@@ -61,8 +74,5 @@ jobs:
       - name: 발행 기록 커밋
         if: ${{ github.event.inputs.publish == 'true' }}
         run: |
-          git config user.name  "picto-bot"
-          git config user.email "picto-bot@users.noreply.github.com"
-          git add data/trend_item_posts.json || true
-          git diff --cached --quiet || git commit -m "유행템 아이템 페이지 발행 기록"
-          git push || true
+          bash scripts/git_push_results.sh "유행템 아이템 페이지 발행 기록" \
+            data/trend_item_posts.json

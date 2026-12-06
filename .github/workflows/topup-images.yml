@@ -12,7 +12,7 @@ on:
         required: false
       limit:
         description: "이번 실행 최대 글 수"
-        default: "100"
+        default: "10"
         required: false
       target:
         description: "글당 목표 이미지 장수"

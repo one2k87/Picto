@@ -187,6 +187,7 @@ def generate_image(desc, cfg_images, out_dir, idx=0, category="", title=""):
         style = pick_style(desc, category)
     globals()["LAST_STYLE"] = style
     globals()["LAST_DESC"] = desc
+    globals()["LAST_SOURCE"] = ""            # 최종 그림을 누가 그렸나(집계용). _gemini() 가 성공하면 'gemini'
 
     data = None
     global LAST_KIND
@@ -214,7 +215,7 @@ def generate_image(desc, cfg_images, out_dir, idx=0, category="", title=""):
             data = _cloudflare(build_prompt(desc, category, cf_safe_style(style), no_text=True), cfg_images, size)
             if data:
                 LAST_KIND = "ai"
-        if not data and cfg_images.get("api_key"):           # ② Gemini — 키는 LLM 유료 키 재사용
+        if not data and cfg_images.get("api_key") and _paid_allowed(cfg_images):   # ② Gemini — 키는 LLM 유료 키 재사용
             data = _gemini(build_prompt(desc, category, style), cfg_images)
             if data:
                 LAST_KIND = "ai"
@@ -254,7 +255,8 @@ def generate_image(desc, cfg_images, out_dir, idx=0, category="", title=""):
             # 2026-11-20: 재생성도 CF 를 먼저 쓰던 것을 멈춘다. 깨진 글자를 CF 로 다시
             # 그리면 또 깨진 글자가 나온다(11/13~11/19 재발 3회). 바로 Gemini 로 간다.
             _p2 = build_prompt(desc, category, cf_safe_style(style), no_text=True) + extra
-            d2 = (_gemini(_p2, cfg_images) if cfg_images.get("api_key") else None)
+            d2 = (_gemini(_p2, cfg_images)
+                  if (cfg_images.get("api_key") and _paid_allowed(cfg_images)) else None)
             if not d2:
                 print("[images]    재생성 실패 — 다음 시도")
                 continue
@@ -271,10 +273,16 @@ def generate_image(desc, cfg_images, out_dir, idx=0, category="", title=""):
         globals()["LAST_ERR"] = globals().get("LAST_ERR") or f"provider '{provider}' 결과 없음(스톡 키·Pillow 확인)"
         return None
 
-    # 사용량/비용 집계(유료 provider만 비용 발생)
+    # 사용량/비용 집계.
+    # 2026-12-07(코드리뷰 P0): 예전에는 provider 이름만 보고 셌다. provider 가 'free' 여도 실제로는
+    # 유료 키로 Gemini 를 불렀고(재생성 포함), 그게 전부 '무료'로 잡혀 비용이 가려졌다.
+    # 이제 Gemini 는 그려질 때마다 _gemini() 안에서 유료로 세고, 여기서는 나머지만 센다.
     try:
         import monitor
-        monitor.bump_image(paid=provider in ("openai", "gemini", "imagen", "google"))
+        if globals().get("LAST_SOURCE") == "gemini":
+            pass                                   # Gemini — 이미 _gemini() 에서 셌다
+        else:
+            monitor.bump_image(paid=(provider == "openai"))
     except Exception:
         pass
 
@@ -607,21 +615,84 @@ def _gemini(prompt, cfg):
         model = cfg.get("model") or "gemini-3.1-flash-image"
         if model.startswith("imagen"):          # 옛 기본값이 시크릿에 남아 있어도 동작하게
             model = "gemini-3.1-flash-image"
+        key = cfg.get("api_key", "")
+        # 2026-12-07(코드리뷰 P0): 키를 URL(?key=)에 붙이지 않는다. requests 예외 문구에는 요청 URL 이
+        # 그대로 들어가고, 그 문구가 LAST_ERR → status.json 으로 공개 레포에 커밋된다. 헤더로만 보낸다.
         url = ("https://generativelanguage.googleapis.com/v1beta/models/"
-               f"{model}:generateContent?key={cfg.get('api_key','')}")
-        r = _rq.post(url, json={"contents": [{"parts": [{"text": prompt}]}]}, timeout=90)
+               f"{model}:generateContent")
+        # 실행 1회당 Gemini 이미지 호출 상한 — 재생성까지 포함해 센다(장당 과금).
+        cap = _gemini_cap(cfg)
+        if GEMINI_CALLS["n"] >= cap:
+            globals()["LAST_ERR"] = f"gemini 호출 상한 도달({cap}회/실행) — 더 그리지 않음"
+            print(f"[images] {globals()['LAST_ERR']}")
+            return None
+        GEMINI_CALLS["n"] += 1
+        r = _rq.post(url, json={"contents": [{"parts": [{"text": prompt}]}]}, timeout=90,
+                     headers={"x-goog-api-key": key, "Content-Type": "application/json"})
         j = r.json()
         if r.status_code != 200:
             global LAST_ERR
-            LAST_ERR = f"gemini HTTP {r.status_code}: {str(j.get('error',{}).get('message',''))[:150]}"
+            LAST_ERR = _redact(f"gemini HTTP {r.status_code}: {str(j.get('error',{}).get('message',''))[:150]}", key)
             print(f"[images] {LAST_ERR}")
             return None
         for part in (j.get("candidates") or [{}])[0].get("content", {}).get("parts", []):
             blob = part.get("inlineData") or part.get("inline_data") or {}
             if blob.get("data"):
+                _count_paid()                      # 그려진 장수만큼 유료로 센다(버린 재생성본 포함)
+                globals()["LAST_SOURCE"] = "gemini"
                 return base64.b64decode(blob["data"])
         print("[images] gemini 응답에 이미지 없음")
     except Exception as e:
-        globals()["LAST_ERR"] = f"gemini 예외: {str(e)[:150]}"
-        print(f"[images] gemini 생성 실패: {e}")
+        # 예외 문구는 종류와 가린 요약만 남긴다(URL·키가 섞여 나올 수 있다).
+        globals()["LAST_ERR"] = _redact(f"gemini 예외: {type(e).__name__}: {str(e)[:120]}", cfg.get("api_key", ""))
+        print(f"[images] gemini 생성 실패: {globals()['LAST_ERR']}")
     return None
+
+
+GEMINI_CALLS = {"n": 0}      # 이 프로세스에서 Gemini 이미지 API 를 부른 횟수(성공·실패 모두)
+
+
+def _gemini_cap(cfg):
+    """실행 1회당 Gemini 이미지 호출 상한. 기본은 images.max_per_run(20)의 두 배 —
+    정상 실행(글 1편 × 3장 + 재생성)은 10회를 넘지 않는다."""
+    try:
+        v = int((cfg or {}).get("max_gemini_calls") or os.getenv("IMAGE_MAX_GEMINI_CALLS") or 0)
+    except Exception:
+        v = 0
+    if v > 0:
+        return v
+    try:
+        return max(6, int((cfg or {}).get("max_per_run") or 20) * 2)
+    except Exception:
+        return 40
+
+
+def _count_paid():
+    try:
+        import monitor
+        monitor.bump_image(paid=True)
+    except Exception:
+        pass
+
+
+def _redact(text, *secrets):
+    """오류 문구에서 키와 key= 쿼리를 가린다. status.json 이 공개 레포에 올라가기 때문이다."""
+    t = str(text or "")
+    for sec in secrets:
+        if sec and len(str(sec)) >= 6:
+            t = t.replace(str(sec), "***")
+    t = re.sub(r"([?&]key=)[^&\s'\"]+", r"\1***", t)
+    t = re.sub(r"AIza[0-9A-Za-z_\-]{10,}", "AIza***", t)
+    return t
+
+
+def _paid_allowed(cfg):
+    """'free' 경로에서 Gemini(유료 키)를 써도 되는가.
+
+    2026-11-20 사용자 결정으로 free 경로의 2순위가 Gemini 다(CF 그림이 전부 불량이었다). 기본은 허용.
+    끄려면 images.paid_off(환경변수 IMAGE_PAID_OFF)를 1/true/yes/on 으로 둔다.
+    옛 IMAGE_ALLOW_PAID 는 보지 않는다 — 11/9 에 "1 일 때만 연다"는 뜻으로 만든 값이라, 그 값을 끄는
+    스위치로 다시 쓰면 시크릿에 남아 있는 옛 값 때문에 그림이 조용히 코드 썸네일로 돌아갈 수 있다.
+    """
+    v = str((cfg or {}).get("paid_off", "")).strip().lower()
+    return v not in ("1", "true", "yes", "on")

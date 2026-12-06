@@ -23,6 +23,11 @@ permissions:
   contents: write
   actions: read            # 매일 실행 로그를 읽어 '조용히 죽은 단계'를 찾기 위함
 
+# 같은 워크플로가 겹쳐 돌지 않게 한다(2026-12-07 코드리뷰 P0). 먼저 돌던 것이 끝난 뒤에 다음 것이 돈다.
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
 jobs:
   selfcheck:
     runs-on: ubuntu-latest
@@ -55,8 +60,6 @@ jobs:
         run: python scripts/selfcheck.py
       - name: 결과 커밋
         run: |
-          git config user.name "picto-bot"
-          git config user.email "bot@users.noreply.github.com"
-          git add dashboard/data/selfcheck.json data/site_categories.json || true
-          git diff --cached --quiet || git commit -m "작동 점검: $(date +%Y-%m-%d\ %H:%M) KST"
-          git push || true
+          bash scripts/git_push_results.sh "작동 점검: $(date +%Y-%m-%d\ %H:%M) KST" \
+            dashboard/data/selfcheck.json \
+            data/site_categories.json

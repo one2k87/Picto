@@ -219,8 +219,13 @@ cfg = {
         "cf_account_id": envs("CF_ACCOUNT_ID", ""),
         "cf_api_token": envs("CF_API_TOKEN", ""),
         # Gemini 이미지는 키 분배 뒤 **유료 키가 먼저**라 장당 돈이 나간다.
-        # 그래서 기본은 끄고, 이 값이 1일 때만 유료 경로를 연다.
+        # 2026-11-20 사용자 결정으로 free 경로의 2순위가 Gemini 가 됐다(CF 그림 전량 불량).
+        # 이 값(allow_paid)은 이제 쓰이지 않는다. 끄는 스위치는 아래 paid_off 다.
         "allow_paid": envs("IMAGE_ALLOW_PAID", ""),
+        # 1/true 로 두면 free 경로에서 Gemini(유료 키)를 부르지 않는다(스톡 → 코드 썸네일로만).
+        "paid_off": envs("IMAGE_PAID_OFF", ""),
+        # 실행 1회당 Gemini 이미지 호출 상한(재생성 포함). 0 이면 max_per_run 의 두 배.
+        "max_gemini_calls": envi("IMAGE_MAX_GEMINI_CALLS", 0),
     },
     "llm": {
         "provider": envs("LLM_PROVIDER", "gemini"),
@@ -275,6 +280,19 @@ cfg = {
 
 with open("config.json", "w", encoding="utf-8") as f:
     json.dump(cfg, f, ensure_ascii=False, indent=2)
+
+# 2026-12-07(코드리뷰): config.json 은 레포에 자리표시자로 올라가 있는 파일인데, 워크플로 28곳이
+# 여기서 시크릿이 든 내용으로 덮어쓴다. 지금은 커밋 단계가 파일을 하나씩 지정해 담아서 새지 않지만,
+# 누가 `git add .` 한 줄을 넣는 순간 공개 레포에 전부 올라간다. 러너에서는 git 이 이 파일의 변경을
+# 아예 보지 않게 해 둔다(skip-worktree). 덤으로 `git pull --rebase` 가 "바뀐 파일이 있다"며
+# 거절하던 것도 없어진다. 로컬(사람 PC)에서는 건드리지 않는다.
+if os.getenv("GITHUB_ACTIONS", "").lower() == "true":
+    try:
+        import subprocess
+        subprocess.run(["git", "update-index", "--skip-worktree", "config.json"],
+                       check=False, capture_output=True, timeout=20)
+    except Exception:
+        pass
 slots_each = (cfg["counts"]["long_series"] + cfg["counts"]["long_single"]
               + cfg["counts"]["season_series"] + cfg["counts"]["season_single"])
 print("config.json 생성: 카테고리 %d개, 각 %d슬롯, images=%s, metrics=%s, wp=%s" % (

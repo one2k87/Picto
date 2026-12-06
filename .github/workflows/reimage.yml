@@ -7,7 +7,7 @@ on:
     inputs:
       limit:
         description: "이번 실행 최대 글 수"
-        default: "100"
+        default: "10"
         required: false
       dry_run:
         description: "true면 계획만 출력(수정 없음)"
