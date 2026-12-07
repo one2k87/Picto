@@ -1,15 +1,15 @@
 {
- "at": "2026-11-30 11:47",
+ "at": "2026-12-07 11:40",
  "site": "pickdam.com",
- "seed_collected": "2026-11-23",
+ "seed_collected": "2026-12-03",
  "posts": [
   {
    "post_id": 63,
    "title": "가전 장기 무이자 할부 24개월, 200만원 조건과 구독·렌탈 총액 비교",
    "link": "https://pickdam.com/new-appliance-installment-plan-comparison/",
-   "impr": 288,
-   "clicks": 12,
-   "gap_impr": 274,
+   "impr": 308,
+   "clicks": 15,
+   "gap_impr": 294,
    "gap_keywords": [
     {
      "keyword": "가전구독 렌탈이모 1위 최저가격",
@@ -32,7 +32,7 @@
     },
     {
      "keyword": "가전 렌트 할부 비교",
-     "impr": 22,
+     "impr": 30,
      "cover": 0.43,
      "missing": [
       "렌트"
@@ -45,6 +45,14 @@
      "missing": [
       "전자기기",
       "차이"
+     ]
+    },
+    {
+     "keyword": "냉장고할부와렌탈비교",
+     "impr": 12,
+     "cover": 0.33,
+     "missing": [
+      "냉장고할부와렌탈비교"
      ]
     },
     {
@@ -62,10 +70,18 @@
    "post_id": 325,
    "title": "통돌이 미니세탁기 삶음 기능, 3kg와 5kg 중 어느 쪽을 포기해야 하나",
    "link": "https://pickdam.com/single-household-mini-washer-boil-wash/",
-   "impr": 128,
-   "clicks": 4,
-   "gap_impr": 45,
+   "impr": 218,
+   "clicks": 9,
+   "gap_impr": 135,
    "gap_keywords": [
+    {
+     "keyword": "삶는 세탁기 5kg",
+     "impr": 60,
+     "cover": 0.57,
+     "missing": [
+      "삶는"
+     ]
+    },
     {
      "keyword": "1인가구 세탁기",
      "impr": 33,
@@ -73,6 +89,12 @@
      "missing": [
       "1인가구"
      ]
+    },
+    {
+     "keyword": "미니 통돌이 세탁기 5kg",
+     "impr": 30,
+     "cover": 0.7,
+     "missing": []
     },
     {
      "keyword": "1인 세탁기 추천",
@@ -84,19 +106,19 @@
      ]
     }
    ],
-   "gap_share": 0.35
+   "gap_share": 0.62
   },
   {
    "post_id": 211,
    "title": "비데 설치 비용 아끼는 자가 설치, 분기밸브부터 확인하세요",
    "link": "https://pickdam.com/bidet-self-installation-check-valve/",
-   "impr": 312,
-   "clicks": 8,
-   "gap_impr": 41,
+   "impr": 515,
+   "clicks": 12,
+   "gap_impr": 42,
    "gap_keywords": [
     {
      "keyword": "비데설치기사부르는법",
-     "impr": 34,
+     "impr": 35,
      "cover": 0.33,
      "missing": [
       "비데설치기사부르는법"
@@ -111,7 +133,7 @@
      ]
     }
    ],
-   "gap_share": 0.13
+   "gap_share": 0.08
   },
   {
    "post_id": 332,
@@ -131,6 +153,16 @@
     }
    ],
    "gap_share": 0.05
+  },
+  {
+   "post_id": 51,
+   "title": "고효율 가전 환급 최대 30만원, 올해 안에 받으려면 충족할 4가지 조건",
+   "link": "https://pickdam.com/high-efficiency-appliance-energy-cashback-2026-09/",
+   "impr": 1,
+   "clicks": 2,
+   "gap_impr": 0,
+   "gap_keywords": [],
+   "gap_share": 0.0
   },
   {
    "post_id": 455,
@@ -156,8 +188,8 @@
  "keywords": [
   {
    "keyword": "비데설치비용",
-   "impr": 189,
-   "clicks": 3,
+   "impr": 379,
+   "clicks": 5,
    "post_id": 211,
    "matched": "지정",
    "title": "비데 설치 비용 아끼는 자가 설치, 분기밸브부터 확인하세요",
@@ -167,8 +199,34 @@
    "missing": []
   },
   {
+   "keyword": "미니 통돌이 세탁기 5kg",
+   "impr": 30,
+   "clicks": 3,
+   "post_id": 325,
+   "matched": "지정",
+   "title": "통돌이 미니세탁기 삶음 기능, 3kg와 5kg 중 어느 쪽을 포기해야 하나",
+   "link": "https://pickdam.com/single-household-mini-washer-boil-wash/",
+   "cover": 0.7,
+   "verdict": "일부만",
+   "missing": []
+  },
+  {
+   "keyword": "삶는 세탁기 5kg",
+   "impr": 60,
+   "clicks": 2,
+   "post_id": 325,
+   "matched": "지정",
+   "title": "통돌이 미니세탁기 삶음 기능, 3kg와 5kg 중 어느 쪽을 포기해야 하나",
+   "link": "https://pickdam.com/single-household-mini-washer-boil-wash/",
+   "cover": 0.57,
+   "verdict": "일부만",
+   "missing": [
+    "삶는"
+   ]
+  },
+  {
    "keyword": "비데설치기사부르는법",
-   "impr": 34,
+   "impr": 35,
    "clicks": 2,
    "post_id": 211,
    "matched": "지정",
@@ -179,6 +237,46 @@
    "missing": [
     "비데설치기사부르는법"
    ]
+  },
+  {
+   "keyword": "가전 렌트 할부 비교",
+   "impr": 30,
+   "clicks": 2,
+   "post_id": 63,
+   "matched": "지정",
+   "title": "가전 장기 무이자 할부 24개월, 200만원 조건과 구독·렌탈 총액 비교",
+   "link": "https://pickdam.com/new-appliance-installment-plan-comparison/",
+   "cover": 0.43,
+   "verdict": "일부만",
+   "missing": [
+    "렌트"
+   ]
+  },
+  {
+   "keyword": "냉장고할부와렌탈비교",
+   "impr": 12,
+   "clicks": 2,
+   "post_id": 63,
+   "matched": "지정",
+   "title": "가전 장기 무이자 할부 24개월, 200만원 조건과 구독·렌탈 총액 비교",
+   "link": "https://pickdam.com/new-appliance-installment-plan-comparison/",
+   "cover": 0.33,
+   "verdict": "제목에 없음",
+   "missing": [
+    "냉장고할부와렌탈비교"
+   ]
+  },
+  {
+   "keyword": "비데 설치비",
+   "impr": 12,
+   "clicks": 2,
+   "post_id": 211,
+   "matched": "지정",
+   "title": "비데 설치 비용 아끼는 자가 설치, 분기밸브부터 확인하세요",
+   "link": "https://pickdam.com/bidet-self-installation-check-valve/",
+   "cover": 1.0,
+   "verdict": "제목에 있음",
+   "missing": []
   },
   {
    "keyword": "가전 장기할부",
@@ -219,6 +317,22 @@
    "cover": 0.8,
    "verdict": "제목에 있음",
    "missing": []
+  },
+  {
+   "keyword": "rakukivo 고효율 가전 지원 프로모션",
+   "impr": 1,
+   "clicks": 2,
+   "post_id": 51,
+   "matched": "지정",
+   "title": "고효율 가전 환급 최대 30만원, 올해 안에 받으려면 충족할 4가지 조건",
+   "link": "https://pickdam.com/high-efficiency-appliance-energy-cashback-2026-09/",
+   "cover": 0.22,
+   "verdict": "제목에 없음",
+   "missing": [
+    "rakukivo",
+    "지원",
+    "프로모션"
+   ]
   },
   {
    "keyword": "가전구독 렌탈이모 1위 최저가격",
@@ -311,20 +425,6 @@
    "verdict": "제목에 없음",
    "missing": [
     "1인가구"
-   ]
-  },
-  {
-   "keyword": "가전 렌트 할부 비교",
-   "impr": 22,
-   "clicks": 1,
-   "post_id": 63,
-   "matched": "지정",
-   "title": "가전 장기 무이자 할부 24개월, 200만원 조건과 구독·렌탈 총액 비교",
-   "link": "https://pickdam.com/new-appliance-installment-plan-comparison/",
-   "cover": 0.43,
-   "verdict": "일부만",
-   "missing": [
-    "렌트"
    ]
   },
   {

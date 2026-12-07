@@ -1,16 +1,74 @@
 {
- "at": "2026-11-30 11:48",
+ "at": "2026-12-07 11:41",
  "site": "pickdam.com",
  "days": 30,
  "total": {
-  "posts": 22,
-  "source": 0,
+  "posts": 24,
+  "source": 1,
   "experience": 0,
-  "money": 13,
+  "money": 17,
   "title_money": 1,
-  "clean": 9
+  "clean": 7
  },
  "rows": [
+  {
+   "id": 1005,
+   "date": "2026-12-04",
+   "title": "주방 서랍 속 굴러다니는 계량스푼, 일반형 링 세트 대신 15mm 납작한 3-in-1 접이식으로 바꿔야 하는 이유",
+   "link": "https://pickdam.com/foldable-measuring-spoon-3in1/",
+   "title_money": false,
+   "n": {
+    "source": 0,
+    "experience": 0,
+    "money": 4
+   },
+   "ex": {
+    "source": [],
+    "experience": [],
+    "money": [
+     "가격대는 대략 3,000원대에서 15,000원까지 다양하게 형성되어 있으며, 브랜드와 포함된 눈금의 세밀함에 따라 차이가 납니다.",
+     "무게 역시 평균 30g에서 50g 사이로 매우 가벼워 손목에 무리를 주지 않으며, 서랍 속에서 차지하는 체적을 기존 방식 대비 최대 70% 이상 줄여주는 효과를 "
+    ]
+   }
+  },
+  {
+   "id": 996,
+   "date": "2026-12-03",
+   "title": "자동 디스펜서 손세정기 배터리 방전 주기와 노즐 막힘 해결을 위한 4가지 관리법",
+   "link": "https://pickdam.com/auto-dispenser-cleaning-battery/",
+   "title_money": false,
+   "n": {
+    "source": 0,
+    "experience": 0,
+    "money": 1
+   },
+   "ex": {
+    "source": [],
+    "experience": [],
+    "money": [
+     "시중에서 판매되는 보급형 모델의 가격대는 보통 1만 5천 원에서 4만 원 선으로 형성되어 있으며, 올바른 유지보수를 거치면 평균 수명을 2년 이상 연장할 수 있습"
+    ]
+   }
+  },
+  {
+   "id": 988,
+   "date": "2026-11-30",
+   "title": "자동 회전 믹스컵 충전식 1년 만에 고장 나는 이유, IPX7 방수 등급과 300회 충전 수명 관리법",
+   "link": "https://pickdam.com/auto-mixing-cup-battery-waterproof/",
+   "title_money": false,
+   "n": {
+    "source": 0,
+    "experience": 0,
+    "money": 1
+   },
+   "ex": {
+    "source": [],
+    "experience": [],
+    "money": [
+     "특히 가격대가 2만 원에서 5만 원 사이인 보급형 충전식 믹스컵은 방수 코팅 처리가 얇기 때문에 작은 수분 유입에도 민감하게 반응합니다."
+    ]
+   }
+  },
   {
    "id": 982,
    "date": "2026-11-27",
@@ -246,12 +304,14 @@
    "n": {
     "source": 0,
     "experience": 0,
-    "money": 0
+    "money": 1
    },
    "ex": {
     "source": [],
     "experience": [],
-    "money": []
+    "money": [
+     "단순 커팅 및 캠핑용: 무게가 가볍고 5,490원대의 저렴한 가격대를 원한다면 K405 모델을 선택하세요."
+    ]
    }
   },
   {
@@ -261,14 +321,18 @@
    "link": "https://pickdam.com/trend-auto-mix-cup-top3/",
    "title_money": false,
    "n": {
-    "source": 0,
+    "source": 1,
     "experience": 0,
-    "money": 0
+    "money": 1
    },
    "ex": {
-    "source": [],
+    "source": [
+     "관련 공식 자료는 아래에서 확인할 수 있습니다."
+    ],
     "experience": [],
-    "money": []
+    "money": [
+     "책상 위에서 커피나 가루 차를 탈 용도라면: 온도가 표시되고 크기가 적당한 17,900원대의 ROYAI ONE 제품이 유리합니다."
+    ]
    }
   },
   {
@@ -398,26 +462,6 @@
     "money": [
      "유리창 표면 온도가 10도 아래로 떨어지면 실내 난방열의 약 30%가 창문을 통해 그대로 빠져나갑니다.",
      "시중에서 흔히 구하는 4mm 규격은 단층 필름 사이에 에어캡이 들어간 구조로, 1m x 10m 한 롤 기준 2026년 확인 시세로 약 7천 원에서 9천 원 사이에"
-    ]
-   }
-  },
-  {
-   "id": 724,
-   "date": "2026-11-02",
-   "title": "원룸 싱글 침대 전기장판 살 때 전자파 없는 EMF 인증과 세탁 가능 여부 안 따지면 후회할까?",
-   "link": "https://pickdam.com/one-room-single-electric-blanket-emf-washable/",
-   "title_money": false,
-   "n": {
-    "source": 0,
-    "experience": 0,
-    "money": 2
-   },
-   "ex": {
-    "source": [],
-    "experience": [],
-    "money": [
-     "원룸 주택용 저압 기준 기본 누진 구간 내에서는 월 전기요금이 3,000~5,000원 안팎으로 떨어집니다.",
-     "2026년 기준 4만 원대부터 9만 원대까지 다양한 제품이 있습니다."
     ]
    }
   }
