@@ -1,6 +1,6 @@
 {
- "at": "2026-12-04T20:38:58",
- "n": 64,
+ "at": "2026-12-07T12:03:05",
+ "n": 65,
  "avg": 98,
  "fails": [],
  "auto_repair": true,
@@ -8,9 +8,13 @@
  "repair_fail": [],
  "defaults": [],
  "noimgv2": {
-  "n": 54,
-  "of": 64,
+  "n": 55,
+  "of": 65,
   "posts": [
+   {
+    "id": 1011,
+    "title": "원룸 미니 김치냉장고 39L 뚜껑형 vs 스탠드형, 가로폭 50cm 틈새"
+   },
    {
     "id": 1005,
     "title": "주방 서랍 속 굴러다니는 계량스푼, 일반형 링 세트 대신 15mm 납작한"
@@ -86,10 +90,6 @@
    {
     "id": 806,
     "title": "이번 주 유행템 5가지 (11월 17일 집계)"
-   },
-   {
-    "id": 705,
-    "title": "차량용 공기청정기 필터, 3개월 교체 놓치면 실내 미세먼지 2배 폭증하는"
    }
   ]
  },
@@ -98,9 +98,9 @@
   "posts": []
  },
  "link_coverage": {
-  "of": 64,
-  "matched": 47,
-  "linked": 47,
+  "of": 65,
+  "matched": 48,
+  "linked": 48,
   "unmatched": 17
  },
  "link_fill": {
@@ -117,11 +117,6 @@
    "key": "김치통",
    "name": "김치통",
    "search": "김치통 4L"
-  },
-  {
-   "key": "미니김치냉장고",
-   "name": "미니 김치냉장고 (39L 뚜껑형)",
-   "search": "미니 김치냉장고"
   },
   {
    "key": "분리수거함",
@@ -306,11 +301,22 @@
     "title": "픽담 주제별 가이드"
    }
   ],
-  "of": 64
+  "of": 65
  },
  "seo": {
-  "cat_set": [],
-  "bc_added": [],
+  "cat_set": [
+   {
+    "id": 1011,
+    "title": "원룸 미니 김치냉장고 39L 뚜껑형 vs 스탠드형, 가로폭 50cm 틈새",
+    "cat": "가전 구매·렌탈"
+   }
+  ],
+  "bc_added": [
+   {
+    "id": 1011,
+    "title": "원룸 미니 김치냉장고 39L 뚜껑형 vs 스탠드형, 가로폭 50cm 틈새"
+   }
+  ],
   "title_set": [],
   "desc_set": [],
   "romaja_slug": [
@@ -330,13 +336,13 @@
  },
  "sitemap": {
   "checked": true,
-  "urls": 65,
-  "posts": 64,
+  "urls": 66,
+  "posts": 65,
   "missing_n": 0,
   "missing": [],
   "ghost_urls": [],
   "cached_suspect": false,
-  "lastmod_max": "2026-12-04T10:59:33+00:00",
-  "post_modified_max": "2026-12-04T10:59:33"
+  "lastmod_max": "2026-12-07T03:02:59+00:00",
+  "post_modified_max": "2026-12-07T02:56:03"
  }
 }
