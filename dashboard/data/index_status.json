@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T12:01:42",
+ "updated_at": "2026-12-07T13:21:29",
  "site": "https://pickdam.com",
  "checked": 36,
  "indexed": 13,
@@ -9,7 +9,7 @@
  "intended": 36,
  "posts_diag": {
   "http": 200,
-  "body_head": "[{\"modified\":\"2026-12-07T11:56:03\",\"link\":\"https:\\/\\/pickdam.com\\/mini-kimchi-refrigerator-39l\\/\"},{\"modified\":\"2026-12-"
+  "body_head": "[{\"modified\":\"2026-12-07T12:02:59\",\"link\":\"https:\\/\\/pickdam.com\\/mini-kimchi-refrigerator-39l\\/\"},{\"modified\":\"2026-12-"
  },
  "posts_n": 65,
  "results": [
@@ -22,19 +22,19 @@
   {
    "url": "https://pickdam.com/mini-kimchi-refrigerator-39l/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
    "url": "https://pickdam.com/foldable-measuring-spoon-3in1/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
    "url": "https://pickdam.com/trend-carbon-mat/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
@@ -82,13 +82,13 @@
   {
    "url": "https://pickdam.com/trend-folding-measuring-spoon/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
    "url": "https://pickdam.com/trend-auto-dispenser/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
@@ -124,7 +124,7 @@
   {
    "url": "https://pickdam.com/mini-dishwasher-3pin-comparison/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -184,13 +184,13 @@
   {
    "url": "https://pickdam.com/window-insulation-bubble-wrap-4mm-8mm/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
    "url": "https://pickdam.com/bathroom-mini-heater-tips/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {

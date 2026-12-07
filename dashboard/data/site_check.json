@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T12:03:05",
+ "at": "2026-12-07T13:22:32",
  "n": 65,
  "avg": 98,
  "fails": [],
@@ -304,19 +304,8 @@
   "of": 65
  },
  "seo": {
-  "cat_set": [
-   {
-    "id": 1011,
-    "title": "원룸 미니 김치냉장고 39L 뚜껑형 vs 스탠드형, 가로폭 50cm 틈새",
-    "cat": "가전 구매·렌탈"
-   }
-  ],
-  "bc_added": [
-   {
-    "id": 1011,
-    "title": "원룸 미니 김치냉장고 39L 뚜껑형 vs 스탠드형, 가로폭 50cm 틈새"
-   }
-  ],
+  "cat_set": [],
+  "bc_added": [],
   "title_set": [],
   "desc_set": [],
   "romaja_slug": [
@@ -343,6 +332,6 @@
   "ghost_urls": [],
   "cached_suspect": false,
   "lastmod_max": "2026-12-07T03:02:59+00:00",
-  "post_modified_max": "2026-12-07T02:56:03"
+  "post_modified_max": "2026-12-07T03:02:59"
  }
 }

@@ -4,21 +4,5 @@
  "widget_len": 211,
  "env_COUPANG_ENABLED": "",
  "file_loaded": true,
- "file_enabled": false,
- "apply_trace": [
-  {
-   "stage": "진입",
-   "title": "원룸 미니 김치냉장고 39L 뚜껑형 vs 스탠드형,",
-   "enabled": false,
-   "widget_len": 211,
-   "h2": 6
-  },
-  {
-   "stage": "중단:enabled=False",
-   "title": "원룸 미니 김치냉장고 39L 뚜껑형 vs 스탠드형,",
-   "enabled": false,
-   "widget_len": 211,
-   "h2": 6
-  }
- ]
+ "file_enabled": false
 }
