@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-09",
   "search_console": {
     "queries": [
       {
@@ -38,9 +38,24 @@
         "impressions": 1
       },
       {
-        "query": "세탁기 구독 vs 할부 구매 비교해주세요",
+        "query": "비데 설치 가격",
+        "clicks": 0,
+        "impressions": 1
+      },
+      {
+        "query": "비데 설치 비용",
         "clicks": 0,
         "impressions": 2
+      },
+      {
+        "query": "세탁기 구독 vs 무이자 할부 어떤 게 유리한가요?",
+        "clicks": 0,
+        "impressions": 1
+      },
+      {
+        "query": "세탁기 구독 vs 할부 구매 비교해주세요",
+        "clicks": 0,
+        "impressions": 4
       },
       {
         "query": "세탁기 구독과 렌탈의 차이점은 무엇인가요?",
@@ -51,6 +66,16 @@
         "query": "세탁기 구독료는 월 얼마 정도 나오나요?",
         "clicks": 0,
         "impressions": 2
+      },
+      {
+        "query": "세탁기 구독료에 포함되는 서비스는 무엇인가요?",
+        "clicks": 0,
+        "impressions": 1
+      },
+      {
+        "query": "온풍기 단점",
+        "clicks": 0,
+        "impressions": 1
       },
       {
         "query": "음식물처리기 필터 교체 주기",
@@ -65,7 +90,7 @@
       {
         "query": "정수기 필터 교체",
         "clicks": 0,
-        "impressions": 19
+        "impressions": 24
       },
       {
         "query": "정수기 필터 교체 방법",
@@ -91,22 +116,27 @@
         "query": "정수기필터교체방법",
         "clicks": 0,
         "impressions": 1
+      },
+      {
+        "query": "현관 센서등 교체 비용",
+        "clicks": 0,
+        "impressions": 1
       }
     ],
     "pages": [
       {
         "page": "https://pickdam.com/folding-bluetooth-keyboard-fix/",
         "clicks": 4,
-        "impressions": 7,
-        "ctr": 57.14,
-        "position": 14
+        "impressions": 8,
+        "ctr": 50.0,
+        "position": 12.2
       },
       {
         "page": "https://pickdam.com/entryway-sensor-light-electricity-cost/",
-        "clicks": 1,
-        "impressions": 13,
-        "ctr": 7.69,
-        "position": 5.5
+        "clicks": 2,
+        "impressions": 12,
+        "ctr": 16.67,
+        "position": 11.2
       },
       {
         "page": "https://pickdam.com/mini-dryer-electricity-cost-2026/",
@@ -118,8 +148,8 @@
       {
         "page": "https://pickdam.com/window-insulation-bubble-wrap-windproof-vinyl-comparison/",
         "clicks": 1,
-        "impressions": 64,
-        "ctr": 1.56,
+        "impressions": 57,
+        "ctr": 1.75,
         "position": 5.9
       },
       {
@@ -139,9 +169,9 @@
       {
         "page": "https://pickdam.com/bathroom-mini/",
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 3,
         "ctr": 0,
-        "position": 9
+        "position": 8
       },
       {
         "page": "https://pickdam.com/bedroom-lamp-guide/",
@@ -153,37 +183,30 @@
       {
         "page": "https://pickdam.com/bidet-self-installation-check-valve/",
         "clicks": 0,
-        "impressions": 12,
+        "impressions": 13,
         "ctr": 0,
-        "position": 4.5
+        "position": 16.5
       },
       {
         "page": "https://pickdam.com/bidet-self-installation-cost-saving-tips/",
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 3,
         "ctr": 0,
-        "position": 6
+        "position": 6.7
       },
       {
         "page": "https://pickdam.com/can-opener-comparison-types/",
         "clicks": 0,
-        "impressions": 5,
+        "impressions": 6,
         "ctr": 0,
-        "position": 2.6
-      },
-      {
-        "page": "https://pickdam.com/car-air-purifier-choice/",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 5
+        "position": 3.2
       },
       {
         "page": "https://pickdam.com/door-draft-stopper-guide-2026/",
         "clicks": 0,
-        "impressions": 9,
+        "impressions": 7,
         "ctr": 0,
-        "position": 6.3
+        "position": 6
       },
       {
         "page": "https://pickdam.com/food-waste-disposer-deodorizing-filter-replacement/",
@@ -191,13 +214,6 @@
         "impressions": 8,
         "ctr": 0,
         "position": 19
-      },
-      {
-        "page": "https://pickdam.com/food-waste-disposer-rental-cancellation-fee/",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 2
       },
       {
         "page": "https://pickdam.com/kitchen-sliding-shelf-guide/",
@@ -209,16 +225,16 @@
       {
         "page": "https://pickdam.com/kitchen-tools-material-guide/",
         "clicks": 0,
-        "impressions": 13,
+        "impressions": 10,
         "ctr": 0,
-        "position": 16.7
+        "position": 18.5
       },
       {
         "page": "https://pickdam.com/new-appliance-installment-plan-comparison/",
         "clicks": 0,
-        "impressions": 15,
+        "impressions": 17,
         "ctr": 0,
-        "position": 4.3
+        "position": 4.1
       },
       {
         "page": "https://pickdam.com/one-person-food-disposer-install/",
@@ -237,9 +253,9 @@
       {
         "page": "https://pickdam.com/single-household-mini-induction-kitchen/",
         "clicks": 0,
-        "impressions": 9,
+        "impressions": 8,
         "ctr": 0,
-        "position": 9.6
+        "position": 9.9
       },
       {
         "page": "https://pickdam.com/sink-door-hinge-replace-cost/",
@@ -249,52 +265,49 @@
         "position": 9
       },
       {
+        "page": "https://pickdam.com/washer-filter-cleaning-guide/",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 18
+      },
+      {
         "page": "https://pickdam.com/washer-rental-vs-installment-comparison/",
         "clicks": 0,
-        "impressions": 8,
+        "impressions": 12,
         "ctr": 0,
-        "position": 61.9
+        "position": 66.8
       },
       {
         "page": "https://pickdam.com/water-purifier-filter-replacement-guide-2026/",
         "clicks": 0,
-        "impressions": 37,
+        "impressions": 42,
         "ctr": 0,
-        "position": 44.3
+        "position": 44.7
       }
     ],
     "site_form": "sc-domain:pickdam.com",
     "totals": {
       "d28": {
-        "clicks": 7,
-        "impressions": 227,
-        "ctr": 3.08,
-        "position": 16.1
+        "clicks": 8,
+        "impressions": 228,
+        "ctr": 3.51,
+        "position": 19.1
       },
       "d90": {
-        "clicks": 40,
-        "impressions": 1247,
-        "ctr": 3.21,
-        "position": 10.1
+        "clicks": 41,
+        "impressions": 1272,
+        "ctr": 3.22,
+        "position": 10.6
       },
       "prev28": {
-        "clicks": 17,
-        "impressions": 535,
-        "ctr": 3.18,
+        "clicks": 16,
+        "impressions": 520,
+        "ctr": 3.08,
         "position": 8.4
       }
     },
     "daily": [
-      {
-        "date": "2026-09-06",
-        "clicks": 0,
-        "impressions": 0
-      },
-      {
-        "date": "2026-09-07",
-        "clicks": 0,
-        "impressions": 0
-      },
       {
         "date": "2026-09-08",
         "clicks": 0,
@@ -734,11 +747,26 @@
         "date": "2026-12-04",
         "clicks": 0,
         "impressions": 6
+      },
+      {
+        "date": "2026-12-05",
+        "clicks": 0,
+        "impressions": 6
+      },
+      {
+        "date": "2026-12-06",
+        "clicks": 1,
+        "impressions": 10
+      },
+      {
+        "date": "2026-12-07",
+        "clicks": 0,
+        "impressions": 9
       }
     ],
     "range": {
-      "start": "2026-11-07",
-      "end": "2026-12-05",
+      "start": "2026-11-09",
+      "end": "2026-12-07",
       "days": 28
     }
   }

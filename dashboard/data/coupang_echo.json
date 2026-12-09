@@ -4,5 +4,21 @@
  "widget_len": 211,
  "env_COUPANG_ENABLED": "",
  "file_loaded": true,
- "file_enabled": false
+ "file_enabled": false,
+ "apply_trace": [
+  {
+   "stage": "진입",
+   "title": "원룸 3단 분리수거함 가로폭 25cm vs 35cm",
+   "enabled": false,
+   "widget_len": 211,
+   "h2": 6
+  },
+  {
+   "stage": "중단:enabled=False",
+   "title": "원룸 3단 분리수거함 가로폭 25cm vs 35cm",
+   "enabled": false,
+   "widget_len": 211,
+   "h2": 6
+  }
+ ]
 }

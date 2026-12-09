@@ -1,16 +1,20 @@
 {
- "at": "2026-12-07T13:22:32",
- "n": 65,
- "avg": 98,
+ "at": "2026-12-09T15:18:11",
+ "n": 66,
+ "avg": 99,
  "fails": [],
  "auto_repair": true,
  "repaired": [],
  "repair_fail": [],
  "defaults": [],
  "noimgv2": {
-  "n": 55,
-  "of": 65,
+  "n": 56,
+  "of": 66,
   "posts": [
+   {
+    "id": 1019,
+    "title": "원룸 3단 분리수거함 가로폭 25cm vs 35cm, 싱크대 옆 틈새에 "
+   },
    {
     "id": 1011,
     "title": "원룸 미니 김치냉장고 39L 뚜껑형 vs 스탠드형, 가로폭 50cm 틈새"
@@ -86,10 +90,6 @@
    {
     "id": 873,
     "title": "자동 디스펜서 톱3 비교 — 가격·배송·차이점"
-   },
-   {
-    "id": 806,
-    "title": "이번 주 유행템 5가지 (11월 17일 집계)"
    }
   ]
  },
@@ -98,9 +98,9 @@
   "posts": []
  },
  "link_coverage": {
-  "of": 65,
-  "matched": 48,
-  "linked": 48,
+  "of": 66,
+  "matched": 49,
+  "linked": 49,
   "unmatched": 17
  },
  "link_fill": {
@@ -117,11 +117,6 @@
    "key": "김치통",
    "name": "김치통",
    "search": "김치통 4L"
-  },
-  {
-   "key": "분리수거함",
-   "name": "재활용 분리수거함 (3단)",
-   "search": "원룸 분리수거함"
   },
   {
    "key": "멀티쿠커",
@@ -229,6 +224,11 @@
   ],
   "few_images": [
    {
+    "id": 1019,
+    "title": "원룸 3단 분리수거함 가로폭 25cm vs 35cm, 싱크대 옆 틈새에 ",
+    "n": 2
+   },
+   {
     "id": 925,
     "title": "탄소매트 퀸, 지금 얼마에 살 수 있나 (가격·배송 정리)",
     "n": 1
@@ -301,11 +301,22 @@
     "title": "픽담 주제별 가이드"
    }
   ],
-  "of": 65
+  "of": 66
  },
  "seo": {
-  "cat_set": [],
-  "bc_added": [],
+  "cat_set": [
+   {
+    "id": 1019,
+    "title": "원룸 3단 분리수거함 가로폭 25cm vs 35cm, 싱크대 옆 틈새에 ",
+    "cat": "가전 구매·렌탈"
+   }
+  ],
+  "bc_added": [
+   {
+    "id": 1019,
+    "title": "원룸 3단 분리수거함 가로폭 25cm vs 35cm, 싱크대 옆 틈새에 "
+   }
+  ],
   "title_set": [],
   "desc_set": [],
   "romaja_slug": [
@@ -325,13 +336,13 @@
  },
  "sitemap": {
   "checked": true,
-  "urls": 66,
-  "posts": 65,
+  "urls": 67,
+  "posts": 66,
   "missing_n": 0,
   "missing": [],
   "ghost_urls": [],
   "cached_suspect": false,
-  "lastmod_max": "2026-12-07T03:02:59+00:00",
-  "post_modified_max": "2026-12-07T03:02:59"
+  "lastmod_max": "2026-12-09T06:18:07+00:00",
+  "post_modified_max": "2026-12-09T06:12:58"
  }
 }
