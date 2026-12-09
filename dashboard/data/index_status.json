@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T15:16:53",
+ "updated_at": "2026-12-09T16:44:14",
  "site": "https://pickdam.com",
  "checked": 19,
  "indexed": 3,
@@ -9,7 +9,7 @@
  "intended": 19,
  "posts_diag": {
   "http": 200,
-  "body_head": "[{\"modified\":\"2026-12-09T15:12:58\",\"link\":\"https:\\/\\/pickdam.com\\/3-tier-recycling-bin-narrow-space\\/\"},{\"modified\":\"202"
+  "body_head": "[{\"modified\":\"2026-12-09T15:18:07\",\"link\":\"https:\\/\\/pickdam.com\\/3-tier-recycling-bin-narrow-space\\/\"},{\"modified\":\"202"
  },
  "posts_n": 66,
  "results": [
@@ -22,7 +22,7 @@
   {
    "url": "https://pickdam.com/3-tier-recycling-bin-narrow-space/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -46,19 +46,19 @@
   {
    "url": "https://pickdam.com/foldable-measuring-spoon-3in1/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
    "url": "https://pickdam.com/trend-carbon-mat/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
    "url": "https://pickdam.com/trend-cutting-board-scissors-top3/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -100,19 +100,19 @@
   {
    "url": "https://pickdam.com/trend-folding-measuring-spoon/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
    "url": "https://pickdam.com/trend-auto-dispenser/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
    "url": "https://pickdam.com/manual-bidet-vs-installed-bidet-cost/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
@@ -138,7 +138,7 @@
   {
    "url": "https://pickdam.com/privacy-policy/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {

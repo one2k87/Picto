@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T15:18:11",
+ "at": "2026-12-09T16:45:15",
  "n": 66,
  "avg": 99,
  "fails": [],
@@ -304,19 +304,8 @@
   "of": 66
  },
  "seo": {
-  "cat_set": [
-   {
-    "id": 1019,
-    "title": "원룸 3단 분리수거함 가로폭 25cm vs 35cm, 싱크대 옆 틈새에 ",
-    "cat": "가전 구매·렌탈"
-   }
-  ],
-  "bc_added": [
-   {
-    "id": 1019,
-    "title": "원룸 3단 분리수거함 가로폭 25cm vs 35cm, 싱크대 옆 틈새에 "
-   }
-  ],
+  "cat_set": [],
+  "bc_added": [],
   "title_set": [],
   "desc_set": [],
   "romaja_slug": [
@@ -343,6 +332,6 @@
   "ghost_urls": [],
   "cached_suspect": false,
   "lastmod_max": "2026-12-09T06:18:07+00:00",
-  "post_modified_max": "2026-12-09T06:12:58"
+  "post_modified_max": "2026-12-09T06:18:07"
  }
 }
