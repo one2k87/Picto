@@ -1,6 +1,6 @@
 {
- "at": "2026-12-09T16:45:15",
- "n": 66,
+ "at": "2026-12-11T20:17:06",
+ "n": 67,
  "avg": 99,
  "fails": [],
  "auto_repair": true,
@@ -8,9 +8,13 @@
  "repair_fail": [],
  "defaults": [],
  "noimgv2": {
-  "n": 56,
-  "of": 66,
+  "n": 57,
+  "of": 67,
   "posts": [
+   {
+    "id": 1027,
+    "title": "대림바스비데 자가 설치할 때 누수 막는 분기밸브 규격 확인 방법과 주의사"
+   },
    {
     "id": 1019,
     "title": "원룸 3단 분리수거함 가로폭 25cm vs 35cm, 싱크대 옆 틈새에 "
@@ -86,10 +90,6 @@
    {
     "id": 874,
     "title": "자동 섞이는 컵 톱3 비교 — 가격·배송·차이점"
-   },
-   {
-    "id": 873,
-    "title": "자동 디스펜서 톱3 비교 — 가격·배송·차이점"
    }
   ]
  },
@@ -98,9 +98,9 @@
   "posts": []
  },
  "link_coverage": {
-  "of": 66,
-  "matched": 49,
-  "linked": 49,
+  "of": 67,
+  "matched": 50,
+  "linked": 50,
   "unmatched": 17
  },
  "link_fill": {
@@ -145,6 +145,10 @@
    }
   ],
   "no_kokpick": [
+   {
+    "id": 1019,
+    "title": "원룸 3단 분리수거함 가로폭 25cm vs 35cm, 싱크대 옆 틈새에 "
+   },
    {
     "id": 947,
     "title": "이번 주 유행템 5가지 (11월 23일 집계)"
@@ -301,11 +305,22 @@
     "title": "픽담 주제별 가이드"
    }
   ],
-  "of": 66
+  "of": 67
  },
  "seo": {
-  "cat_set": [],
-  "bc_added": [],
+  "cat_set": [
+   {
+    "id": 1027,
+    "title": "대림바스비데 자가 설치할 때 누수 막는 분기밸브 규격 확인 방법과 주의사",
+    "cat": "비데·욕실"
+   }
+  ],
+  "bc_added": [
+   {
+    "id": 1027,
+    "title": "대림바스비데 자가 설치할 때 누수 막는 분기밸브 규격 확인 방법과 주의사"
+   }
+  ],
   "title_set": [],
   "desc_set": [],
   "romaja_slug": [
@@ -325,13 +340,13 @@
  },
  "sitemap": {
   "checked": true,
-  "urls": 67,
-  "posts": 66,
+  "urls": 68,
+  "posts": 67,
   "missing_n": 0,
   "missing": [],
   "ghost_urls": [],
   "cached_suspect": false,
-  "lastmod_max": "2026-12-09T06:18:07+00:00",
-  "post_modified_max": "2026-12-09T06:18:07"
+  "lastmod_max": "2026-12-11T11:17:03+00:00",
+  "post_modified_max": "2026-12-11T11:12:37"
  }
 }
