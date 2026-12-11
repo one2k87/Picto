@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T20:16:09",
+ "updated_at": "2026-12-11T21:05:24",
  "site": "https://pickdam.com",
  "checked": 16,
  "indexed": 2,
@@ -9,7 +9,7 @@
  "intended": 16,
  "posts_diag": {
   "http": 200,
-  "body_head": "[{\"modified\":\"2026-12-11T20:12:37\",\"link\":\"https:\\/\\/pickdam.com\\/daelim-bidet-branch-valve-install\\/\"},{\"modified\":\"202"
+  "body_head": "[{\"modified\":\"2026-12-11T20:17:03\",\"link\":\"https:\\/\\/pickdam.com\\/daelim-bidet-branch-valve-install\\/\"},{\"modified\":\"202"
  },
  "posts_n": 67,
  "results": [
@@ -22,7 +22,7 @@
   {
    "url": "https://pickdam.com/daelim-bidet-branch-valve-install/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -52,7 +52,7 @@
   {
    "url": "https://pickdam.com/mini-kimchi-refrigerator-39l/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -70,13 +70,13 @@
   {
    "url": "https://pickdam.com/trend-cutting-board-scissors-top3/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
    "url": "https://pickdam.com/auto-dispenser-cleaning-battery/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
@@ -88,7 +88,7 @@
   {
    "url": "https://pickdam.com/trend-auto-mix-cup-top3/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -106,7 +106,7 @@
   {
    "url": "https://pickdam.com/vacuum-replacement-criteria/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   }
  ],
@@ -120,7 +120,7 @@
   {
    "url": "https://pickdam.com/privacy-policy/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
