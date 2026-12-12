@@ -1,0 +1,10 @@
+{
+  "_why": "12/3 마크토 요청·12/12 대표 승인 — 탄소매트 비교 글에 리트리뷰 1호 영상(롱 H5DAgbwPF8Y)을 넣는다. 유튜브로 가는 href 는 달지 않는다(작동 점검 live_links 가 한국 1차 출처가 아닌 외부 링크를 잡는다) — 재생은 삽입 영상에서 한다.",
+  "post_id": 877,
+  "marker": "<!--patch:retrieview-877-2026-12-12-->",
+  "position": {
+    "before_nth_h2": 2
+  },
+  "html": "<div class=\"pick-video\" style=\"margin:24px 0\"><p style=\"margin:0 0 8px;font-weight:700\">영상으로 보기 — 쿠팡 탄소매트 판매량 상위 5개, 낮은 별점 리뷰 169개 정리</p><div style=\"position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:10px;background:#000\"><iframe src=\"https://www.youtube-nocookie.com/embed/H5DAgbwPF8Y\" title=\"쿠팡 탄소매트 추천 비교, 단점까지 — 리트리뷰\" loading=\"lazy\" allow=\"accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen style=\"position:absolute;top:0;left:0;width:100%;height:100%;border:0\"></iframe></div><p style=\"margin:8px 0 0;font-size:13px;color:#667085\">같은 품목(탄소매트)을 다룬 리트리뷰 채널 영상입니다(3분 31초). 영상은 판매량 상위 5개 기준이라 이 글의 3개와 제품 구성이 다를 수 있습니다.</p></div>",
+  "_hold": "2026-12-13 보류: 넣고 보니 '동영상을 재생할 수 없음 — 소유자가 다른 웹사이트에서 재생할 수 없도록 설정'이 떴다(pickdam.com 에서 nocookie·일반 주소 둘 다 확인). 리트리뷰 영상의 '퍼가기 허용'이 켜지면 이 파일을 data/post_patches/ 로 되돌려 다시 적용한다."
+}
