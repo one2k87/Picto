@@ -1,0 +1,14 @@
+{
+  "_why": "12/12 새 파트너스 계정(pickdamblog) 링크로 교체 — 미니세탁기",
+  "post_id": 325,
+  "replace": [
+    {
+      "old": "https://link.coupang.com/a/hzLJbvJDzM",
+      "new": "https://link.coupang.com/a/jqtctBPMn6"
+    },
+    {
+      "old": "https://img5c.coupangcdn.com/image/affiliate/banner/402966eaed9cb7b7f8d425032ee22d30@2x.jpg",
+      "new": "https://image1.coupangcdn.com/image/affiliate/banner/402966eaed9cb7b7f8d425032ee22d30@2x.jpg"
+    }
+  ]
+}

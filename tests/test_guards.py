@@ -225,6 +225,53 @@ def test_history_same_post_is_one_row():
     assert len(hist["articles"]) == 4            # 글번호가 없으면 합치지 않는다
 
 
+# ── 주간 유행템 리포트 ──────────────────────────────────────────────
+def test_trend_report_skips_instead_of_failing_when_links_short():
+    """링크가 하한에 못 미친 주는 발행하지 않되, 실패(exit 4)가 아니라 정상 종료한다(12/12 결정)."""
+    import tempfile
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "scripts"))
+    import weekly_trend_report as w
+    rows = [{"name": f"품목{i}", "keyword": f"검색어{i}", "channels": 2, "videos": 3, "views": 1000,
+             "rise": None, "price_band": "", "link": ("https://link.example/a" if i == 0 else "")}
+            for i in range(5)]
+    sent, published = [], []
+    saved = {k: getattr(w, k) for k in ("load_config", "load_daily", "from_daily", "eligible", "rank",
+                                         "enrich", "build", "PREVIEW", "PICK")}
+    import notify, publisher
+    o_send, o_pub = notify.send, publisher.publish_to_wordpress
+    tmp = tempfile.mkdtemp()
+    o_argv, o_cwd, o_sum = sys.argv, os.getcwd(), os.environ.get("GITHUB_STEP_SUMMARY")
+    try:
+        w.load_config = lambda: {"wordpress": {"enabled": True, "site_url": ""}}
+        w.load_daily = lambda: {"date": "2026-12-12"}
+        w.from_daily = lambda d: rows
+        w.eligible = w.rank = lambda r: r
+        w.enrich = lambda r, cfg: r
+        w.build = lambda src, r, n: {"title": "t", "html": "<p>x</p>",
+                                     "_linked": sum(1 for x in r if x.get("link"))}
+        w.PREVIEW, w.PICK = os.path.join(tmp, "p.html"), os.path.join(tmp, "pick.json")
+        notify.send = lambda cfg, text: sent.append(text) or True
+        publisher.publish_to_wordpress = lambda *a, **k: published.append(1)
+        os.environ["GITHUB_STEP_SUMMARY"] = os.path.join(tmp, "summary.md")
+        os.chdir(tmp)
+        sys.argv = ["weekly_trend_report.py", "--publish"]
+        rc = w.main()
+        assert rc == 0, rc                                   # 빨간 실패가 아니다
+        assert not published                                 # 그래도 발행은 하지 않는다
+        assert sent and "품목1" in sent[0] and "품목0" not in sent[0]   # 링크 없는 품목만 알린다
+        body = open(os.environ["GITHUB_STEP_SUMMARY"], encoding="utf-8").read()
+        assert "건너뜀" in body and "품목4" in body
+    finally:
+        sys.argv = o_argv; os.chdir(o_cwd)
+        if o_sum is None:
+            os.environ.pop("GITHUB_STEP_SUMMARY", None)
+        else:
+            os.environ["GITHUB_STEP_SUMMARY"] = o_sum
+        notify.send, publisher.publish_to_wordpress = o_send, o_pub
+        for k, v in saved.items():
+            setattr(w, k, v)
+
+
 if __name__ == "__main__":
     fails = 0
     for name, fn in sorted(globals().items()):

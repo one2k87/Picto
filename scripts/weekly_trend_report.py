@@ -451,6 +451,32 @@ def link_block(rows):
     return "\n".join(lines)
 
 
+def _skip_for_links(cfg, src, rows, linked):
+    """링크가 하한에 못 미친 주 — 발행은 건너뛰고, 링크가 필요한 품목만 남긴다(경고·실행 요약·알림)."""
+    need = [r for r in rows if not r.get("link")]
+    names = ", ".join(r["name"] for r in need) or "없음"
+    print(f"::warning::이번 주 리포트는 건너뜁니다 — 링크 {linked}개(하한 {MIN_PUBLISH_LINKS}). "
+          f"링크가 필요한 품목 {len(need)}개: {names}")
+    block = link_block(rows)
+    summary = os.getenv("GITHUB_STEP_SUMMARY")
+    if summary:
+        try:
+            with open(summary, "a", encoding="utf-8") as f:
+                f.write(f"### 주간 유행템 리포트 — 건너뜀 (집계 {src})\n\n"
+                        f"링크 {linked}개 / 하한 {MIN_PUBLISH_LINKS}개. 고장이 아니라 링크가 모자란 주입니다.\n\n"
+                        f"```\n{block}\n```\n")
+        except OSError as e:
+            print(f"[skip] 실행 요약 기록 실패({type(e).__name__}) — 위 경고 줄에 같은 내용이 있다")
+    try:
+        import notify
+        lines = [f"[픽담] 주간 유행템 리포트 건너뜀 — 링크 {linked}개(하한 {MIN_PUBLISH_LINKS})",
+                 f"링크가 필요한 품목 {len(need)}개:"]
+        lines += [f"· {html.escape(str(r['name']))} (검색어: {html.escape(str(r['keyword']))})" for r in need]
+        notify.send(cfg, "\n".join(lines))
+    except Exception as e:  # 알림 실패가 실행을 빨갛게 만들면 안 된다
+        print(f"[skip] 알림 전송 실패({type(e).__name__}) — 건너뛰기는 그대로 진행")
+
+
 # ─── 실행 ────────────────────────────────────────────────────────────────────
 def main():
     publish = "--publish" in sys.argv
@@ -523,9 +549,11 @@ def main():
     if not (publish or update_id):
         return 0
     if art["_linked"] < MIN_PUBLISH_LINKS:
-        print(f"::error::링크가 {art['_linked']}개뿐이다(하한 {MIN_PUBLISH_LINKS}) — "
-              f"링크 없는 리포트는 수익이 0이라 발행하지 않는다")
-        return 4
+        # 2026-12-12(대표 결정): 링크가 모자란 주는 **실패가 아니라 건너뛰기**다.
+        # 발행하지 않는 것은 그대로다(링크 없는 리포트는 수익이 0). 다만 고장이 아닌데 빨간 불이 켜지면
+        # 진짜 고장과 구분되지 않는다(12/1·12/8 두 주 연속 exit 4). 필요한 품목만 남기고 정상 종료한다.
+        _skip_for_links(cfg, src, rows, art["_linked"])
+        return 0
     # 같은 주에 두 번 올리지 않는다(2026-11-23). 주소가 날짜로 정해져(weekly-trend-YYYYMMDD) 손으로 한 번
     # 올린 다음 날 예약 실행이 돌면 **같은 내용이 다른 주소로 한 편 더** 올라간다.
     # 확인 자체가 실패하면 올리지 않는다 — 중복이 더 나쁘다(11/22 에 중복 5편을 낸 것과 같은 원칙).

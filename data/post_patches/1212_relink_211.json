@@ -1,0 +1,18 @@
+{
+  "_why": "12/12 새 파트너스 계정(pickdamblog) 링크로 교체 — 비데",
+  "post_id": 211,
+  "replace": [
+    {
+      "old": "https://link.coupang.com/a/hzLrqCV8mG",
+      "new": "https://link.coupang.com/a/jqs4EdFfNc"
+    },
+    {
+      "old": "https://img5c.coupangcdn.com/image/affiliate/banner/6b59a7a3b268e3416f54631c7f2bd00e@2x.jpg",
+      "new": "https://image4.coupangcdn.com/image/affiliate/banner/856dcfe63482af854de9a320c9abe50f@2x.jpg"
+    },
+    {
+      "old": "alt=\"노비타 컴팩트 플러스 실속형 리모컨 전자식 위생 비데 자가설치, BD-SD600\"",
+      "new": "alt=\"노비타 컴팩트 플러스 실속형 리모컨 전자식 위생 비데 자가설치, BD-SD600, 고객직접설치\""
+    }
+  ]
+}

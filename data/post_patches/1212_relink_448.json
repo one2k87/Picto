@@ -1,0 +1,18 @@
+{
+  "_why": "12/12 새 파트너스 계정(pickdamblog) 링크로 교체 — 미니온풍기",
+  "post_id": 448,
+  "replace": [
+    {
+      "old": "https://link.coupang.com/a/hzLK8yNOHB",
+      "new": "https://link.coupang.com/a/jqtD6VqEBo"
+    },
+    {
+      "old": "https://image2.coupangcdn.com/image/affiliate/banner/9edd8f495e165eb9247b70ce23c26102@2x.jpg",
+      "new": "https://image8.coupangcdn.com/image/affiliate/banner/4c84ecbc726bb2f0e2acdb61dd493dd3@2x.jpg"
+    },
+    {
+      "old": "alt=\"한일 미니온풍기 가정용 욕실 사무실 화장실 온풍기 캠핑용 터치 HEF-1000UE, 상세페이지참조\"",
+      "new": "alt=\"한일 PTC 미니 온풍기, 화이트, HEF-1000UE\""
+    }
+  ]
+}

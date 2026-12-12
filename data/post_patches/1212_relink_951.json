@@ -1,0 +1,30 @@
+{
+  "_why": "12/12 새 파트너스 계정(pickdamblog) 링크로 교체 — 드럼세탁기 + 카드 가격 갱신 + SBS Biz 링크 걷어냄(작동 점검 live_links: 1차 출처 아님, 출처 문구만 남김)",
+  "post_id": 951,
+  "replace": [
+    {
+      "old": "https://link.coupang.com/a/iT8jSaD7Ia",
+      "new": "https://link.coupang.com/a/jqtHycumBg"
+    },
+    {
+      "old": "https://image15.coupangcdn.com/image/affiliate/banner/930a272b391c1a3c927ff9112b696fb8@2x.jpg",
+      "new": "https://image3.coupangcdn.com/image/affiliate/banner/930a272b391c1a3c927ff9112b696fb8@2x.jpg"
+    },
+    {
+      "old": "<strong style=\"font-size:1.15em\">797,050원</strong>",
+      "new": "<strong style=\"font-size:1.15em\">842,730원</strong>"
+    },
+    {
+      "old": "839,010원</span>",
+      "new": "887,090원</span>"
+    },
+    {
+      "old": "2026-11-23 기준 가격입니다",
+      "new": "2026-12-12 기준 가격입니다"
+    },
+    {
+      "old": "(<a href=\"https://biz.sbs.co.kr/amp/article/20000302837\" target=\"_blank\" rel=\"noopener nofollow\">SBS Biz 보도</a>)",
+      "new": "(SBS Biz 보도)"
+    }
+  ]
+}

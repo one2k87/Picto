@@ -1,0 +1,18 @@
+{
+  "_why": "12/12 새 파트너스 계정(pickdamblog) 링크로 교체 — 고효율가전",
+  "post_id": 51,
+  "replace": [
+    {
+      "old": "https://link.coupang.com/a/hzJtVDnNgO",
+      "new": "https://link.coupang.com/a/jqtAoQEGkK"
+    },
+    {
+      "old": "https://image5.coupangcdn.com/image/affiliate/banner/eada4ef5c24930556e98fd3ad4baf02c@2x.jpg",
+      "new": "https://image3.coupangcdn.com/image/affiliate/banner/c7a9c9b8a49a8a2100db3b3ec91659fe@2x.jpg"
+    },
+    {
+      "old": "alt=\"현대일렉트릭 국산 개별스위치 절전 멀티탭 4구 과부하차단 16A, 화이트, 1개, 1.5m\"",
+      "new": "alt=\"현대일렉트릭 국산 개별스위치 절전 멀티탭 4구 과부하차단 16A, 화이트, 1개, 3m\""
+    }
+  ]
+}

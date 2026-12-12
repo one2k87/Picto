@@ -1,0 +1,18 @@
+{
+  "_why": "12/12 새 파트너스 계정(pickdamblog) 링크로 교체 — 현관센서등",
+  "post_id": 332,
+  "replace": [
+    {
+      "old": "https://link.coupang.com/a/hzMasbycuq",
+      "new": "https://link.coupang.com/a/jqs8ekdk04"
+    },
+    {
+      "old": "https://img2c.coupangcdn.com/image/affiliate/banner/4d7aaaf204526d31b344ca214f7eb9fc@2x.jpg",
+      "new": "https://image7.coupangcdn.com/image/affiliate/banner/cd39be88488b979037dca125b7993c5e@2x.jpg"
+    },
+    {
+      "old": "alt=\"원목 무선 센서등 벽조명 자석 탈착 충전식 LED 조명 호두나무/물푸레나무 실내 인테리어 무드등 현관 복도 계단 부착식 무타공, 1개, 물푸레나무-화이트\"",
+      "new": "alt=\"원목 무선 센서등 벽조명 자석 탈착 충전식 LED 조명 호두나무/물푸레나무 실내 인테리어 무드등 현관 복도 계단 부착식 무타공, 1개, 호두나무-화이트+RGB\""
+    }
+  ]
+}

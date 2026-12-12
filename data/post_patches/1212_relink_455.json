@@ -1,0 +1,26 @@
+{
+  "_why": "12/12 새 파트너스 계정(pickdamblog) 링크로 교체 — 싱크대경첩 + 카드 가격 갱신",
+  "post_id": 455,
+  "replace": [
+    {
+      "old": "https://link.coupang.com/a/iT7gUgViKa",
+      "new": "https://link.coupang.com/a/jqtuMPqbQa"
+    },
+    {
+      "old": "https://image11.coupangcdn.com/image/affiliate/banner/da19903422d9101c6824b5abe4ab1c98@2x.jpg",
+      "new": "https://image7.coupangcdn.com/image/affiliate/banner/da19903422d9101c6824b5abe4ab1c98@2x.jpg"
+    },
+    {
+      "old": "<strong style=\"font-size:1.15em\">9,400원</strong>",
+      "new": "<strong style=\"font-size:1.15em\">9,300원</strong>"
+    },
+    {
+      "old": "9,900원</span> <span style=\"color:#c0392b\">5%</span>",
+      "new": "9,400원</span> <span style=\"color:#c0392b\">1%</span>"
+    },
+    {
+      "old": "2026-11-23 기준 가격입니다",
+      "new": "2026-12-12 기준 가격입니다"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "_why": "12/12 새 파트너스 계정(pickdamblog) 링크로 교체 — 접이식키보드",
+  "post_id": 355,
+  "replace": [
+    {
+      "old": "https://link.coupang.com/a/hzLVlIdP7Q",
+      "new": "https://link.coupang.com/a/jqtCcFAUma"
+    },
+    {
+      "old": "https://image6.coupangcdn.com/image/affiliate/banner/d6dfe5315daced8f367ed9d8c31a9909@2x.jpg",
+      "new": "https://image10.coupangcdn.com/image/affiliate/banner/d6dfe5315daced8f367ed9d8c31a9909@2x.jpg"
+    }
+  ]
+}
