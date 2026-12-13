@@ -1,8 +1,8 @@
 {
- "at": "2026-12-12T23:41:46",
+ "at": "2026-12-13T22:13:51",
  "posts": 67,
- "pass": 13,
- "fail": 2,
+ "pass": 14,
+ "fail": 1,
  "checks": [
   {
    "key": "sitemap",
@@ -24,7 +24,7 @@
    "key": "coupang_links",
    "title": "쿠팡 링크가 상품으로 연결되는가",
    "ok": true,
-   "evidence": "58개 전부 연결 (상품 52 · 검색·기획전 6)",
+   "evidence": "62개 전부 연결 (상품 56 · 검색·기획전 6)",
    "fix": "",
    "fix_by": "me"
   },
@@ -111,9 +111,9 @@
   {
    "key": "live_links",
    "title": "글에 실린 외부 링크가 전부 한국 1차 출처인가",
-   "ok": false,
-   "evidence": "외부 링크 48개 중 1개가 한국 1차 출처가 아닙니다 — #951 https://biz.sbs.co.kr/amp/article/20000302837",
-   "fix": "enrich-posts 를 clean_only=true 로 돌려 걷어내세요. 권위 도메인인데 품목과 무관한 경우는 drop 입력에 주소 조각을 넣으세요",
+   "ok": true,
+   "evidence": "67편의 외부 링크 47개 전부 한국 1차 출처 · 최신 글 #455 라이브 대조 일치(1개)",
+   "fix": "",
    "fix_by": "me"
   },
   {
