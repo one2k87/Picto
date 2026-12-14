@@ -1,6 +1,6 @@
 {
- "at": "2026-12-13T22:13:51",
- "posts": 67,
+ "at": "2026-12-14T22:54:07",
+ "posts": 68,
  "pass": 14,
  "fail": 1,
  "checks": [
@@ -8,7 +8,7 @@
    "key": "sitemap",
    "title": "사이트맵이 모든 글을 담고 있는가",
    "ok": true,
-   "evidence": "사이트맵 68개 · 발행 67편 · 누락 0",
+   "evidence": "사이트맵 69개 · 발행 68편 · 누락 0",
    "fix": "",
    "fix_by": "user"
   },
@@ -24,7 +24,7 @@
    "key": "coupang_links",
    "title": "쿠팡 링크가 상품으로 연결되는가",
    "ok": true,
-   "evidence": "62개 전부 연결 (상품 56 · 검색·기획전 6)",
+   "evidence": "63개 전부 연결 (상품 57 · 검색·기획전 6)",
    "fix": "",
    "fix_by": "me"
   },
@@ -32,7 +32,7 @@
    "key": "cards",
    "title": "상품 카드가 글마다 하나인가",
    "ok": true,
-   "evidence": "67편 전부 카드 1개 이하",
+   "evidence": "68편 전부 카드 1개 이하",
    "fix": "",
    "fix_by": "auto"
   },
@@ -40,7 +40,7 @@
    "key": "index",
    "title": "색인 검사가 모든 글을 보고 있는가",
    "ok": false,
-   "evidence": "색인 2/16 (12%)",
+   "evidence": "색인 14/29 (48%)",
    "fix": "미색인 글에 내부링크 보강 + 사이트맵 확인",
    "fix_by": "auto"
   },
@@ -56,7 +56,7 @@
    "key": "strategy",
    "title": "전략 피드백이 주제에 반영되는가",
    "ok": true,
-   "evidence": "winners 7건 반영 중",
+   "evidence": "winners 8건 반영 중",
    "fix": "",
    "fix_by": "auto"
   },
@@ -72,7 +72,7 @@
    "key": "disclosure",
    "title": "대가성 고지가 모든 글에 있는가",
    "ok": true,
-   "evidence": "67편 전부 보유",
+   "evidence": "68편 전부 보유",
    "fix": "",
    "fix_by": "auto"
   },
@@ -96,7 +96,7 @@
    "key": "silent_errors",
    "title": "매일 실행에 조용히 죽은 단계가 없는가",
    "ok": true,
-   "evidence": "마지막 실행(2026-12-11T21:06) 로그 73줄에 예외 흔적 없음",
+   "evidence": "마지막 실행(2026-12-14T19:49) 로그 73줄에 예외 흔적 없음",
    "fix": "",
    "fix_by": "me"
   },
@@ -112,7 +112,7 @@
    "key": "live_links",
    "title": "글에 실린 외부 링크가 전부 한국 1차 출처인가",
    "ok": true,
-   "evidence": "67편의 외부 링크 47개 전부 한국 1차 출처 · 최신 글 #455 라이브 대조 일치(1개)",
+   "evidence": "68편의 외부 링크 47개 전부 한국 1차 출처 · 최신 글 #455 라이브 대조 일치(1개)",
    "fix": "",
    "fix_by": "me"
   },
@@ -120,7 +120,7 @@
    "key": "llm_block",
    "title": "글 생성이 결제·한도로 막혀 있지 않은가",
    "ok": true,
-   "evidence": "2026-11-06T10:50 차단(unknown) 이후 2026-12-11T20:12 에 발행됨 — 해소",
+   "evidence": "2026-11-06T10:50 차단(unknown) 이후 2026-12-14T18:45 에 발행됨 — 해소",
    "fix": "",
    "fix_by": "user"
   }
