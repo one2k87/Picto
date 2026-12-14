@@ -1,6 +1,6 @@
 {
- "at": "2026-12-11T21:06:31",
- "n": 67,
+ "at": "2026-12-14T18:51:05",
+ "n": 68,
  "avg": 99,
  "fails": [],
  "auto_repair": true,
@@ -8,9 +8,13 @@
  "repair_fail": [],
  "defaults": [],
  "noimgv2": {
-  "n": 57,
-  "of": 67,
+  "n": 58,
+  "of": 68,
   "posts": [
+   {
+    "id": 1048,
+    "title": "현관 복도 무선센서등 건전지형 vs 충전식, 하루 점등 20회 기준 1년"
+   },
    {
     "id": 1027,
     "title": "대림바스비데 자가 설치할 때 누수 막는 분기밸브 규격 확인 방법과 주의사"
@@ -86,10 +90,6 @@
    {
     "id": 875,
     "title": "도마 가위 톱3 비교 — 가격·배송·차이점"
-   },
-   {
-    "id": 874,
-    "title": "자동 섞이는 컵 톱3 비교 — 가격·배송·차이점"
    }
   ]
  },
@@ -98,9 +98,9 @@
   "posts": []
  },
  "link_coverage": {
-  "of": 67,
-  "matched": 50,
-  "linked": 50,
+  "of": 68,
+  "matched": 51,
+  "linked": 51,
   "unmatched": 17
  },
  "link_fill": {
@@ -305,11 +305,22 @@
     "title": "픽담 주제별 가이드"
    }
   ],
-  "of": 67
+  "of": 68
  },
  "seo": {
-  "cat_set": [],
-  "bc_added": [],
+  "cat_set": [
+   {
+    "id": 1048,
+    "title": "현관 복도 무선센서등 건전지형 vs 충전식, 하루 점등 20회 기준 1년",
+    "cat": "가전 구매·렌탈"
+   }
+  ],
+  "bc_added": [
+   {
+    "id": 1048,
+    "title": "현관 복도 무선센서등 건전지형 vs 충전식, 하루 점등 20회 기준 1년"
+   }
+  ],
   "title_set": [],
   "desc_set": [],
   "romaja_slug": [
@@ -329,13 +340,13 @@
  },
  "sitemap": {
   "checked": true,
-  "urls": 68,
-  "posts": 67,
+  "urls": 69,
+  "posts": 68,
   "missing_n": 0,
   "missing": [],
   "ghost_urls": [],
   "cached_suspect": false,
-  "lastmod_max": "2026-12-11T11:17:03+00:00",
-  "post_modified_max": "2026-12-11T11:17:03"
+  "lastmod_max": "2026-12-14T09:51:02+00:00",
+  "post_modified_max": "2026-12-14T09:45:13"
  }
 }

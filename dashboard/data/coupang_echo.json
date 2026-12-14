@@ -4,5 +4,21 @@
  "widget_len": 211,
  "env_COUPANG_ENABLED": "",
  "file_loaded": true,
- "file_enabled": false
+ "file_enabled": false,
+ "apply_trace": [
+  {
+   "stage": "진입",
+   "title": "현관 복도 무선센서등 건전지형 vs 충전식, 하루 ",
+   "enabled": false,
+   "widget_len": 211,
+   "h2": 6
+  },
+  {
+   "stage": "중단:enabled=False",
+   "title": "현관 복도 무선센서등 건전지형 vs 충전식, 하루 ",
+   "enabled": false,
+   "widget_len": 211,
+   "h2": 6
+  }
+ ]
 }

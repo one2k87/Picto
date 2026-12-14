@@ -1,29 +1,119 @@
 {
- "updated_at": "2026-12-11T21:05:24",
+ "updated_at": "2026-12-14T18:50:01",
  "site": "https://pickdam.com",
- "checked": 16,
- "indexed": 2,
+ "checked": 29,
+ "indexed": 14,
  "ghosts": [],
  "site_form": "sc-domain:pickdam.com",
  "form_err": "https://pickdam.com/ → <HttpError 403 when requesting https://searchconsole.googleapis.com/v1/urlInspection/index:inspect?alt=json returned \"You do not own this site, or the inspected",
- "intended": 16,
+ "intended": 29,
  "posts_diag": {
   "http": 200,
-  "body_head": "[{\"modified\":\"2026-12-11T20:17:03\",\"link\":\"https:\\/\\/pickdam.com\\/daelim-bidet-branch-valve-install\\/\"},{\"modified\":\"202"
+  "body_head": "[{\"modified\":\"2026-12-14T18:45:13\",\"link\":\"https:\\/\\/pickdam.com\\/wireless-sensor-light-maintenance-cost\\/\"},{\"modified\""
  },
- "posts_n": 67,
+ "posts_n": 68,
  "results": [
   {
    "url": "https://pickdam.com/",
    "verdict": "PASS",
    "state": "Submitted and indexed",
+   "lastCrawl": "2026-12-14"
+  },
+  {
+   "url": "https://pickdam.com/wireless-sensor-light-maintenance-cost/",
+   "verdict": "NEUTRAL",
+   "state": "URL is unknown to Google",
+   "lastCrawl": ""
+  },
+  {
+   "url": "https://pickdam.com/trend-carbon-mat-top3/",
+   "verdict": "NEUTRAL",
+   "state": "URL is unknown to Google",
+   "lastCrawl": ""
+  },
+  {
+   "url": "https://pickdam.com/washer-rental-vs-installment-comparison/",
+   "verdict": "PASS",
+   "state": "Submitted and indexed",
+   "lastCrawl": "2026-11-23"
+  },
+  {
+   "url": "https://pickdam.com/new-appliance-installment-plan-comparison/",
+   "verdict": "PASS",
+   "state": "Submitted and indexed",
+   "lastCrawl": "2026-09-28"
+  },
+  {
+   "url": "https://pickdam.com/high-efficiency-appliance-energy-cashback-2026-09/",
+   "verdict": "PASS",
+   "state": "Submitted and indexed",
    "lastCrawl": "2026-12-06"
   },
   {
-   "url": "https://pickdam.com/daelim-bidet-branch-valve-install/",
+   "url": "https://pickdam.com/sink-door-hinge-replace-cost/",
+   "verdict": "PASS",
+   "state": "Submitted and indexed",
+   "lastCrawl": "2026-11-18"
+  },
+  {
+   "url": "https://pickdam.com/bathroom-mini/",
+   "verdict": "PASS",
+   "state": "Submitted and indexed",
+   "lastCrawl": "2026-12-01"
+  },
+  {
+   "url": "https://pickdam.com/single-household-mini-induction-kitchen/",
+   "verdict": "PASS",
+   "state": "Submitted and indexed",
+   "lastCrawl": "2026-12-01"
+  },
+  {
+   "url": "https://pickdam.com/folding-bluetooth-keyboard-fix/",
+   "verdict": "PASS",
+   "state": "Submitted and indexed",
+   "lastCrawl": "2026-11-17"
+  },
+  {
+   "url": "https://pickdam.com/sprayer-glass-plastic-kitchen/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
-   "lastCrawl": ""
+   "state": "Crawled - currently not indexed",
+   "lastCrawl": "2026-10-19"
+  },
+  {
+   "url": "https://pickdam.com/entryway-sensor-light-electricity-cost/",
+   "verdict": "PASS",
+   "state": "Submitted and indexed",
+   "lastCrawl": "2026-11-20"
+  },
+  {
+   "url": "https://pickdam.com/single-household-mini-washer-boil-wash/",
+   "verdict": "NEUTRAL",
+   "state": "Crawled - currently not indexed",
+   "lastCrawl": "2026-10-20"
+  },
+  {
+   "url": "https://pickdam.com/bidet-self-installation-check-valve/",
+   "verdict": "PASS",
+   "state": "Submitted and indexed",
+   "lastCrawl": "2026-12-04"
+  },
+  {
+   "url": "https://pickdam.com/bidet-self-installation-cost-saving-tips/",
+   "verdict": "PASS",
+   "state": "Submitted and indexed",
+   "lastCrawl": "2026-09-23"
+  },
+  {
+   "url": "https://pickdam.com/window-insulation-bubble-wrap-windproof-vinyl-comparison/",
+   "verdict": "PASS",
+   "state": "Submitted and indexed",
+   "lastCrawl": "2026-12-08"
+  },
+  {
+   "url": "https://pickdam.com/daelim-bidet-branch-valve-install/",
+   "verdict": "PASS",
+   "state": "Submitted and indexed",
+   "lastCrawl": "2026-12-11"
   },
   {
    "url": "https://pickdam.com/3-tier-recycling-bin-narrow-space/",
@@ -33,12 +123,6 @@
   },
   {
    "url": "https://pickdam.com/weekly-trend-20261117/",
-   "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
-   "lastCrawl": ""
-  },
-  {
-   "url": "https://pickdam.com/trend-carbon-mat-top3/",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "lastCrawl": ""
@@ -58,7 +142,7 @@
   {
    "url": "https://pickdam.com/foldable-measuring-spoon-3in1/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
@@ -76,7 +160,7 @@
   {
    "url": "https://pickdam.com/auto-dispenser-cleaning-battery/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -88,7 +172,7 @@
   {
    "url": "https://pickdam.com/trend-auto-mix-cup-top3/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
@@ -99,12 +183,6 @@
   },
   {
    "url": "https://pickdam.com/auto-mixing-cup-battery-waterproof/",
-   "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
-   "lastCrawl": ""
-  },
-  {
-   "url": "https://pickdam.com/vacuum-replacement-criteria/",
    "verdict": "NEUTRAL",
    "state": "Discovered - currently not indexed",
    "lastCrawl": ""
