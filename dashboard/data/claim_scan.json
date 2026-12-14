@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07 11:41",
+ "at": "2026-12-14 18:36",
  "site": "pickdam.com",
  "days": 30,
  "total": {
@@ -11,6 +11,60 @@
   "clean": 7
  },
  "rows": [
+  {
+   "id": 1027,
+   "date": "2026-12-11",
+   "title": "대림바스비데 자가 설치할 때 누수 막는 분기밸브 규격 확인 방법과 주의사항은 무엇일까요?",
+   "link": "https://pickdam.com/daelim-bidet-branch-valve-install/",
+   "title_money": false,
+   "n": {
+    "source": 0,
+    "experience": 0,
+    "money": 0
+   },
+   "ex": {
+    "source": [],
+    "experience": [],
+    "money": []
+   }
+  },
+  {
+   "id": 1019,
+   "date": "2026-12-09",
+   "title": "원룸 3단 분리수거함 가로폭 25cm vs 35cm, 싱크대 옆 틈새에 넣을 때 반드시 실측해야 하는 이유",
+   "link": "https://pickdam.com/3-tier-recycling-bin-narrow-space/",
+   "title_money": false,
+   "n": {
+    "source": 0,
+    "experience": 0,
+    "money": 0
+   },
+   "ex": {
+    "source": [],
+    "experience": [],
+    "money": []
+   }
+  },
+  {
+   "id": 1011,
+   "date": "2026-12-07",
+   "title": "원룸 미니 김치냉장고 39L 뚜껑형 vs 스탠드형, 가로폭 50cm 틈새에 넣을 때 반드시 재야 하는 높이 3가지",
+   "link": "https://pickdam.com/mini-kimchi-refrigerator-39l/",
+   "title_money": false,
+   "n": {
+    "source": 0,
+    "experience": 0,
+    "money": 2
+   },
+   "ex": {
+    "source": [],
+    "experience": [],
+    "money": [
+     "가격대는 대략 20만 원대에서 40만 원대 사이로 형성되어 있으며, 높이는 60cm에서 80cm 내외의 규격을 가집니다.",
+     "소형 뚜껑형 냉장고는 컴프레서 용량이 크지 않아 월 전기요금이 1,000원대에서 2,000원대 사이로 유지되는 경우가 많아 관리비 부담을 덜어줍니다."
+    ]
+   }
+  },
   {
    "id": 1005,
    "date": "2026-12-04",
@@ -115,7 +169,7 @@
    "n": {
     "source": 0,
     "experience": 0,
-    "money": 3
+    "money": 4
    },
    "ex": {
     "source": [],
@@ -265,13 +319,14 @@
    "n": {
     "source": 0,
     "experience": 0,
-    "money": 1
+    "money": 3
    },
    "ex": {
     "source": [],
     "experience": [],
     "money": [
-     "귀뚜라미는 11월 20일에 227,640원이었는데 이틀 만에 197,100원으로 30,540원 내렸고, 나비엔은 277,070원에서 284,280원으로 7,210"
+     "귀뚜라미는 11월 20일에 227,640원이었는데 이틀 만에 197,100원으로 30,540원 내렸고, 나비엔은 277,070원에서 284,280원으로 7,210",
+     "예산이 15만 원 이하이거나 가성비가 최우선이라면: 일신한일의료기 제품과 같이 상품평이 많고 가격부담이 적은 모델을 선택하세요."
     ]
    }
   },
@@ -284,14 +339,14 @@
    "n": {
     "source": 0,
     "experience": 0,
-    "money": 2
+    "money": 4
    },
    "ex": {
     "source": [],
     "experience": [],
     "money": [
-     "3세트 묶음이라 총액은 가장 높지만 1세트당 약 6,300원입니다.",
-     "다만 3세트는 19,000원이라 **1세트당 약 6,300원**입니다."
+     "접이식 제품을 구매할 때 상세페이지의 할인율(예: 60%~78% 할인)만 보고 충동적으로 구매했다가 접히는 힌지 부위가 2주~4주 만에 마모되는 실수를 자주 합니",
+     "실측형 스펙으로 소재 두께가 최소 1.5mm 이상인지, 고정 락(Lock) 기능이 튼튼한지 확인하지 않으면 설거지 과정에서 이탈하거나 파손되어 결국 재구매 비용("
     ]
    }
   },
@@ -380,12 +435,14 @@
    "n": {
     "source": 0,
     "experience": 0,
-    "money": 0
+    "money": 1
    },
    "ex": {
     "source": [],
     "experience": [],
-    "money": []
+    "money": [
+     "특히 상세페이지의 할인율(예: 70~80% 할인)만 믿고 구매하기보다는 실제 구매 후기의 단점과 AS 가능 여부를 꼼꼼히 확인하는 것이 중요합니다."
+    ]
    }
   },
   {
@@ -405,63 +462,6 @@
     "money": [
      "무설치 직수 정수기는 월 유지비가 1만~2만 원대로 렌탈보다 저렴합니다.",
      "직수 정수기 자가관리 무설치 모델, 필터 교체 주기 4개월마다 따져야 하는 유지비 총액 비교 결과를 보면 렌탈 제품보다 3년 기준 약 30% 이상 비용을 아낄 수"
-    ]
-   }
-  },
-  {
-   "id": 746,
-   "date": "2026-11-13",
-   "title": "대기전력 차단 멀티탭 4구 개별 스위치, 대기전력 11% 줄이는 올바른 사용법과 고장 원인",
-   "link": "https://pickdam.com/standby-power-cutoff-multi-tap-4-way/",
-   "title_money": false,
-   "n": {
-    "source": 0,
-    "experience": 0,
-    "money": 0
-   },
-   "ex": {
-    "source": [],
-    "experience": [],
-    "money": []
-   }
-  },
-  {
-   "id": 738,
-   "date": "2026-11-11",
-   "title": "1인 가구 미니 세탁기 3kg, 통돌이와 드럼 선택 후회 막는 3가지 기준",
-   "link": "https://pickdam.com/mini-washing-machine-3kg-comparison/",
-   "title_money": false,
-   "n": {
-    "source": 0,
-    "experience": 0,
-    "money": 5
-   },
-   "ex": {
-    "source": [],
-    "experience": [],
-    "money": [
-     "통돌이 구조는 구조가 단순해 가격이 20만~30만원대로 저렴하고 세탁 시간이 30분 안팎으로 짧습니다.",
-     "반면에 드럼 구조는 온수 세탁이 가능하고 옷감 손상이 적지만, 가격대가 40만원대로 높고 탈수 시 회전 소음이 상대적으로 크게 발생할 수 있습니다."
-    ]
-   }
-  },
-  {
-   "id": 730,
-   "date": "2026-11-09",
-   "title": "창문 뽁뽁이 두께 4mm vs 8mm, 유리창 결로 막는 단열 에어캡 고르는 기준",
-   "link": "https://pickdam.com/window-insulation-bubble-wrap-4mm-8mm/",
-   "title_money": false,
-   "n": {
-    "source": 0,
-    "experience": 0,
-    "money": 7
-   },
-   "ex": {
-    "source": [],
-    "experience": [],
-    "money": [
-     "유리창 표면 온도가 10도 아래로 떨어지면 실내 난방열의 약 30%가 창문을 통해 그대로 빠져나갑니다.",
-     "시중에서 흔히 구하는 4mm 규격은 단층 필름 사이에 에어캡이 들어간 구조로, 1m x 10m 한 롤 기준 2026년 확인 시세로 약 7천 원에서 9천 원 사이에"
     ]
    }
   }
