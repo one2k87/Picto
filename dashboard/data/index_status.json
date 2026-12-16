@@ -1,23 +1,41 @@
 {
- "updated_at": "2026-12-14T19:48:30",
+ "updated_at": "2026-12-16T18:45:14",
  "site": "https://pickdam.com",
  "checked": 29,
- "indexed": 14,
+ "indexed": 15,
  "ghosts": [],
  "site_form": "sc-domain:pickdam.com",
  "form_err": "https://pickdam.com/ → <HttpError 403 when requesting https://searchconsole.googleapis.com/v1/urlInspection/index:inspect?alt=json returned \"You do not own this site, or the inspected",
  "intended": 29,
  "posts_diag": {
   "http": 200,
-  "body_head": "[{\"modified\":\"2026-12-14T18:51:02\",\"link\":\"https:\\/\\/pickdam.com\\/wireless-sensor-light-maintenance-cost\\/\"},{\"modified\""
+  "body_head": "[{\"modified\":\"2026-12-16T18:40:39\",\"link\":\"https:\\/\\/pickdam.com\\/new-apartment-system-aircon-guide-2026\\/\"},{\"modified\""
  },
- "posts_n": 68,
+ "posts_n": 69,
  "results": [
   {
    "url": "https://pickdam.com/",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "lastCrawl": "2026-12-14"
+  },
+  {
+   "url": "https://pickdam.com/new-apartment-system-aircon-guide-2026/",
+   "verdict": "PASS",
+   "state": "Submitted and indexed",
+   "lastCrawl": "2026-10-31"
+  },
+  {
+   "url": "https://pickdam.com/coupang-kitchen-items-guide/",
+   "verdict": "NEUTRAL",
+   "state": "URL is unknown to Google",
+   "lastCrawl": ""
+  },
+  {
+   "url": "https://pickdam.com/auto-mixing-cup-battery-waterproof/",
+   "verdict": "NEUTRAL",
+   "state": "URL is unknown to Google",
+   "lastCrawl": ""
   },
   {
    "url": "https://pickdam.com/wireless-sensor-light-maintenance-cost/",
@@ -136,25 +154,25 @@
   {
    "url": "https://pickdam.com/mini-kimchi-refrigerator-39l/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
    "url": "https://pickdam.com/foldable-measuring-spoon-3in1/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
    "url": "https://pickdam.com/trend-carbon-mat/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
    "url": "https://pickdam.com/trend-cutting-board-scissors-top3/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -168,24 +186,6 @@
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "lastCrawl": "2026-11-30"
-  },
-  {
-   "url": "https://pickdam.com/trend-auto-mix-cup-top3/",
-   "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
-   "lastCrawl": ""
-  },
-  {
-   "url": "https://pickdam.com/trend-auto-dispenser-top3/",
-   "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
-   "lastCrawl": ""
-  },
-  {
-   "url": "https://pickdam.com/auto-mixing-cup-battery-waterproof/",
-   "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
-   "lastCrawl": ""
   }
  ],
  "extra": [

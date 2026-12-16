@@ -187,7 +187,8 @@
       "category": "생활·주방",
       "intent": "revenue",
       "date": "2026-09-07",
-      "series_id": ""
+      "series_id": "",
+      "last_refreshed": "2026-12-16"
     },
     {
       "title": "새 가전 장기 무이자 할부, 24개월 조건 충족하려면 최소 200만원 이상 결제해야 하는 이유",
@@ -997,6 +998,19 @@
       "category": "생활·주방",
       "intent": "evergreen",
       "date": "2026-12-14",
+      "series_id": ""
+    },
+    {
+      "title": "주방 수납장 가로폭 60cm vs 80cm, 싱크대 틈새에 넣을 때 배수관 위치부터 재야 하는 이유",
+      "slug": "coupang-kitchen-items-guide",
+      "url": "https://pickdam.com/coupang-kitchen-items-guide/",
+      "post_id": 1056,
+      "status": "게시됨",
+      "kind": "long",
+      "keyword": "쿠팡추천템 베스트 5, 2026년 10월 생활·주방 용품 중가 필요형 실속 구매 가이드",
+      "category": "생활·주방",
+      "intent": "revenue",
+      "date": "2026-12-16",
       "series_id": ""
     }
   ],

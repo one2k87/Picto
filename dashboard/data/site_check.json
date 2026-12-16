@@ -1,6 +1,6 @@
 {
- "at": "2026-12-14T19:49:47",
- "n": 68,
+ "at": "2026-12-16T18:46:32",
+ "n": 69,
  "avg": 99,
  "fails": [],
  "auto_repair": true,
@@ -8,9 +8,13 @@
  "repair_fail": [],
  "defaults": [],
  "noimgv2": {
-  "n": 58,
-  "of": 68,
+  "n": 59,
+  "of": 69,
   "posts": [
+   {
+    "id": 1056,
+    "title": "주방 수납장 가로폭 60cm vs 80cm, 싱크대 틈새에 넣을 때 배수"
+   },
    {
     "id": 1048,
     "title": "현관 복도 무선센서등 건전지형 vs 충전식, 하루 점등 20회 기준 1년"
@@ -86,10 +90,6 @@
    {
     "id": 876,
     "title": "접이식 계량스푼 톱3 비교 — 가격·배송·차이점"
-   },
-   {
-    "id": 875,
-    "title": "도마 가위 톱3 비교 — 가격·배송·차이점"
    }
   ]
  },
@@ -98,10 +98,10 @@
   "posts": []
  },
  "link_coverage": {
-  "of": 68,
+  "of": 69,
   "matched": 51,
   "linked": 51,
-  "unmatched": 17
+  "unmatched": 18
  },
  "link_fill": {
   "of": 40,
@@ -277,6 +277,10 @@
   "excerpt_bad": [],
   "no_product_link": [
    {
+    "id": 1056,
+    "title": "주방 수납장 가로폭 60cm vs 80cm, 싱크대 틈새에 넣을 때 배수"
+   },
+   {
     "id": 982,
     "title": "3만 원으로 해결하는 무선물걸레청소기 배터리 수명, 교체 비용과 새 제품"
    },
@@ -305,11 +309,22 @@
     "title": "픽담 주제별 가이드"
    }
   ],
-  "of": 68
+  "of": 69
  },
  "seo": {
-  "cat_set": [],
-  "bc_added": [],
+  "cat_set": [
+   {
+    "id": 1056,
+    "title": "주방 수납장 가로폭 60cm vs 80cm, 싱크대 틈새에 넣을 때 배수",
+    "cat": "가전 구매·렌탈"
+   }
+  ],
+  "bc_added": [
+   {
+    "id": 1056,
+    "title": "주방 수납장 가로폭 60cm vs 80cm, 싱크대 틈새에 넣을 때 배수"
+   }
+  ],
   "title_set": [],
   "desc_set": [],
   "romaja_slug": [
@@ -329,13 +344,13 @@
  },
  "sitemap": {
   "checked": true,
-  "urls": 69,
-  "posts": 68,
+  "urls": 70,
+  "posts": 69,
   "missing_n": 0,
   "missing": [],
   "ghost_urls": [],
   "cached_suspect": false,
-  "lastmod_max": "2026-12-14T09:51:02+00:00",
-  "post_modified_max": "2026-12-14T09:51:02"
+  "lastmod_max": "2026-12-16T09:46:29+00:00",
+  "post_modified_max": "2026-12-16T09:40:39"
  }
 }

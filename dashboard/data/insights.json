@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-16",
   "search_console": {
     "queries": [
       {
@@ -30,17 +30,17 @@
       {
         "query": "비데 설치 비용",
         "clicks": 0,
-        "impressions": 8
+        "impressions": 10
       },
       {
         "query": "비데 설치비용",
         "clicks": 0,
-        "impressions": 6
+        "impressions": 8
       },
       {
         "query": "비데설치비용",
         "clicks": 0,
-        "impressions": 4
+        "impressions": 5
       },
       {
         "query": "세탁기 구독 vs 무이자 할부 어떤 게 유리한가요?",
@@ -80,7 +80,7 @@
       {
         "query": "정수기 필터 교체",
         "clicks": 0,
-        "impressions": 32
+        "impressions": 33
       },
       {
         "query": "정수기 필터 교체 방법",
@@ -91,11 +91,6 @@
         "query": "정수기 필터 교체 주기",
         "clicks": 0,
         "impressions": 10
-      },
-      {
-        "query": "정수기 필터 자가교체",
-        "clicks": 0,
-        "impressions": 1
       },
       {
         "query": "정수기 필터교체",
@@ -124,9 +119,9 @@
       {
         "page": "https://pickdam.com/entryway-sensor-light-electricity-cost/",
         "clicks": 2,
-        "impressions": 10,
-        "ctr": 20.0,
-        "position": 11.5
+        "impressions": 8,
+        "ctr": 25.0,
+        "position": 13.4
       },
       {
         "page": "https://pickdam.com/mini-dryer-electricity-cost-2026/",
@@ -138,9 +133,9 @@
       {
         "page": "https://pickdam.com/window-insulation-bubble-wrap-windproof-vinyl-comparison/",
         "clicks": 1,
-        "impressions": 45,
-        "ctr": 2.22,
-        "position": 6.2
+        "impressions": 43,
+        "ctr": 2.33,
+        "position": 6.3
       },
       {
         "page": "https://pickdam.com/",
@@ -159,9 +154,9 @@
       {
         "page": "https://pickdam.com/bathroom-mini/",
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 5,
         "ctr": 0,
-        "position": 8.2
+        "position": 8.4
       },
       {
         "page": "https://pickdam.com/bedroom-lamp-guide/",
@@ -173,9 +168,9 @@
       {
         "page": "https://pickdam.com/bidet-self-installation-check-valve/",
         "clicks": 0,
-        "impressions": 28,
+        "impressions": 32,
         "ctr": 0,
-        "position": 43.9
+        "position": 47
       },
       {
         "page": "https://pickdam.com/bidet-self-installation-cost-saving-tips/",
@@ -187,9 +182,9 @@
       {
         "page": "https://pickdam.com/can-opener-comparison-types/",
         "clicks": 0,
-        "impressions": 6,
+        "impressions": 8,
         "ctr": 0,
-        "position": 3.2
+        "position": 3.4
       },
       {
         "page": "https://pickdam.com/door-draft-stopper-guide-2026/",
@@ -201,9 +196,9 @@
       {
         "page": "https://pickdam.com/food-waste-disposer-deodorizing-filter-replacement/",
         "clicks": 0,
-        "impressions": 6,
+        "impressions": 3,
         "ctr": 0,
-        "position": 24
+        "position": 41.7
       },
       {
         "page": "https://pickdam.com/kitchen-sliding-shelf-guide/",
@@ -215,23 +210,23 @@
       {
         "page": "https://pickdam.com/kitchen-tools-material-guide/",
         "clicks": 0,
-        "impressions": 9,
+        "impressions": 8,
         "ctr": 0,
-        "position": 19.4
+        "position": 20.9
       },
       {
         "page": "https://pickdam.com/new-appliance-installment-plan-comparison/",
         "clicks": 0,
-        "impressions": 14,
+        "impressions": 13,
         "ctr": 0,
-        "position": 4.1
+        "position": 3.6
       },
       {
         "page": "https://pickdam.com/one-person-food-disposer-install/",
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 2,
         "ctr": 0,
-        "position": 16
+        "position": 20
       },
       {
         "page": "https://pickdam.com/one-person-seasoning-storage/",
@@ -246,6 +241,13 @@
         "impressions": 1,
         "ctr": 0,
         "position": 23
+      },
+      {
+        "page": "https://pickdam.com/sink-door-hinge-replace-cost/",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
       },
       {
         "page": "https://pickdam.com/washer-filter-cleaning-guide/",
@@ -264,43 +266,33 @@
       {
         "page": "https://pickdam.com/water-purifier-filter-replacement-guide-2026/",
         "clicks": 0,
-        "impressions": 54,
+        "impressions": 50,
         "ctr": 0,
-        "position": 46.4
+        "position": 50.0
       }
     ],
     "site_form": "sc-domain:pickdam.com",
     "totals": {
       "d28": {
         "clicks": 7,
-        "impressions": 224,
-        "ctr": 3.12,
-        "position": 25.7
+        "impressions": 218,
+        "ctr": 3.21,
+        "position": 27.5
       },
       "d90": {
-        "clicks": 38,
-        "impressions": 1263,
-        "ctr": 3.01,
-        "position": 11.7
+        "clicks": 37,
+        "impressions": 1201,
+        "ctr": 3.08,
+        "position": 12.1
       },
       "prev28": {
-        "clicks": 9,
-        "impressions": 424,
-        "ctr": 2.12,
+        "clicks": 8,
+        "impressions": 405,
+        "ctr": 1.98,
         "position": 8.3
       }
     },
     "daily": [
-      {
-        "date": "2026-09-13",
-        "clicks": 1,
-        "impressions": 41
-      },
-      {
-        "date": "2026-09-14",
-        "clicks": 0,
-        "impressions": 33
-      },
       {
         "date": "2026-09-15",
         "clicks": 0,
@@ -745,11 +737,21 @@
         "date": "2026-12-12",
         "clicks": 0,
         "impressions": 11
+      },
+      {
+        "date": "2026-12-13",
+        "clicks": 0,
+        "impressions": 8
+      },
+      {
+        "date": "2026-12-14",
+        "clicks": 0,
+        "impressions": 4
       }
     ],
     "range": {
-      "start": "2026-11-14",
-      "end": "2026-12-12",
+      "start": "2026-11-16",
+      "end": "2026-12-14",
       "days": 28
     }
   }
