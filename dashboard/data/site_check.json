@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T18:46:32",
+ "at": "2026-12-16T19:18:27",
  "n": 69,
  "avg": 99,
  "fails": [],
@@ -312,19 +312,8 @@
   "of": 69
  },
  "seo": {
-  "cat_set": [
-   {
-    "id": 1056,
-    "title": "주방 수납장 가로폭 60cm vs 80cm, 싱크대 틈새에 넣을 때 배수",
-    "cat": "가전 구매·렌탈"
-   }
-  ],
-  "bc_added": [
-   {
-    "id": 1056,
-    "title": "주방 수납장 가로폭 60cm vs 80cm, 싱크대 틈새에 넣을 때 배수"
-   }
-  ],
+  "cat_set": [],
+  "bc_added": [],
   "title_set": [],
   "desc_set": [],
   "romaja_slug": [
@@ -351,6 +340,6 @@
   "ghost_urls": [],
   "cached_suspect": false,
   "lastmod_max": "2026-12-16T09:46:29+00:00",
-  "post_modified_max": "2026-12-16T09:40:39"
+  "post_modified_max": "2026-12-16T09:46:29"
  }
 }
