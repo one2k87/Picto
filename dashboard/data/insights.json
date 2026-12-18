@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-18",
   "search_console": {
     "queries": [
       {
@@ -9,11 +9,6 @@
       },
       {
         "query": "can opener vs flute",
-        "clicks": 0,
-        "impressions": 1
-      },
-      {
-        "query": "단열 보온 단열을 이용하는 예",
         "clicks": 0,
         "impressions": 1
       },
@@ -30,17 +25,17 @@
       {
         "query": "비데 설치 비용",
         "clicks": 0,
-        "impressions": 10
+        "impressions": 11
       },
       {
         "query": "비데 설치비용",
         "clicks": 0,
-        "impressions": 8
+        "impressions": 9
       },
       {
         "query": "비데설치비용",
         "clicks": 0,
-        "impressions": 5
+        "impressions": 6
       },
       {
         "query": "세탁기 구독 vs 무이자 할부 어떤 게 유리한가요?",
@@ -90,7 +85,12 @@
       {
         "query": "정수기 필터 교체 주기",
         "clicks": 0,
-        "impressions": 10
+        "impressions": 9
+      },
+      {
+        "query": "정수기 필터 자가교체",
+        "clicks": 0,
+        "impressions": 1
       },
       {
         "query": "정수기 필터교체",
@@ -121,7 +121,14 @@
         "clicks": 2,
         "impressions": 8,
         "ctr": 25.0,
-        "position": 13.4
+        "position": 12.6
+      },
+      {
+        "page": "https://pickdam.com/bidet-self-installation-cost-saving-tips/",
+        "clicks": 1,
+        "impressions": 3,
+        "ctr": 33.33,
+        "position": 6.3
       },
       {
         "page": "https://pickdam.com/mini-dryer-electricity-cost-2026/",
@@ -133,9 +140,9 @@
       {
         "page": "https://pickdam.com/window-insulation-bubble-wrap-windproof-vinyl-comparison/",
         "clicks": 1,
-        "impressions": 43,
-        "ctr": 2.33,
-        "position": 6.3
+        "impressions": 39,
+        "ctr": 2.56,
+        "position": 7.1
       },
       {
         "page": "https://pickdam.com/",
@@ -161,44 +168,37 @@
       {
         "page": "https://pickdam.com/bedroom-lamp-guide/",
         "clicks": 0,
-        "impressions": 5,
+        "impressions": 4,
         "ctr": 0,
-        "position": 22
+        "position": 25.5
       },
       {
         "page": "https://pickdam.com/bidet-self-installation-check-valve/",
         "clicks": 0,
-        "impressions": 32,
+        "impressions": 35,
         "ctr": 0,
-        "position": 47
-      },
-      {
-        "page": "https://pickdam.com/bidet-self-installation-cost-saving-tips/",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr": 0,
-        "position": 9
+        "position": 47.6
       },
       {
         "page": "https://pickdam.com/can-opener-comparison-types/",
         "clicks": 0,
-        "impressions": 8,
+        "impressions": 4,
         "ctr": 0,
-        "position": 3.4
+        "position": 4.8
       },
       {
         "page": "https://pickdam.com/door-draft-stopper-guide-2026/",
         "clicks": 0,
-        "impressions": 7,
+        "impressions": 5,
         "ctr": 0,
-        "position": 4.9
+        "position": 5.6
       },
       {
         "page": "https://pickdam.com/food-waste-disposer-deodorizing-filter-replacement/",
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 2,
         "ctr": 0,
-        "position": 41.7
+        "position": 59
       },
       {
         "page": "https://pickdam.com/kitchen-sliding-shelf-guide/",
@@ -210,23 +210,23 @@
       {
         "page": "https://pickdam.com/kitchen-tools-material-guide/",
         "clicks": 0,
-        "impressions": 8,
+        "impressions": 9,
         "ctr": 0,
-        "position": 20.9
+        "position": 19.1
       },
       {
         "page": "https://pickdam.com/new-appliance-installment-plan-comparison/",
         "clicks": 0,
-        "impressions": 13,
+        "impressions": 12,
         "ctr": 0,
-        "position": 3.6
+        "position": 3.7
       },
       {
         "page": "https://pickdam.com/one-person-food-disposer-install/",
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 1,
         "ctr": 0,
-        "position": 20
+        "position": 18
       },
       {
         "page": "https://pickdam.com/one-person-seasoning-storage/",
@@ -266,43 +266,33 @@
       {
         "page": "https://pickdam.com/water-purifier-filter-replacement-guide-2026/",
         "clicks": 0,
-        "impressions": 50,
+        "impressions": 49,
         "ctr": 0,
-        "position": 50.0
+        "position": 50.9
       }
     ],
     "site_form": "sc-domain:pickdam.com",
     "totals": {
       "d28": {
-        "clicks": 7,
-        "impressions": 218,
-        "ctr": 3.21,
-        "position": 27.5
+        "clicks": 8,
+        "impressions": 208,
+        "ctr": 3.85,
+        "position": 29.4
       },
       "d90": {
         "clicks": 37,
-        "impressions": 1201,
-        "ctr": 3.08,
-        "position": 12.1
+        "impressions": 1158,
+        "ctr": 3.2,
+        "position": 12.6
       },
       "prev28": {
-        "clicks": 8,
-        "impressions": 405,
-        "ctr": 1.98,
-        "position": 8.3
+        "clicks": 7,
+        "impressions": 389,
+        "ctr": 1.8,
+        "position": 8.6
       }
     },
     "daily": [
-      {
-        "date": "2026-09-15",
-        "clicks": 0,
-        "impressions": 33
-      },
-      {
-        "date": "2026-09-16",
-        "clicks": 1,
-        "impressions": 20
-      },
       {
         "date": "2026-09-17",
         "clicks": 2,
@@ -747,11 +737,21 @@
         "date": "2026-12-14",
         "clicks": 0,
         "impressions": 4
+      },
+      {
+        "date": "2026-12-15",
+        "clicks": 0,
+        "impressions": 8
+      },
+      {
+        "date": "2026-12-16",
+        "clicks": 1,
+        "impressions": 2
       }
     ],
     "range": {
-      "start": "2026-11-16",
-      "end": "2026-12-14",
+      "start": "2026-11-18",
+      "end": "2026-12-16",
       "days": 28
     }
   }

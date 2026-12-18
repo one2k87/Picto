@@ -1,6 +1,6 @@
 {
- "at": "2026-12-16T19:18:27",
- "n": 69,
+ "at": "2026-12-18T10:08:32",
+ "n": 70,
  "avg": 99,
  "fails": [],
  "auto_repair": true,
@@ -8,9 +8,13 @@
  "repair_fail": [],
  "defaults": [],
  "noimgv2": {
-  "n": 59,
-  "of": 69,
+  "n": 60,
+  "of": 70,
   "posts": [
+   {
+    "id": 1065,
+    "title": "현관문고무패킹 교체 주기 3년, 들뜸 현상 생길 때 틈새 바람 잡는 셀프"
+   },
    {
     "id": 1056,
     "title": "주방 수납장 가로폭 60cm vs 80cm, 싱크대 틈새에 넣을 때 배수"
@@ -86,10 +90,6 @@
    {
     "id": 877,
     "title": "탄소매트 퀸 톱3 비교 — 가격·배송·차이점"
-   },
-   {
-    "id": 876,
-    "title": "접이식 계량스푼 톱3 비교 — 가격·배송·차이점"
    }
   ]
  },
@@ -98,10 +98,10 @@
   "posts": []
  },
  "link_coverage": {
-  "of": 69,
+  "of": 70,
   "matched": 51,
   "linked": 51,
-  "unmatched": 18
+  "unmatched": 19
  },
  "link_fill": {
   "of": 40,
@@ -277,6 +277,10 @@
   "excerpt_bad": [],
   "no_product_link": [
    {
+    "id": 1065,
+    "title": "현관문고무패킹 교체 주기 3년, 들뜸 현상 생길 때 틈새 바람 잡는 셀프"
+   },
+   {
     "id": 1056,
     "title": "주방 수납장 가로폭 60cm vs 80cm, 싱크대 틈새에 넣을 때 배수"
    },
@@ -309,11 +313,22 @@
     "title": "픽담 주제별 가이드"
    }
   ],
-  "of": 69
+  "of": 70
  },
  "seo": {
-  "cat_set": [],
-  "bc_added": [],
+  "cat_set": [
+   {
+    "id": 1065,
+    "title": "현관문고무패킹 교체 주기 3년, 들뜸 현상 생길 때 틈새 바람 잡는 셀프",
+    "cat": "가전 구매·렌탈"
+   }
+  ],
+  "bc_added": [
+   {
+    "id": 1065,
+    "title": "현관문고무패킹 교체 주기 3년, 들뜸 현상 생길 때 틈새 바람 잡는 셀프"
+   }
+  ],
   "title_set": [],
   "desc_set": [],
   "romaja_slug": [
@@ -333,13 +348,13 @@
  },
  "sitemap": {
   "checked": true,
-  "urls": 70,
-  "posts": 69,
+  "urls": 71,
+  "posts": 70,
   "missing_n": 0,
   "missing": [],
   "ghost_urls": [],
   "cached_suspect": false,
-  "lastmod_max": "2026-12-16T09:46:29+00:00",
-  "post_modified_max": "2026-12-16T09:46:29"
+  "lastmod_max": "2026-12-18T01:08:30+00:00",
+  "post_modified_max": "2026-12-18T01:02:47"
  }
 }

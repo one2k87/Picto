@@ -4,5 +4,21 @@
  "widget_len": 211,
  "env_COUPANG_ENABLED": "",
  "file_loaded": true,
- "file_enabled": false
+ "file_enabled": false,
+ "apply_trace": [
+  {
+   "stage": "진입",
+   "title": "현관문고무패킹 교체 주기 3년, 들뜸 현상 생길 때",
+   "enabled": false,
+   "widget_len": 211,
+   "h2": 6
+  },
+  {
+   "stage": "중단:enabled=False",
+   "title": "현관문고무패킹 교체 주기 3년, 들뜸 현상 생길 때",
+   "enabled": false,
+   "widget_len": 211,
+   "h2": 6
+  }
+ ]
 }
