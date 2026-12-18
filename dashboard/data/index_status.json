@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T10:07:31",
+ "updated_at": "2026-12-18T11:21:50",
  "site": "https://pickdam.com",
  "checked": 29,
  "indexed": 14,
@@ -9,7 +9,7 @@
  "intended": 29,
  "posts_diag": {
   "http": 200,
-  "body_head": "[{\"modified\":\"2026-12-18T10:02:47\",\"link\":\"https:\\/\\/pickdam.com\\/front-door-gasket-replacement-self-repair\\/\"},{\"modifi"
+  "body_head": "[{\"modified\":\"2026-12-18T10:08:30\",\"link\":\"https:\\/\\/pickdam.com\\/front-door-gasket-replacement-self-repair\\/\"},{\"modifi"
  },
  "posts_n": 70,
  "results": [
@@ -58,7 +58,7 @@
   {
    "url": "https://pickdam.com/trend-carbon-mat-top3/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -160,7 +160,7 @@
   {
    "url": "https://pickdam.com/trend-folding-measuring-spoon-top3/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
@@ -172,19 +172,19 @@
   {
    "url": "https://pickdam.com/foldable-measuring-spoon-3in1/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
    "url": "https://pickdam.com/trend-carbon-mat/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
    "url": "https://pickdam.com/trend-cutting-board-scissors-top3/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   }
  ],
