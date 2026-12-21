@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-14 09:54",
-  "next_review": "2026-12-21",
+  "updated": "2026-12-21 00:59",
+  "next_review": "2026-12-28",
   "data_status": "ok",
-  "verdict": "실측 데이터로 조정했습니다. revenue 40% · evergreen 60%",
-  "matched_posts": 17,
+  "verdict": "실측 데이터로 조정했습니다. revenue 56% · evergreen 43%",
+  "matched_posts": 18,
   "intent_ratio": {
-    "revenue": 0.4,
-    "evergreen": 0.6
+    "revenue": 0.57,
+    "evergreen": 0.43
   },
   "category_weights": {
     "생활·주방": 1.0
@@ -14,28 +14,28 @@
   "weekday_plan": {
     "0": {
       "label": "월",
-      "revenue": 3,
-      "evergreen": 2
+      "revenue": 4,
+      "evergreen": 1
     },
     "1": {
       "label": "화",
-      "revenue": 1,
-      "evergreen": 4
-    },
-    "2": {
-      "label": "수",
       "revenue": 2,
       "evergreen": 3
     },
+    "2": {
+      "label": "수",
+      "revenue": 3,
+      "evergreen": 2
+    },
     "3": {
       "label": "목",
-      "revenue": 1,
-      "evergreen": 4
+      "revenue": 2,
+      "evergreen": 3
     },
     "4": {
       "label": "금",
-      "revenue": 3,
-      "evergreen": 2
+      "revenue": 4,
+      "evergreen": 1
     },
     "5": {
       "label": "토",
@@ -51,9 +51,9 @@
   "winners": [
     "히트펌프 미니건조기",
     "정수기 필터 교체",
-    "정수기 필터 교체 주기",
     "비데 설치 비용",
     "비데 설치비용",
+    "정수기 필터 교체 주기",
     "비데설치비용",
     "세탁기 구독 vs 할부 구매 비교해주세요",
     "비데 설치 가격"
@@ -72,25 +72,25 @@
   "buckets": [
     {
       "category": "생활·주방",
-      "intent": "evergreen",
-      "posts": 36,
-      "clicks": 4,
-      "impressions": 104,
-      "scored": 9,
-      "est_value": 2.2,
-      "value_per_post": 0.06,
-      "ctr": 3.85
+      "intent": "revenue",
+      "posts": 25,
+      "clicks": 2,
+      "impressions": 73,
+      "scored": 8,
+      "est_value": 2.0,
+      "value_per_post": 0.08,
+      "ctr": 2.74
     },
     {
       "category": "생활·주방",
-      "intent": "revenue",
-      "posts": 24,
-      "clicks": 1,
-      "impressions": 94,
-      "scored": 8,
-      "est_value": 1.0,
-      "value_per_post": 0.04,
-      "ctr": 1.06
+      "intent": "evergreen",
+      "posts": 38,
+      "clicks": 4,
+      "impressions": 101,
+      "scored": 10,
+      "est_value": 2.2,
+      "value_per_post": 0.06,
+      "ctr": 3.96
     }
   ],
   "actions": [
