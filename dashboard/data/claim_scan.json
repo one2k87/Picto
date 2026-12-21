@@ -1,16 +1,79 @@
 {
- "at": "2026-12-14 18:36",
+ "at": "2026-12-21 09:30",
  "site": "pickdam.com",
  "days": 30,
  "total": {
   "posts": 24,
-  "source": 1,
+  "source": 3,
   "experience": 0,
   "money": 17,
   "title_money": 1,
   "clean": 7
  },
  "rows": [
+  {
+   "id": 1065,
+   "date": "2026-12-18",
+   "title": "현관문고무패킹 교체 주기 3년, 들뜸 현상 생길 때 틈새 바람 잡는 셀프 수리 절차",
+   "link": "https://pickdam.com/front-door-gasket-replacement-self-repair/",
+   "title_money": false,
+   "n": {
+    "source": 1,
+    "experience": 0,
+    "money": 1
+   },
+   "ex": {
+    "source": [
+     "제조사 공식 안내 및 점검 기준에 따르면 보통 3년에서 5년 정도가 지나면 고무가 딱딱하게 굳어지는 경화 현상이 나타납니다."
+    ],
+    "experience": [],
+    "money": [
+     "교체 비용은 5천 원에서 2만 원 안팎의 부품비만 들어갑니다."
+    ]
+   }
+  },
+  {
+   "id": 1056,
+   "date": "2026-12-16",
+   "title": "주방 수납장 가로폭 60cm vs 80cm, 싱크대 틈새에 넣을 때 배수관 위치부터 재야 하는 이유",
+   "link": "https://pickdam.com/coupang-kitchen-items-guide/",
+   "title_money": false,
+   "n": {
+    "source": 1,
+    "experience": 0,
+    "money": 4
+   },
+   "ex": {
+    "source": [
+     "2026년 12월 제조사 공식 기준에 따르면 조립 허차 범위는 ±2mm 내외가 정상입니다."
+    ],
+    "experience": [],
+    "money": [
+     "가격대는 보통 1만~3만 원대 범위에서 고르는 경우가 많으며, 예산이 5만 원을 넘어가면 자칫 과한 지출이 될 수 있습니다.",
+     "가격은 1만~3만 원대 범위에서 고르는 것이 실패를 줄이는 방법입니다."
+    ]
+   }
+  },
+  {
+   "id": 1048,
+   "date": "2026-12-14",
+   "title": "현관 복도 무선센서등 건전지형 vs 충전식, 하루 점등 20회 기준 1년 유지비가 달라지는 이유",
+   "link": "https://pickdam.com/wireless-sensor-light-maintenance-cost/",
+   "title_money": false,
+   "n": {
+    "source": 0,
+    "experience": 0,
+    "money": 2
+   },
+   "ex": {
+    "source": [],
+    "experience": [],
+    "money": [
+     "알카라인 건전지 4개입 한 묶음의 가격이 대략 3,000원이라고 가정할 때, 헤비 유저 환경에서 한 달에 두 번씩 배터리를 갈아야 한다면 연간 소모품 비용만 72",
+     "반면 USB 충전식은 초기 기기 가격이 15,000원~25,000원 선으로 건전지형보다 5,000원가량 비싸지만, 전기요금 외 추가 지출이 거의 없어 1년 누적 "
+    ]
+   }
+  },
   {
    "id": 1027,
    "date": "2026-12-11",
@@ -100,7 +163,7 @@
     "source": [],
     "experience": [],
     "money": [
-     "시중에서 판매되는 보급형 모델의 가격대는 보통 1만 5천 원에서 4만 원 선으로 형성되어 있으며, 올바른 유지보수를 거치면 평균 수명을 2년 이상 연장할 수 있습"
+     "많은 소비자들이 디자인이나 저렴한 가격(1만 원대 이하)만 보고 제품을 구매했다가 한 달도 안 되어 후회하는 경우가 많습니다."
     ]
    }
   },
@@ -113,13 +176,14 @@
    "n": {
     "source": 0,
     "experience": 0,
-    "money": 1
+    "money": 3
    },
    "ex": {
     "source": [],
     "experience": [],
     "money": [
-     "특히 가격대가 2만 원에서 5만 원 사이인 보급형 충전식 믹스컵은 방수 코팅 처리가 얇기 때문에 작은 수분 유입에도 민감하게 반응합니다."
+     "가격대 1~2만 원대 보급형에 주로 적용.",
+     "IPX7 완전 방수형: 1m 깊이에서 30분 보호가 가능하나, 고무 마개를 단단히 닫은 상태에서만 유효하며 3~5만 원대 제품군에 탑재."
     ]
    }
   },
@@ -405,64 +469,6 @@
     "source": [],
     "experience": [],
     "money": []
-   }
-  },
-  {
-   "id": 832,
-   "date": "2026-11-20",
-   "title": "LP판 냉장고 자석 레트로 소품, 50g 무게를 버티지 못하고 떨어질 때 네오디움 자석으로 해결하는 조건",
-   "link": "https://pickdam.com/lp-retro-magnet-kitchen-interior/",
-   "title_money": false,
-   "n": {
-    "source": 0,
-    "experience": 0,
-    "money": 1
-   },
-   "ex": {
-    "source": [],
-    "experience": [],
-    "money": [
-     "이때는 기존 고무 자석을 커터칼로 깔끔하게 떼어낸 뒤, 1만 원대 네오디움 원형 자석(지름 10mm, 두께 2mm 규격)을 순간접착제와 에폭시를 1대 1 비율로 "
-    ]
-   }
-  },
-  {
-   "id": 806,
-   "date": "2026-11-17",
-   "title": "이번 주 유행템 5가지 (11월 17일 집계)",
-   "link": "https://pickdam.com/weekly-trend-20261117/",
-   "title_money": false,
-   "n": {
-    "source": 0,
-    "experience": 0,
-    "money": 1
-   },
-   "ex": {
-    "source": [],
-    "experience": [],
-    "money": [
-     "특히 상세페이지의 할인율(예: 70~80% 할인)만 믿고 구매하기보다는 실제 구매 후기의 단점과 AS 가능 여부를 꼼꼼히 확인하는 것이 중요합니다."
-    ]
-   }
-  },
-  {
-   "id": 800,
-   "date": "2026-11-16",
-   "title": "직수 정수기 자가관리 무설치 모델, 유지비 총액 비교해보면 렌탈보다 낫습니다",
-   "link": "https://pickdam.com/direct-water-purifier-cost-comparison/",
-   "title_money": false,
-   "n": {
-    "source": 0,
-    "experience": 0,
-    "money": 5
-   },
-   "ex": {
-    "source": [],
-    "experience": [],
-    "money": [
-     "무설치 직수 정수기는 월 유지비가 1만~2만 원대로 렌탈보다 저렴합니다.",
-     "직수 정수기 자가관리 무설치 모델, 필터 교체 주기 4개월마다 따져야 하는 유지비 총액 비교 결과를 보면 렌탈 제품보다 3년 기준 약 30% 이상 비용을 아낄 수"
-    ]
    }
   }
  ]

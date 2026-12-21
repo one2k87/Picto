@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-21",
  "shares": {
   "A": 40,
   "B": 30,
@@ -15,14 +15,14 @@
    "per_post": null
   },
   "B": {
-   "posts": 0,
+   "posts": 1,
    "mature": 0,
    "impr": 0,
    "clicks": 0,
    "per_post": null
   },
   "C": {
-   "posts": 0,
+   "posts": 1,
    "mature": 0,
    "impr": 0,
    "clicks": 0,
@@ -36,18 +36,18 @@
    "per_post": null
   },
   "X": {
-   "posts": 6,
-   "mature": 0,
+   "posts": 7,
+   "mature": 2,
    "impr": 0,
    "clicks": 0,
-   "per_post": null
+   "per_post": 0.0
   },
   "P": {
    "posts": 2,
-   "mature": 1,
-   "impr": 12,
+   "mature": 2,
+   "impr": 13,
    "clicks": 0,
-   "per_post": 12.0
+   "per_post": 6.5
   }
  },
  "promoted": [],
@@ -55,9 +55,9 @@
  "snapshots": [],
  "notes": [],
  "next_order": [
-  "B",
-  "C",
   "D",
-  "A"
+  "A",
+  "B",
+  "C"
  ]
 }
