@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T09:52:16",
+ "at": "2026-12-21T11:07:21",
  "n": 71,
  "avg": 99,
  "fails": [],
@@ -311,19 +311,8 @@
   "of": 71
  },
  "seo": {
-  "cat_set": [
-   {
-    "id": 1071,
-    "title": "전기냄비 용량 2L vs 4L, 식탁 위 전골팬 고를 때 지름부터 재야 ",
-    "cat": "가전 구매·렌탈"
-   }
-  ],
-  "bc_added": [
-   {
-    "id": 1071,
-    "title": "전기냄비 용량 2L vs 4L, 식탁 위 전골팬 고를 때 지름부터 재야 "
-   }
-  ],
+  "cat_set": [],
+  "bc_added": [],
   "title_set": [],
   "desc_set": [],
   "romaja_slug": [
@@ -350,6 +339,6 @@
   "ghost_urls": [],
   "cached_suspect": false,
   "lastmod_max": "2026-12-21T00:52:13+00:00",
-  "post_modified_max": "2026-12-21T00:46:50"
+  "post_modified_max": "2026-12-21T00:52:13"
  }
 }
