@@ -1,6 +1,6 @@
 {
- "at": "2026-12-18T11:22:55",
- "n": 70,
+ "at": "2026-12-21T09:52:16",
+ "n": 71,
  "avg": 99,
  "fails": [],
  "auto_repair": true,
@@ -8,9 +8,13 @@
  "repair_fail": [],
  "defaults": [],
  "noimgv2": {
-  "n": 60,
-  "of": 70,
+  "n": 61,
+  "of": 71,
   "posts": [
+   {
+    "id": 1071,
+    "title": "전기냄비 용량 2L vs 4L, 식탁 위 전골팬 고를 때 지름부터 재야 "
+   },
    {
     "id": 1065,
     "title": "현관문고무패킹 교체 주기 3년, 들뜸 현상 생길 때 틈새 바람 잡는 셀프"
@@ -86,10 +90,6 @@
    {
     "id": 901,
     "title": "미니 식기세척기 3인용, 무동력 회전 모델과 온수 가열 기능 제품 중 어"
-   },
-   {
-    "id": 877,
-    "title": "탄소매트 퀸 톱3 비교 — 가격·배송·차이점"
    }
   ]
  },
@@ -98,10 +98,10 @@
   "posts": []
  },
  "link_coverage": {
-  "of": 70,
+  "of": 71,
   "matched": 51,
   "linked": 51,
-  "unmatched": 19
+  "unmatched": 20
  },
  "link_fill": {
   "of": 40,
@@ -117,11 +117,6 @@
    "key": "김치통",
    "name": "김치통",
    "search": "김치통 4L"
-  },
-  {
-   "key": "멀티쿠커",
-   "name": "만능 멀티쿠커 (전골·전기냄비)",
-   "search": "멀티쿠커"
   }
  ],
  "line_leaks": {
@@ -313,11 +308,22 @@
     "title": "픽담 주제별 가이드"
    }
   ],
-  "of": 70
+  "of": 71
  },
  "seo": {
-  "cat_set": [],
-  "bc_added": [],
+  "cat_set": [
+   {
+    "id": 1071,
+    "title": "전기냄비 용량 2L vs 4L, 식탁 위 전골팬 고를 때 지름부터 재야 ",
+    "cat": "가전 구매·렌탈"
+   }
+  ],
+  "bc_added": [
+   {
+    "id": 1071,
+    "title": "전기냄비 용량 2L vs 4L, 식탁 위 전골팬 고를 때 지름부터 재야 "
+   }
+  ],
   "title_set": [],
   "desc_set": [],
   "romaja_slug": [
@@ -337,13 +343,13 @@
  },
  "sitemap": {
   "checked": true,
-  "urls": 71,
-  "posts": 70,
+  "urls": 72,
+  "posts": 71,
   "missing_n": 0,
   "missing": [],
   "ghost_urls": [],
   "cached_suspect": false,
-  "lastmod_max": "2026-12-18T01:08:30+00:00",
-  "post_modified_max": "2026-12-18T01:08:30"
+  "lastmod_max": "2026-12-21T00:52:13+00:00",
+  "post_modified_max": "2026-12-21T00:46:50"
  }
 }

@@ -1,17 +1,17 @@
 {
- "updated_at": "2026-12-18T11:21:50",
+ "updated_at": "2026-12-21T09:51:19",
  "site": "https://pickdam.com",
- "checked": 29,
+ "checked": 27,
  "indexed": 14,
  "ghosts": [],
  "site_form": "sc-domain:pickdam.com",
  "form_err": "https://pickdam.com/ → <HttpError 403 when requesting https://searchconsole.googleapis.com/v1/urlInspection/index:inspect?alt=json returned \"You do not own this site, or the inspected",
- "intended": 29,
+ "intended": 27,
  "posts_diag": {
   "http": 200,
-  "body_head": "[{\"modified\":\"2026-12-18T10:08:30\",\"link\":\"https:\\/\\/pickdam.com\\/front-door-gasket-replacement-self-repair\\/\"},{\"modifi"
+  "body_head": "[{\"modified\":\"2026-12-21T09:46:50\",\"link\":\"https:\\/\\/pickdam.com\\/multi-cooker-capacity-coating-guide\\/\"},{\"modified\":\"2"
  },
- "posts_n": 70,
+ "posts_n": 71,
  "results": [
   {
    "url": "https://pickdam.com/",
@@ -20,9 +20,15 @@
    "lastCrawl": "2026-12-14"
   },
   {
-   "url": "https://pickdam.com/front-door-gasket-replacement-self-repair/",
+   "url": "https://pickdam.com/multi-cooker-capacity-coating-guide/",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
+   "lastCrawl": ""
+  },
+  {
+   "url": "https://pickdam.com/front-door-gasket-replacement-self-repair/",
+   "verdict": "NEUTRAL",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -34,7 +40,7 @@
   {
    "url": "https://pickdam.com/coupang-kitchen-items-guide/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -46,7 +52,7 @@
   {
    "url": "https://pickdam.com/auto-mixing-cup-battery-waterproof/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -77,7 +83,7 @@
    "url": "https://pickdam.com/high-efficiency-appliance-energy-cashback-2026-09/",
    "verdict": "PASS",
    "state": "Submitted and indexed",
-   "lastCrawl": "2026-12-16"
+   "lastCrawl": "2026-12-18"
   },
   {
    "url": "https://pickdam.com/sink-door-hinge-replace-cost/",
@@ -101,7 +107,7 @@
    "url": "https://pickdam.com/folding-bluetooth-keyboard-fix/",
    "verdict": "PASS",
    "state": "Submitted and indexed",
-   "lastCrawl": "2026-11-17"
+   "lastCrawl": "2026-12-19"
   },
   {
    "url": "https://pickdam.com/sprayer-glass-plastic-kitchen/",
@@ -154,35 +160,17 @@
   {
    "url": "https://pickdam.com/weekly-trend-20261117/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
    "url": "https://pickdam.com/trend-folding-measuring-spoon-top3/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
    "url": "https://pickdam.com/mini-kimchi-refrigerator-39l/",
-   "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
-   "lastCrawl": ""
-  },
-  {
-   "url": "https://pickdam.com/foldable-measuring-spoon-3in1/",
-   "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
-   "lastCrawl": ""
-  },
-  {
-   "url": "https://pickdam.com/trend-carbon-mat/",
-   "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
-   "lastCrawl": ""
-  },
-  {
-   "url": "https://pickdam.com/trend-cutting-board-scissors-top3/",
    "verdict": "NEUTRAL",
    "state": "Discovered - currently not indexed",
    "lastCrawl": ""
@@ -198,7 +186,7 @@
   {
    "url": "https://pickdam.com/privacy-policy/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
