@@ -1,23 +1,35 @@
 {
- "updated_at": "2026-12-21T11:06:05",
+ "updated_at": "2026-12-23T10:53:15",
  "site": "https://pickdam.com",
  "checked": 27,
- "indexed": 14,
+ "indexed": 15,
  "ghosts": [],
  "site_form": "sc-domain:pickdam.com",
  "form_err": "https://pickdam.com/ → <HttpError 403 when requesting https://searchconsole.googleapis.com/v1/urlInspection/index:inspect?alt=json returned \"You do not own this site, or the inspected",
  "intended": 27,
  "posts_diag": {
   "http": 200,
-  "body_head": "[{\"modified\":\"2026-12-21T09:52:13\",\"link\":\"https:\\/\\/pickdam.com\\/multi-cooker-capacity-coating-guide\\/\"},{\"modified\":\"2"
+  "body_head": "[{\"modified\":\"2026-12-23T10:48:46\",\"link\":\"https:\\/\\/pickdam.com\\/water-purifier-filter-replacement-guide-2026\\/\"},{\"mod"
  },
- "posts_n": 71,
+ "posts_n": 72,
  "results": [
   {
    "url": "https://pickdam.com/",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "lastCrawl": "2026-12-14"
+  },
+  {
+   "url": "https://pickdam.com/water-purifier-filter-replacement-guide-2026/",
+   "verdict": "PASS",
+   "state": "Submitted and indexed",
+   "lastCrawl": "2026-10-30"
+  },
+  {
+   "url": "https://pickdam.com/drum-washer-19kg-installation-guide/",
+   "verdict": "NEUTRAL",
+   "state": "URL is unknown to Google",
+   "lastCrawl": ""
   },
   {
    "url": "https://pickdam.com/multi-cooker-capacity-coating-guide/",
@@ -40,7 +52,7 @@
   {
    "url": "https://pickdam.com/coupang-kitchen-items-guide/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -64,14 +76,14 @@
   {
    "url": "https://pickdam.com/trend-carbon-mat-top3/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
    "url": "https://pickdam.com/washer-rental-vs-installment-comparison/",
    "verdict": "PASS",
    "state": "Submitted and indexed",
-   "lastCrawl": "2026-11-23"
+   "lastCrawl": "2026-12-22"
   },
   {
    "url": "https://pickdam.com/new-appliance-installment-plan-comparison/",
@@ -83,7 +95,7 @@
    "url": "https://pickdam.com/high-efficiency-appliance-energy-cashback-2026-09/",
    "verdict": "PASS",
    "state": "Submitted and indexed",
-   "lastCrawl": "2026-12-18"
+   "lastCrawl": "2026-12-22"
   },
   {
    "url": "https://pickdam.com/sink-door-hinge-replace-cost/",
@@ -143,7 +155,7 @@
    "url": "https://pickdam.com/window-insulation-bubble-wrap-windproof-vinyl-comparison/",
    "verdict": "PASS",
    "state": "Submitted and indexed",
-   "lastCrawl": "2026-12-08"
+   "lastCrawl": "2026-12-22"
   },
   {
    "url": "https://pickdam.com/daelim-bidet-branch-valve-install/",
@@ -154,23 +166,11 @@
   {
    "url": "https://pickdam.com/3-tier-recycling-bin-narrow-space/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
    "url": "https://pickdam.com/weekly-trend-20261117/",
-   "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
-   "lastCrawl": ""
-  },
-  {
-   "url": "https://pickdam.com/trend-folding-measuring-spoon-top3/",
-   "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
-   "lastCrawl": ""
-  },
-  {
-   "url": "https://pickdam.com/mini-kimchi-refrigerator-39l/",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "lastCrawl": ""
@@ -186,7 +186,7 @@
   {
    "url": "https://pickdam.com/privacy-policy/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {

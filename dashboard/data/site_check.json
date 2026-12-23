@@ -1,6 +1,6 @@
 {
- "at": "2026-12-21T11:07:21",
- "n": 71,
+ "at": "2026-12-23T10:54:21",
+ "n": 72,
  "avg": 99,
  "fails": [],
  "auto_repair": true,
@@ -8,9 +8,13 @@
  "repair_fail": [],
  "defaults": [],
  "noimgv2": {
-  "n": 61,
-  "of": 71,
+  "n": 62,
+  "of": 72,
   "posts": [
+   {
+    "id": 1079,
+    "title": "드럼세탁기 19kg 방문설치 전, 배수관 규격과 직렬 설치 공간 재는 법"
+   },
    {
     "id": 1071,
     "title": "전기냄비 용량 2L vs 4L, 식탁 위 전골팬 고를 때 지름부터 재야 "
@@ -86,10 +90,6 @@
    {
     "id": 921,
     "title": "자동 디스펜서, 지금 얼마에 살 수 있나 (가격·배송 정리)"
-   },
-   {
-    "id": 901,
-    "title": "미니 식기세척기 3인용, 무동력 회전 모델과 온수 가열 기능 제품 중 어"
    }
   ]
  },
@@ -98,9 +98,9 @@
   "posts": []
  },
  "link_coverage": {
-  "of": 71,
-  "matched": 51,
-  "linked": 51,
+  "of": 72,
+  "matched": 52,
+  "linked": 52,
   "unmatched": 20
  },
  "link_fill": {
@@ -140,6 +140,10 @@
    }
   ],
   "no_kokpick": [
+   {
+    "id": 1071,
+    "title": "전기냄비 용량 2L vs 4L, 식탁 위 전골팬 고를 때 지름부터 재야 "
+   },
    {
     "id": 1019,
     "title": "원룸 3단 분리수거함 가로폭 25cm vs 35cm, 싱크대 옆 틈새에 "
@@ -308,11 +312,22 @@
     "title": "픽담 주제별 가이드"
    }
   ],
-  "of": 71
+  "of": 72
  },
  "seo": {
-  "cat_set": [],
-  "bc_added": [],
+  "cat_set": [
+   {
+    "id": 1079,
+    "title": "드럼세탁기 19kg 방문설치 전, 배수관 규격과 직렬 설치 공간 재는 법",
+    "cat": "가전 구매·렌탈"
+   }
+  ],
+  "bc_added": [
+   {
+    "id": 1079,
+    "title": "드럼세탁기 19kg 방문설치 전, 배수관 규격과 직렬 설치 공간 재는 법"
+   }
+  ],
   "title_set": [],
   "desc_set": [],
   "romaja_slug": [
@@ -332,13 +347,13 @@
  },
  "sitemap": {
   "checked": true,
-  "urls": 72,
-  "posts": 71,
+  "urls": 73,
+  "posts": 72,
   "missing_n": 0,
   "missing": [],
   "ghost_urls": [],
   "cached_suspect": false,
-  "lastmod_max": "2026-12-21T00:52:13+00:00",
-  "post_modified_max": "2026-12-21T00:52:13"
+  "lastmod_max": "2026-12-23T01:54:18+00:00",
+  "post_modified_max": "2026-12-23T01:48:46"
  }
 }

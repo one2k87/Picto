@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-23",
   "search_console": {
     "queries": [
       {
@@ -70,7 +70,7 @@
       {
         "query": "정수기 필터 교체",
         "clicks": 0,
-        "impressions": 30
+        "impressions": 28
       },
       {
         "query": "정수기 필터 교체 방법",
@@ -80,7 +80,7 @@
       {
         "query": "정수기 필터 교체 주기",
         "clicks": 0,
-        "impressions": 8
+        "impressions": 7
       },
       {
         "query": "정수기 필터 자가교체",
@@ -106,10 +106,10 @@
     "pages": [
       {
         "page": "https://pickdam.com/folding-bluetooth-keyboard-fix/",
-        "clicks": 3,
-        "impressions": 6,
+        "clicks": 4,
+        "impressions": 8,
         "ctr": 50.0,
-        "position": 9
+        "position": 9.5
       },
       {
         "page": "https://pickdam.com/bidet-self-installation-cost-saving-tips/",
@@ -135,9 +135,9 @@
       {
         "page": "https://pickdam.com/window-insulation-bubble-wrap-windproof-vinyl-comparison/",
         "clicks": 1,
-        "impressions": 32,
-        "ctr": 3.12,
-        "position": 7.3
+        "impressions": 22,
+        "ctr": 4.55,
+        "position": 9.2
       },
       {
         "page": "https://pickdam.com/",
@@ -145,13 +145,6 @@
         "impressions": 3,
         "ctr": 0,
         "position": 3.3
-      },
-      {
-        "page": "https://pickdam.com/?p=90",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 4
       },
       {
         "page": "https://pickdam.com/bathroom-mini/",
@@ -170,9 +163,9 @@
       {
         "page": "https://pickdam.com/bidet-self-installation-check-valve/",
         "clicks": 0,
-        "impressions": 34,
+        "impressions": 33,
         "ctr": 0,
-        "position": 48.9
+        "position": 50.3
       },
       {
         "page": "https://pickdam.com/can-opener-comparison-types/",
@@ -184,9 +177,9 @@
       {
         "page": "https://pickdam.com/door-draft-stopper-guide-2026/",
         "clicks": 0,
-        "impressions": 5,
+        "impressions": 4,
         "ctr": 0,
-        "position": 4.2
+        "position": 3.2
       },
       {
         "page": "https://pickdam.com/food-waste-disposer-deodorizing-filter-replacement/",
@@ -214,7 +207,7 @@
         "clicks": 0,
         "impressions": 11,
         "ctr": 0,
-        "position": 3.8
+        "position": 4.4
       },
       {
         "page": "https://pickdam.com/one-person-food-disposer-install/",
@@ -254,43 +247,33 @@
       {
         "page": "https://pickdam.com/water-purifier-filter-replacement-guide-2026/",
         "clicks": 0,
-        "impressions": 45,
+        "impressions": 42,
         "ctr": 0,
-        "position": 51.0
+        "position": 50.6
       }
     ],
     "site_form": "sc-domain:pickdam.com",
     "totals": {
       "d28": {
-        "clicks": 7,
-        "impressions": 190,
-        "ctr": 3.68,
-        "position": 30.4
+        "clicks": 8,
+        "impressions": 176,
+        "ctr": 4.55,
+        "position": 31.8
       },
       "d90": {
-        "clicks": 35,
-        "impressions": 1125,
-        "ctr": 3.11,
-        "position": 12.7
+        "clicks": 36,
+        "impressions": 1077,
+        "ctr": 3.34,
+        "position": 12.9
       },
       "prev28": {
-        "clicks": 7,
-        "impressions": 361,
-        "ctr": 1.94,
-        "position": 9.1
+        "clicks": 5,
+        "impressions": 343,
+        "ctr": 1.46,
+        "position": 8.7
       }
     },
     "daily": [
-      {
-        "date": "2026-09-20",
-        "clicks": 0,
-        "impressions": 28
-      },
-      {
-        "date": "2026-09-21",
-        "clicks": 0,
-        "impressions": 25
-      },
       {
         "date": "2026-09-22",
         "clicks": 1,
@@ -735,11 +718,21 @@
         "date": "2026-12-19",
         "clicks": 0,
         "impressions": 2
+      },
+      {
+        "date": "2026-12-20",
+        "clicks": 1,
+        "impressions": 3
+      },
+      {
+        "date": "2026-12-21",
+        "clicks": 0,
+        "impressions": 2
       }
     ],
     "range": {
-      "start": "2026-11-21",
-      "end": "2026-12-19",
+      "start": "2026-11-23",
+      "end": "2026-12-21",
       "days": 28
     }
   }
