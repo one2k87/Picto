@@ -4,21 +4,5 @@
  "widget_len": 211,
  "env_COUPANG_ENABLED": "",
  "file_loaded": true,
- "file_enabled": false,
- "apply_trace": [
-  {
-   "stage": "진입",
-   "title": "드럼세탁기 19kg 방문설치 전, 배수관 규격과 직",
-   "enabled": false,
-   "widget_len": 211,
-   "h2": 5
-  },
-  {
-   "stage": "중단:enabled=False",
-   "title": "드럼세탁기 19kg 방문설치 전, 배수관 규격과 직",
-   "enabled": false,
-   "widget_len": 211,
-   "h2": 5
-  }
- ]
+ "file_enabled": false
 }

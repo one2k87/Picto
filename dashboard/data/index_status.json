@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T10:53:15",
+ "updated_at": "2026-12-23T12:23:39",
  "site": "https://pickdam.com",
  "checked": 27,
  "indexed": 15,
@@ -9,7 +9,7 @@
  "intended": 27,
  "posts_diag": {
   "http": 200,
-  "body_head": "[{\"modified\":\"2026-12-23T10:48:46\",\"link\":\"https:\\/\\/pickdam.com\\/water-purifier-filter-replacement-guide-2026\\/\"},{\"mod"
+  "body_head": "[{\"modified\":\"2026-12-23T10:54:18\",\"link\":\"https:\\/\\/pickdam.com\\/drum-washer-19kg-installation-guide\\/\"},{\"modified\":\"2"
  },
  "posts_n": 72,
  "results": [
@@ -20,16 +20,16 @@
    "lastCrawl": "2026-12-14"
   },
   {
+   "url": "https://pickdam.com/drum-washer-19kg-installation-guide/",
+   "verdict": "NEUTRAL",
+   "state": "Discovered - currently not indexed",
+   "lastCrawl": ""
+  },
+  {
    "url": "https://pickdam.com/water-purifier-filter-replacement-guide-2026/",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "lastCrawl": "2026-10-30"
-  },
-  {
-   "url": "https://pickdam.com/drum-washer-19kg-installation-guide/",
-   "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
-   "lastCrawl": ""
   },
   {
    "url": "https://pickdam.com/multi-cooker-capacity-coating-guide/",
@@ -64,13 +64,13 @@
   {
    "url": "https://pickdam.com/auto-mixing-cup-battery-waterproof/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
    "url": "https://pickdam.com/wireless-sensor-light-maintenance-cost/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -166,13 +166,13 @@
   {
    "url": "https://pickdam.com/3-tier-recycling-bin-narrow-space/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
    "url": "https://pickdam.com/weekly-trend-20261117/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   }
  ],
@@ -186,7 +186,7 @@
   {
    "url": "https://pickdam.com/privacy-policy/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
