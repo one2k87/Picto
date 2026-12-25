@@ -8,14 +8,14 @@
  "apply_trace": [
   {
    "stage": "진입",
-   "title": "만능 멀티쿠커 전골냄비, 1인 가구 3L 용량과 5",
+   "title": "기존 비데 철거하다 물바다 되기 전에 분기밸브 규격",
    "enabled": false,
    "widget_len": 211,
    "h2": 6
   },
   {
    "stage": "중단:enabled=False",
-   "title": "만능 멀티쿠커 전골냄비, 1인 가구 3L 용량과 5",
+   "title": "기존 비데 철거하다 물바다 되기 전에 분기밸브 규격",
    "enabled": false,
    "widget_len": 211,
    "h2": 6

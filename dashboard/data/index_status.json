@@ -1,23 +1,29 @@
 {
- "updated_at": "2026-12-25T10:58:26",
+ "updated_at": "2026-12-25T12:09:35",
  "site": "https://pickdam.com",
- "checked": 26,
+ "checked": 27,
  "indexed": 16,
  "ghosts": [],
  "site_form": "sc-domain:pickdam.com",
  "form_err": "https://pickdam.com/ → <HttpError 403 when requesting https://searchconsole.googleapis.com/v1/urlInspection/index:inspect?alt=json returned \"You do not own this site, or the inspected",
- "intended": 26,
+ "intended": 27,
  "posts_diag": {
   "http": 200,
-  "body_head": "[{\"modified\":\"2026-12-24T11:00:08\",\"link\":\"https:\\/\\/pickdam.com\\/kitchen-tools-material-guide\\/\"},{\"modified\":\"2026-12-"
+  "body_head": "[{\"modified\":\"2026-12-25T12:05:08\",\"link\":\"https:\\/\\/pickdam.com\\/bidet-valve-spec-guide\\/\"},{\"modified\":\"2026-12-24T11:"
  },
- "posts_n": 72,
+ "posts_n": 73,
  "results": [
   {
    "url": "https://pickdam.com/",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "lastCrawl": "2026-12-23"
+  },
+  {
+   "url": "https://pickdam.com/bidet-valve-spec-guide/",
+   "verdict": "NEUTRAL",
+   "state": "URL is unknown to Google",
+   "lastCrawl": ""
   },
   {
    "url": "https://pickdam.com/kitchen-tools-material-guide/",
@@ -46,13 +52,13 @@
   {
    "url": "https://pickdam.com/front-door-gasket-replacement-self-repair/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
    "url": "https://pickdam.com/auto-dispenser-cleaning-battery/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -76,7 +82,7 @@
   {
    "url": "https://pickdam.com/wireless-sensor-light-maintenance-cost/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {

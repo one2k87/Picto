@@ -1,6 +1,6 @@
 {
- "at": "2026-12-25T10:59:20",
- "n": 72,
+ "at": "2026-12-25T12:10:34",
+ "n": 73,
  "avg": 99,
  "fails": [],
  "auto_repair": true,
@@ -8,9 +8,13 @@
  "repair_fail": [],
  "defaults": [],
  "noimgv2": {
-  "n": 62,
-  "of": 72,
+  "n": 63,
+  "of": 73,
   "posts": [
+   {
+    "id": 1091,
+    "title": "기존 비데 철거하다 물바다 되기 전에 분기밸브 규격부터 확인하는 법"
+   },
    {
     "id": 1079,
     "title": "드럼세탁기 19kg 방문설치 전, 배수관 규격과 직렬 설치 공간 재는 법"
@@ -86,10 +90,6 @@
    {
     "id": 922,
     "title": "자동 섞이는 컵, 지금 얼마에 살 수 있나 (가격·배송 정리)"
-   },
-   {
-    "id": 921,
-    "title": "자동 디스펜서, 지금 얼마에 살 수 있나 (가격·배송 정리)"
    }
   ]
  },
@@ -98,9 +98,9 @@
   "posts": []
  },
  "link_coverage": {
-  "of": 72,
-  "matched": 52,
-  "linked": 52,
+  "of": 73,
+  "matched": 53,
+  "linked": 53,
   "unmatched": 20
  },
  "link_fill": {
@@ -312,11 +312,22 @@
     "title": "픽담 주제별 가이드"
    }
   ],
-  "of": 72
+  "of": 73
  },
  "seo": {
-  "cat_set": [],
-  "bc_added": [],
+  "cat_set": [
+   {
+    "id": 1091,
+    "title": "기존 비데 철거하다 물바다 되기 전에 분기밸브 규격부터 확인하는 법",
+    "cat": "비데·욕실"
+   }
+  ],
+  "bc_added": [
+   {
+    "id": 1091,
+    "title": "기존 비데 철거하다 물바다 되기 전에 분기밸브 규격부터 확인하는 법"
+   }
+  ],
   "title_set": [],
   "desc_set": [],
   "romaja_slug": [
@@ -336,13 +347,13 @@
  },
  "sitemap": {
   "checked": true,
-  "urls": 73,
-  "posts": 72,
+  "urls": 74,
+  "posts": 73,
   "missing_n": 0,
   "missing": [],
   "ghost_urls": [],
   "cached_suspect": false,
-  "lastmod_max": "2026-12-24T02:00:08+00:00",
-  "post_modified_max": "2026-12-24T02:00:08"
+  "lastmod_max": "2026-12-25T03:10:31+00:00",
+  "post_modified_max": "2026-12-25T03:05:08"
  }
 }
