@@ -17,7 +17,7 @@
    "cta": "픽담 개별 글",
    "best": {
     "keyword": "자동회전냄비",
-    "volume": 5860,
+    "volume": 5750,
     "comp": "중간",
     "clicks": 251,
     "depth": 8
@@ -47,7 +47,7 @@
    "cta": "픽담 개별 글",
    "best": {
     "keyword": "미니세탁기",
-    "volume": 23160,
+    "volume": 24020,
     "comp": "중간",
     "clicks": 389,
     "depth": 8
@@ -59,7 +59,7 @@
    "cta": "픽담 개별 글",
    "best": {
     "keyword": "크리스마스무드등",
-    "volume": 9970,
+    "volume": 9610,
     "comp": "중간",
     "clicks": 257,
     "depth": 8
@@ -113,7 +113,7 @@
    "cta": "픽담 개별 글",
    "best": {
     "keyword": "음식물쓰레기통",
-    "volume": 17710,
+    "volume": 17280,
     "comp": "중간",
     "clicks": 313,
     "depth": 8
@@ -131,7 +131,7 @@
    "cta": "픽담 개별 글",
    "best": {
     "keyword": "차량용공기청정기",
-    "volume": 8560,
+    "volume": 8180,
     "comp": "중간",
     "clicks": 42,
     "depth": 8
@@ -179,7 +179,7 @@
    "cta": "픽담 개별 글",
    "best": {
     "keyword": "오일스프레이",
-    "volume": 5140,
+    "volume": 4920,
     "comp": "중간",
     "clicks": 183,
     "depth": 8
@@ -197,7 +197,7 @@
    "cta": "픽담 개별 글",
    "best": {
     "keyword": "무선센서등",
-    "volume": 6940,
+    "volume": 6740,
     "comp": "중간",
     "clicks": 125,
     "depth": 8
@@ -263,7 +263,7 @@
    "cta": "픽담 개별 글",
    "best": {
     "keyword": "주방슬라이딩선반",
-    "volume": 2060,
+    "volume": 2010,
     "comp": "중간",
     "clicks": 30,
     "depth": 8
@@ -271,15 +271,9 @@
   },
   {
    "product": "쿠팡추천템",
-   "tier": "교집합",
-   "cta": "픽담 개별 글",
-   "best": {
-    "keyword": "쿠팡추천템",
-    "volume": 1510,
-    "comp": "낮음",
-    "clicks": 5,
-    "depth": 2
-   }
+   "tier": "영상전용",
+   "cta": "쿠팡 직링크",
+   "best": null
   },
   {
    "product": "주방용품",
@@ -287,7 +281,7 @@
    "cta": "픽담 개별 글",
    "best": {
     "keyword": "주방용품",
-    "volume": 8130,
+    "volume": 8050,
     "comp": "중간",
     "clicks": 174,
     "depth": 8
@@ -305,7 +299,7 @@
    "cta": "픽담 개별 글",
    "best": {
     "keyword": "살림",
-    "volume": 2160,
+    "volume": 2140,
     "comp": "중간",
     "clicks": 11,
     "depth": 3
@@ -341,7 +335,7 @@
    "cta": "픽담 개별 글",
    "best": {
     "keyword": "다이소추천템",
-    "volume": 14030,
+    "volume": 14050,
     "comp": "중간",
     "clicks": 21,
     "depth": 1
@@ -359,7 +353,7 @@
    "cta": "픽담 개별 글",
    "best": {
     "keyword": "다이소꿀템",
-    "volume": 7850,
+    "volume": 7890,
     "comp": "낮음",
     "clicks": 14,
     "depth": 1
@@ -395,7 +389,7 @@
    "cta": "픽담 개별 글",
    "best": {
     "keyword": "양념통",
-    "volume": 8430,
+    "volume": 8000,
     "comp": "중간",
     "clicks": 87,
     "depth": 8
@@ -437,7 +431,7 @@
    "cta": "픽담 개별 글",
    "best": {
     "keyword": "전동채칼",
-    "volume": 7430,
+    "volume": 7240,
     "comp": "중간",
     "clicks": 280,
     "depth": 8

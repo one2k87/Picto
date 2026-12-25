@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-25",
   "search_console": {
     "queries": [
       {
@@ -9,11 +9,6 @@
       },
       {
         "query": "can opener vs flute",
-        "clicks": 0,
-        "impressions": 1
-      },
-      {
-        "query": "무드등과 스탠드 조명의 분위기 차이를 비교하고, 아늑한 거실이나 침실에 적합한 제품을 추천해줘",
         "clicks": 0,
         "impressions": 1
       },
@@ -70,7 +65,7 @@
       {
         "query": "정수기 필터 교체",
         "clicks": 0,
-        "impressions": 28
+        "impressions": 25
       },
       {
         "query": "정수기 필터 교체 방법",
@@ -88,11 +83,6 @@
         "impressions": 1
       },
       {
-        "query": "정수기 필터교체",
-        "clicks": 0,
-        "impressions": 1
-      },
-      {
         "query": "정수기필터교체방법",
         "clicks": 0,
         "impressions": 1
@@ -106,10 +96,10 @@
     "pages": [
       {
         "page": "https://pickdam.com/folding-bluetooth-keyboard-fix/",
-        "clicks": 4,
-        "impressions": 8,
-        "ctr": 50.0,
-        "position": 9.5
+        "clicks": 3,
+        "impressions": 7,
+        "ctr": 42.86,
+        "position": 9.6
       },
       {
         "page": "https://pickdam.com/bidet-self-installation-cost-saving-tips/",
@@ -133,13 +123,6 @@
         "position": 25.3
       },
       {
-        "page": "https://pickdam.com/window-insulation-bubble-wrap-windproof-vinyl-comparison/",
-        "clicks": 1,
-        "impressions": 22,
-        "ctr": 4.55,
-        "position": 9.2
-      },
-      {
         "page": "https://pickdam.com/",
         "clicks": 0,
         "impressions": 3,
@@ -156,16 +139,16 @@
       {
         "page": "https://pickdam.com/bedroom-lamp-guide/",
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 2,
         "ctr": 0,
-        "position": 25.5
+        "position": 14.5
       },
       {
         "page": "https://pickdam.com/bidet-self-installation-check-valve/",
         "clicks": 0,
-        "impressions": 33,
+        "impressions": 32,
         "ctr": 0,
-        "position": 50.3
+        "position": 51.9
       },
       {
         "page": "https://pickdam.com/can-opener-comparison-types/",
@@ -191,16 +174,16 @@
       {
         "page": "https://pickdam.com/kitchen-sliding-shelf-guide/",
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 2,
         "ctr": 0,
         "position": 1
       },
       {
         "page": "https://pickdam.com/kitchen-tools-material-guide/",
         "clicks": 0,
-        "impressions": 8,
+        "impressions": 7,
         "ctr": 0,
-        "position": 20.2
+        "position": 20.7
       },
       {
         "page": "https://pickdam.com/new-appliance-installment-plan-comparison/",
@@ -219,9 +202,9 @@
       {
         "page": "https://pickdam.com/single-household-mini-induction-kitchen/",
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 2,
         "ctr": 0,
-        "position": 23
+        "position": 16.5
       },
       {
         "page": "https://pickdam.com/sink-door-hinge-replace-cost/",
@@ -247,43 +230,40 @@
       {
         "page": "https://pickdam.com/water-purifier-filter-replacement-guide-2026/",
         "clicks": 0,
-        "impressions": 42,
+        "impressions": 38,
         "ctr": 0,
-        "position": 50.6
+        "position": 51.3
+      },
+      {
+        "page": "https://pickdam.com/window-insulation-bubble-wrap-windproof-vinyl-comparison/",
+        "clicks": 0,
+        "impressions": 14,
+        "ctr": 0,
+        "position": 10.1
       }
     ],
     "site_form": "sc-domain:pickdam.com",
     "totals": {
       "d28": {
-        "clicks": 8,
-        "impressions": 176,
-        "ctr": 4.55,
-        "position": 31.8
+        "clicks": 6,
+        "impressions": 161,
+        "ctr": 3.73,
+        "position": 32.7
       },
       "d90": {
-        "clicks": 36,
-        "impressions": 1077,
-        "ctr": 3.34,
-        "position": 12.9
+        "clicks": 35,
+        "impressions": 1055,
+        "ctr": 3.32,
+        "position": 13.0
       },
       "prev28": {
-        "clicks": 5,
-        "impressions": 343,
-        "ctr": 1.46,
-        "position": 8.7
+        "clicks": 6,
+        "impressions": 335,
+        "ctr": 1.79,
+        "position": 9.0
       }
     },
     "daily": [
-      {
-        "date": "2026-09-22",
-        "clicks": 1,
-        "impressions": 18
-      },
-      {
-        "date": "2026-09-23",
-        "clicks": 0,
-        "impressions": 7
-      },
       {
         "date": "2026-09-24",
         "clicks": 0,
@@ -728,11 +708,21 @@
         "date": "2026-12-21",
         "clicks": 0,
         "impressions": 2
+      },
+      {
+        "date": "2026-12-22",
+        "clicks": 0,
+        "impressions": 2
+      },
+      {
+        "date": "2026-12-23",
+        "clicks": 0,
+        "impressions": 1
       }
     ],
     "range": {
-      "start": "2026-11-23",
-      "end": "2026-12-21",
+      "start": "2026-11-25",
+      "end": "2026-12-23",
       "days": 28
     }
   }
