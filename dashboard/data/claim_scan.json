@@ -1,16 +1,70 @@
 {
- "at": "2026-12-21 09:30",
+ "at": "2026-12-28 10:21",
  "site": "pickdam.com",
  "days": 30,
  "total": {
-  "posts": 24,
-  "source": 3,
+  "posts": 12,
+  "source": 2,
   "experience": 0,
-  "money": 17,
-  "title_money": 1,
-  "clean": 7
+  "money": 8,
+  "title_money": 0,
+  "clean": 4
  },
  "rows": [
+  {
+   "id": 1091,
+   "date": "2026-12-25",
+   "title": "기존 비데 철거하다 물바다 되기 전에 분기밸브 규격부터 확인하는 법",
+   "link": "https://pickdam.com/bidet-valve-spec-guide/",
+   "title_money": false,
+   "n": {
+    "source": 0,
+    "experience": 0,
+    "money": 0
+   },
+   "ex": {
+    "source": [],
+    "experience": [],
+    "money": []
+   }
+  },
+  {
+   "id": 1079,
+   "date": "2026-12-23",
+   "title": "드럼세탁기 19kg 방문설치 전, 배수관 규격과 직렬 설치 공간 재는 법",
+   "link": "https://pickdam.com/drum-washer-19kg-installation-guide/",
+   "title_money": false,
+   "n": {
+    "source": 0,
+    "experience": 0,
+    "money": 0
+   },
+   "ex": {
+    "source": [],
+    "experience": [],
+    "money": []
+   }
+  },
+  {
+   "id": 1071,
+   "date": "2026-12-21",
+   "title": "전기냄비 용량 2L vs 4L, 식탁 위 전골팬 고를 때 지름부터 재야 하는 이유",
+   "link": "https://pickdam.com/multi-cooker-capacity-coating-guide/",
+   "title_money": false,
+   "n": {
+    "source": 0,
+    "experience": 0,
+    "money": 2
+   },
+   "ex": {
+    "source": [],
+    "experience": [],
+    "money": [
+     "세라믹 코팅 팬은 음식이 잘 눌어붙지 않아 초보자도 쉽게 다룰 수 있으며 가격대도 5만 원에서 8만 원선으로 비교적 저렴하지만, 평균 수명이 1년에서 2년 정도로",
+     "가격대는 기본형의 경우 4만 원대부터 시작하며, 온도 조절 단계가 세밀하고 분리 세척이 가능한 고급형은 12만 원대까지 형성되어 있습니다."
+    ]
+   }
+  },
   {
    "id": 1065,
    "date": "2026-12-18",
@@ -20,7 +74,7 @@
    "n": {
     "source": 1,
     "experience": 0,
-    "money": 1
+    "money": 3
    },
    "ex": {
     "source": [
@@ -28,7 +82,8 @@
     ],
     "experience": [],
     "money": [
-     "교체 비용은 5천 원에서 2만 원 안팎의 부품비만 들어갑니다."
+     "교체 비용은 5천 원에서 2만 원 안팎의 부품비만 들어갑니다.",
+     "비용 및 규격: 부품비 5천 원~2만 원 선, 소요 시간 20~40분"
     ]
    }
   },
@@ -185,290 +240,6 @@
      "가격대 1~2만 원대 보급형에 주로 적용.",
      "IPX7 완전 방수형: 1m 깊이에서 30분 보호가 가능하나, 고무 마개를 단단히 닫은 상태에서만 유효하며 3~5만 원대 제품군에 탑재."
     ]
-   }
-  },
-  {
-   "id": 982,
-   "date": "2026-11-27",
-   "title": "3만 원으로 해결하는 무선물걸레청소기 배터리 수명, 교체 비용과 새 제품 고르는 기준",
-   "link": "https://pickdam.com/vacuum-replacement-criteria/",
-   "title_money": true,
-   "n": {
-    "source": 0,
-    "experience": 0,
-    "money": 3
-   },
-   "ex": {
-    "source": [],
-    "experience": [],
-    "money": [
-     "무선물걸레청소기 배터리 교체 비용은 사설 또는 호환 부품 활용 시 3만~5만 원대(2026년 물가 기준 변동 가능)로 신품 구매보다 저렴합니다.",
-     "무선물걸레청소기 배터리 수명이 다했을 때 사설 수리 비용은 대략 3만~5만 원대(2026년 물가 기준 변동 가능)이며, 분리형인지 일체형인지에 따라 공임비와 수리"
-    ]
-   }
-  },
-  {
-   "id": 970,
-   "date": "2026-11-25",
-   "title": "무전원 비데 vs 방문설치 렌탈, 유지비 따지기 전에 수압부터 확인해야 하는 이유",
-   "link": "https://pickdam.com/manual-bidet-vs-installed-bidet-cost/",
-   "title_money": false,
-   "n": {
-    "source": 0,
-    "experience": 0,
-    "money": 0
-   },
-   "ex": {
-    "source": [],
-    "experience": [],
-    "money": []
-   }
-  },
-  {
-   "id": 951,
-   "date": "2026-11-23",
-   "title": "세탁기 24개월 할부 vs 렌탈, 총액으로 따지면 어느 쪽이 쌀까",
-   "link": "https://pickdam.com/washer-rental-vs-installment-comparison/",
-   "title_money": false,
-   "n": {
-    "source": 0,
-    "experience": 0,
-    "money": 4
-   },
-   "ex": {
-    "source": [],
-    "experience": [],
-    "money": [
-     "예를 들어 약 80만 원짜리 제품이면 무이자 기준 월 3만 3천 원 안팎이고, 이자가 붙는 할부라면 그만큼 총액이 늘어납니다.",
-     "냉장고 렌탈 사은품으로 소형 가전이나 상품권을 받더라도, 의무 사용 기간인 3년 동안 내는 총 렌탈료가 인터넷 최저가 구매가보다 20만 원 이상 높다면 손해입니다"
-    ]
-   }
-  },
-  {
-   "id": 947,
-   "date": "2026-11-23",
-   "title": "이번 주 유행템 5가지 (11월 23일 집계)",
-   "link": "https://pickdam.com/weekly-trend-20261123/",
-   "title_money": false,
-   "n": {
-    "source": 0,
-    "experience": 0,
-    "money": 0
-   },
-   "ex": {
-    "source": [],
-    "experience": [],
-    "money": []
-   }
-  },
-  {
-   "id": 925,
-   "date": "2026-11-23",
-   "title": "탄소매트 퀸, 지금 얼마에 살 수 있나 (가격·배송 정리)",
-   "link": "https://pickdam.com/trend-carbon-mat/",
-   "title_money": false,
-   "n": {
-    "source": 0,
-    "experience": 0,
-    "money": 1
-   },
-   "ex": {
-    "source": [],
-    "experience": [],
-    "money": [
-     "귀뚜라미는 11월 20일에 227,640원이었는데 이틀 만에 197,100원으로 30,540원 내렸고, 나비엔은 277,070원에서 284,280원으로 7,210"
-    ]
-   }
-  },
-  {
-   "id": 924,
-   "date": "2026-11-23",
-   "title": "접이식 계량스푼, 지금 얼마에 살 수 있나 (가격·배송 정리)",
-   "link": "https://pickdam.com/trend-folding-measuring-spoon/",
-   "title_money": false,
-   "n": {
-    "source": 0,
-    "experience": 0,
-    "money": 0
-   },
-   "ex": {
-    "source": [],
-    "experience": [],
-    "money": []
-   }
-  },
-  {
-   "id": 923,
-   "date": "2026-11-23",
-   "title": "도마 가위, 지금 얼마에 살 수 있나 (가격·배송 정리)",
-   "link": "https://pickdam.com/trend-cutting-board-scissors/",
-   "title_money": false,
-   "n": {
-    "source": 0,
-    "experience": 0,
-    "money": 2
-   },
-   "ex": {
-    "source": [],
-    "experience": [],
-    "money": [
-     "캠핑 및 야외 활동 중심이라면: 부피가 작고 전용 케이스나 잠금 장치가 포함된 5,000원~7,000원대 모델을 선택하는 것이 유리합니다.",
-     "가정 내 상시 조리용이라면: 세척 주기 1주일 이내, 날 분리형 구조를 갖춘 10,000원대 이상의 제품이 위생 관리에 적합합니다."
-    ]
-   }
-  },
-  {
-   "id": 922,
-   "date": "2026-11-23",
-   "title": "자동 섞이는 컵, 지금 얼마에 살 수 있나 (가격·배송 정리)",
-   "link": "https://pickdam.com/trend-auto-mix-cup/",
-   "title_money": false,
-   "n": {
-    "source": 0,
-    "experience": 0,
-    "money": 2
-   },
-   "ex": {
-    "source": [],
-    "experience": [],
-    "money": [
-     "가격대는 12,000원~18,000원 사이가 일반적입니다.",
-     "가격대는 25,000원~35,000원 선을 형성합니다."
-    ]
-   }
-  },
-  {
-   "id": 921,
-   "date": "2026-11-23",
-   "title": "자동 디스펜서, 지금 얼마에 살 수 있나 (가격·배송 정리)",
-   "link": "https://pickdam.com/trend-auto-dispenser/",
-   "title_money": false,
-   "n": {
-    "source": 0,
-    "experience": 0,
-    "money": 0
-   },
-   "ex": {
-    "source": [],
-    "experience": [],
-    "money": []
-   }
-  },
-  {
-   "id": 901,
-   "date": "2026-11-23",
-   "title": "미니 식기세척기 3인용, 무동력 회전 모델과 온수 가열 기능 제품 중 어떤 게 전기료와 세척력에서 유리할까",
-   "link": "https://pickdam.com/mini-dishwasher-3pin-comparison/",
-   "title_money": false,
-   "n": {
-    "source": 0,
-    "experience": 0,
-    "money": 2
-   },
-   "ex": {
-    "source": [],
-    "experience": [],
-    "money": [
-     "가격대는 2026년 현재 무동력 회전 타입이 20만~35만 원대, 온수 가열 타입이 35만~60만 원대로 형성되어 있습니다.",
-     "하루 1~2회 꾸준히 쓰면 일반 모델보다 월 전기세가 3천 원에서 5천 원 정도 더 나올 수 있습니다."
-    ]
-   }
-  },
-  {
-   "id": 877,
-   "date": "2026-11-23",
-   "title": "탄소매트 퀸 톱3 비교 — 가격·배송·차이점",
-   "link": "https://pickdam.com/trend-carbon-mat-top3/",
-   "title_money": false,
-   "n": {
-    "source": 0,
-    "experience": 0,
-    "money": 3
-   },
-   "ex": {
-    "source": [],
-    "experience": [],
-    "money": [
-     "귀뚜라미는 11월 20일에 227,640원이었는데 이틀 만에 197,100원으로 30,540원 내렸고, 나비엔은 277,070원에서 284,280원으로 7,210",
-     "예산이 15만 원 이하이거나 가성비가 최우선이라면: 일신한일의료기 제품과 같이 상품평이 많고 가격부담이 적은 모델을 선택하세요."
-    ]
-   }
-  },
-  {
-   "id": 876,
-   "date": "2026-11-23",
-   "title": "접이식 계량스푼 톱3 비교 — 가격·배송·차이점",
-   "link": "https://pickdam.com/trend-folding-measuring-spoon-top3/",
-   "title_money": false,
-   "n": {
-    "source": 0,
-    "experience": 0,
-    "money": 4
-   },
-   "ex": {
-    "source": [],
-    "experience": [],
-    "money": [
-     "접이식 제품을 구매할 때 상세페이지의 할인율(예: 60%~78% 할인)만 보고 충동적으로 구매했다가 접히는 힌지 부위가 2주~4주 만에 마모되는 실수를 자주 합니",
-     "실측형 스펙으로 소재 두께가 최소 1.5mm 이상인지, 고정 락(Lock) 기능이 튼튼한지 확인하지 않으면 설거지 과정에서 이탈하거나 파손되어 결국 재구매 비용("
-    ]
-   }
-  },
-  {
-   "id": 875,
-   "date": "2026-11-23",
-   "title": "도마 가위 톱3 비교 — 가격·배송·차이점",
-   "link": "https://pickdam.com/trend-cutting-board-scissors-top3/",
-   "title_money": false,
-   "n": {
-    "source": 0,
-    "experience": 0,
-    "money": 1
-   },
-   "ex": {
-    "source": [],
-    "experience": [],
-    "money": [
-     "단순 커팅 및 캠핑용: 무게가 가볍고 5,490원대의 저렴한 가격대를 원한다면 K405 모델을 선택하세요."
-    ]
-   }
-  },
-  {
-   "id": 874,
-   "date": "2026-11-23",
-   "title": "자동 섞이는 컵 톱3 비교 — 가격·배송·차이점",
-   "link": "https://pickdam.com/trend-auto-mix-cup-top3/",
-   "title_money": false,
-   "n": {
-    "source": 1,
-    "experience": 0,
-    "money": 1
-   },
-   "ex": {
-    "source": [
-     "관련 공식 자료는 아래에서 확인할 수 있습니다."
-    ],
-    "experience": [],
-    "money": [
-     "책상 위에서 커피나 가루 차를 탈 용도라면: 온도가 표시되고 크기가 적당한 17,900원대의 ROYAI ONE 제품이 유리합니다."
-    ]
-   }
-  },
-  {
-   "id": 873,
-   "date": "2026-11-23",
-   "title": "자동 디스펜서 톱3 비교 — 가격·배송·차이점",
-   "link": "https://pickdam.com/trend-auto-dispenser-top3/",
-   "title_money": false,
-   "n": {
-    "source": 0,
-    "experience": 0,
-    "money": 0
-   },
-   "ex": {
-    "source": [],
-    "experience": [],
-    "money": []
    }
   }
  ]
