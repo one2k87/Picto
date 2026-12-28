@@ -8,14 +8,14 @@
  "apply_trace": [
   {
    "stage": "진입",
-   "title": "기존 비데 철거하다 물바다 되기 전에 분기밸브 규격",
+   "title": "현관 센서등 무선, 24시간 작동 시 월 500원 ",
    "enabled": false,
    "widget_len": 211,
    "h2": 6
   },
   {
    "stage": "중단:enabled=False",
-   "title": "기존 비데 철거하다 물바다 되기 전에 분기밸브 규격",
+   "title": "현관 센서등 무선, 24시간 작동 시 월 500원 ",
    "enabled": false,
    "widget_len": 211,
    "h2": 6

@@ -1,12 +1,7 @@
 {
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-28",
   "search_console": {
     "queries": [
-      {
-        "query": "히트펌프 미니건조기",
-        "clicks": 1,
-        "impressions": 1
-      },
       {
         "query": "can opener vs flute",
         "clicks": 0,
@@ -65,25 +60,15 @@
       {
         "query": "정수기 필터 교체",
         "clicks": 0,
-        "impressions": 25
-      },
-      {
-        "query": "정수기 필터 교체 방법",
-        "clicks": 0,
-        "impressions": 1
+        "impressions": 22
       },
       {
         "query": "정수기 필터 교체 주기",
         "clicks": 0,
-        "impressions": 7
+        "impressions": 6
       },
       {
         "query": "정수기 필터 자가교체",
-        "clicks": 0,
-        "impressions": 1
-      },
-      {
-        "query": "정수기필터교체방법",
         "clicks": 0,
         "impressions": 1
       },
@@ -104,9 +89,9 @@
       {
         "page": "https://pickdam.com/bidet-self-installation-cost-saving-tips/",
         "clicks": 1,
-        "impressions": 3,
-        "ctr": 33.33,
-        "position": 6.3
+        "impressions": 2,
+        "ctr": 50.0,
+        "position": 4.5
       },
       {
         "page": "https://pickdam.com/entryway-sensor-light-electricity-cost/",
@@ -116,18 +101,11 @@
         "position": 14.3
       },
       {
-        "page": "https://pickdam.com/mini-dryer-electricity-cost-2026/",
-        "clicks": 1,
-        "impressions": 3,
-        "ctr": 33.33,
-        "position": 25.3
-      },
-      {
         "page": "https://pickdam.com/",
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 4,
         "ctr": 0,
-        "position": 3.3
+        "position": 3.2
       },
       {
         "page": "https://pickdam.com/bathroom-mini/",
@@ -146,9 +124,9 @@
       {
         "page": "https://pickdam.com/bidet-self-installation-check-valve/",
         "clicks": 0,
-        "impressions": 32,
+        "impressions": 31,
         "ctr": 0,
-        "position": 51.9
+        "position": 53.4
       },
       {
         "page": "https://pickdam.com/can-opener-comparison-types/",
@@ -160,9 +138,9 @@
       {
         "page": "https://pickdam.com/door-draft-stopper-guide-2026/",
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 3,
         "ctr": 0,
-        "position": 3.2
+        "position": 1.7
       },
       {
         "page": "https://pickdam.com/food-waste-disposer-deodorizing-filter-replacement/",
@@ -174,37 +152,37 @@
       {
         "page": "https://pickdam.com/kitchen-sliding-shelf-guide/",
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 1,
         "ctr": 0,
         "position": 1
       },
       {
         "page": "https://pickdam.com/kitchen-tools-material-guide/",
         "clicks": 0,
-        "impressions": 7,
+        "impressions": 8,
         "ctr": 0,
-        "position": 20.7
+        "position": 19.4
+      },
+      {
+        "page": "https://pickdam.com/mini-dryer-electricity-cost-2026/",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 6
       },
       {
         "page": "https://pickdam.com/new-appliance-installment-plan-comparison/",
         "clicks": 0,
-        "impressions": 11,
+        "impressions": 12,
         "ctr": 0,
-        "position": 4.4
-      },
-      {
-        "page": "https://pickdam.com/one-person-food-disposer-install/",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 18
+        "position": 4.9
       },
       {
         "page": "https://pickdam.com/single-household-mini-induction-kitchen/",
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 1,
         "ctr": 0,
-        "position": 16.5
+        "position": 10
       },
       {
         "page": "https://pickdam.com/sink-door-hinge-replace-cost/",
@@ -223,62 +201,47 @@
       {
         "page": "https://pickdam.com/washer-rental-vs-installment-comparison/",
         "clicks": 0,
-        "impressions": 13,
+        "impressions": 12,
         "ctr": 0,
-        "position": 61.8
+        "position": 61.2
       },
       {
         "page": "https://pickdam.com/water-purifier-filter-replacement-guide-2026/",
         "clicks": 0,
-        "impressions": 38,
+        "impressions": 32,
         "ctr": 0,
-        "position": 51.3
+        "position": 50.0
       },
       {
         "page": "https://pickdam.com/window-insulation-bubble-wrap-windproof-vinyl-comparison/",
         "clicks": 0,
-        "impressions": 14,
+        "impressions": 17,
         "ctr": 0,
-        "position": 10.1
+        "position": 9.4
       }
     ],
     "site_form": "sc-domain:pickdam.com",
     "totals": {
       "d28": {
-        "clicks": 6,
-        "impressions": 161,
-        "ctr": 3.73,
-        "position": 32.7
+        "clicks": 5,
+        "impressions": 153,
+        "ctr": 3.27,
+        "position": 31.1
       },
       "d90": {
         "clicks": 35,
-        "impressions": 1055,
+        "impressions": 1053,
         "ctr": 3.32,
-        "position": 13.0
+        "position": 12.9
       },
       "prev28": {
         "clicks": 6,
-        "impressions": 335,
-        "ctr": 1.79,
-        "position": 9.0
+        "impressions": 298,
+        "ctr": 2.01,
+        "position": 10.3
       }
     },
     "daily": [
-      {
-        "date": "2026-09-24",
-        "clicks": 0,
-        "impressions": 5
-      },
-      {
-        "date": "2026-09-25",
-        "clicks": 0,
-        "impressions": 3
-      },
-      {
-        "date": "2026-09-26",
-        "clicks": 0,
-        "impressions": 3
-      },
       {
         "date": "2026-09-27",
         "clicks": 0,
@@ -718,11 +681,26 @@
         "date": "2026-12-23",
         "clicks": 0,
         "impressions": 1
+      },
+      {
+        "date": "2026-12-24",
+        "clicks": 0,
+        "impressions": 2
+      },
+      {
+        "date": "2026-12-25",
+        "clicks": 0,
+        "impressions": 1
+      },
+      {
+        "date": "2026-12-26",
+        "clicks": 0,
+        "impressions": 6
       }
     ],
     "range": {
-      "start": "2026-11-25",
-      "end": "2026-12-23",
+      "start": "2026-11-28",
+      "end": "2026-12-26",
       "days": 28
     }
   }
