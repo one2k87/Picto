@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T10:48:20",
+ "updated_at": "2026-12-28T11:54:45",
  "site": "https://pickdam.com",
  "checked": 13,
  "indexed": 5,
@@ -9,7 +9,7 @@
  "intended": 13,
  "posts_diag": {
   "http": 200,
-  "body_head": "[{\"modified\":\"2026-12-28T10:45:12\",\"link\":\"https:\\/\\/pickdam.com\\/wireless-motion-sensor-light-compare\\/\"},{\"modified\":\""
+  "body_head": "[{\"modified\":\"2026-12-28T10:49:21\",\"link\":\"https:\\/\\/pickdam.com\\/wireless-motion-sensor-light-compare\\/\"},{\"modified\":\""
  },
  "posts_n": 74,
  "results": [
@@ -17,12 +17,12 @@
    "url": "https://pickdam.com/",
    "verdict": "PASS",
    "state": "Submitted and indexed",
-   "lastCrawl": "2026-12-23"
+   "lastCrawl": "2026-12-28"
   },
   {
    "url": "https://pickdam.com/wireless-motion-sensor-light-compare/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
@@ -58,7 +58,7 @@
   {
    "url": "https://pickdam.com/front-door-gasket-replacement-self-repair/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -88,7 +88,7 @@
   {
    "url": "https://pickdam.com/wireless-sensor-light-maintenance-cost/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   }
  ],
@@ -102,7 +102,7 @@
   {
    "url": "https://pickdam.com/privacy-policy/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
