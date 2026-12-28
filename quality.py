@@ -10,6 +10,7 @@ quality.py - 발행 전 자동 품질 게이트 (애드센스 '대량 저품질'
 '생성 로직 어디를 고쳐야 하는가'를 파악하는 용도로만 쓴다.
 """
 
+import os
 import re
 
 # 보류 사유 코드 → (분류, 사람이 읽는 설명, 자동 조치 힌트)
@@ -221,6 +222,29 @@ def autofix(article):
     return n, hit
 
 
+# ── 제목 금액 차단 (2026-12-28 신설, 기본 꺼짐) ─────────────────────────
+# 왜: 「제목에 금액을 넣지 말라」는 지시문만으로는 안 막혔다 — 11/27 #982 「3만 원으로 해결하는…」,
+#     12/28 #1097 「월 500원 전기료…」. 제목의 금액은 근거를 달 자리가 없고 가장 눈에 띈다.
+# 켜는 법: 환경변수 TITLE_MONEY_GUARD=1 또는 config safety.block_title_money=true.
+# 켜면: 제목에 금액이 있으면 「보류」가 되고, main.py 의 구제 재작성이 제목을 새로 짓는다.
+#       재작성 2회에도 금액이 남으면 그 글은 폐기된다(그날 발행이 0편이 될 수 있다 — 그래서 기본은 꺼 둔다).
+_T_NUM = r"\d[\d,.]*\s*(?:천|만|억)?(?:\s*\d*\s*천)?"
+# 「원」 뒤에 붙어 다른 낱말이 되는 경우(원인·원룸·원리…)는 금액이 아니다.
+_TITLE_MONEY = re.compile(_T_NUM + r"\s*원(?![인룸리칙래본터형통목단격료두])")
+
+
+def title_money(title):
+    """제목에 박힌 금액 표현을 돌려준다. 없으면 빈 문자열."""
+    m = _TITLE_MONEY.search(title or "")
+    return m.group(0).strip() if m else ""
+
+
+def _title_money_guard_on(safety):
+    if (safety or {}).get("block_title_money"):
+        return True
+    return (os.getenv("TITLE_MONEY_GUARD") or "").strip().lower() in ("1", "true", "yes", "on")
+
+
 def check(article, other_texts, safety, recent=None):
     """(ok: bool, reason: str) 반환.
 
@@ -262,6 +286,12 @@ def check(article, other_texts, safety, recent=None):
         # 1) 상투적 제목 표현
         if sum(1 for c in _TITLE_CLICHE if c in title) >= 1 and safety.get("block_title_cliche", True):
             reasons.append("제목템플릿(상투표현)")
+
+        # 1-2) 제목 금액(기본 꺼짐 — 위 「제목 금액 차단」 설명 참고)
+        if _title_money_guard_on(safety):
+            _tm = title_money(title)
+            if _tm:
+                reasons.append(f"제목금액({_tm}) — 제목에서 금액·절감액을 빼고 규격·조건·기간으로 바꿀 것")
 
         # 2) 최근 글과 제목 어미 중복
         recent = recent or []

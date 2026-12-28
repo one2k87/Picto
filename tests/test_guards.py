@@ -272,6 +272,35 @@ def test_trend_report_skips_instead_of_failing_when_links_short():
             setattr(w, k, v)
 
 
+# ── 제목 금액 차단 ─────────────────────────────────────────────────
+def test_title_money_guard_is_off_by_default_and_blocks_when_on():
+    """기본은 꺼져 있어 발행 흐름이 그대로다. 켜면 제목의 금액이 보류 사유가 된다(12/28)."""
+    import quality
+    assert quality.title_money("현관 센서등 무선, 24시간 작동 시 월 500원 전기료 vs 3개월마다 건전지 교체") == "500원"
+    assert quality.title_money("3만 원으로 해결하는 무선물걸레청소기 배터리 수명") == "3만 원"
+    assert quality.title_money("전기료 월 500원가량 드는 센서등") == "500원"
+    for t in ("원룸 3단 분리수거함 가로폭 25cm vs 35cm", "세탁기 소음 3 원인과 해결",
+              "드럼세탁기 19kg 방문설치 전, 배수관 규격 재는 법", "2026년 9월 4인 가족 기준 설치 전략"):
+        assert quality.title_money(t) == "", t
+    art = {"title": "미니 건조기, 초기 40만 원 더 주고 히트펌프식 사는 이유", "keyword": "미니 건조기",
+           "html": "<p>" + "본문 " * 50 + "</p>"}
+    saved = os.environ.pop("TITLE_MONEY_GUARD", None)
+    try:
+        ok, reason = quality.check(dict(art), [], {})
+        assert "제목금액" not in reason                      # 기본: 꺼짐
+        ok, reason = quality.check(dict(art), [], {"block_title_money": True})
+        assert not ok and "제목금액(40만 원)" in reason      # 설정으로 켬
+        os.environ["TITLE_MONEY_GUARD"] = "1"
+        ok, reason = quality.check(dict(art), [], {})
+        assert "제목금액(40만 원)" in reason                 # 환경변수로 켬
+        ok, reason = quality.check(dict(art, title="미니 건조기 히트펌프식, 설치 공간 60cm부터 재야 하는 이유"), [], {})
+        assert "제목금액" not in reason                      # 켜도 금액 없는 제목은 통과
+    finally:
+        os.environ.pop("TITLE_MONEY_GUARD", None)
+        if saved is not None:
+            os.environ["TITLE_MONEY_GUARD"] = saved
+
+
 if __name__ == "__main__":
     fails = 0
     for name, fn in sorted(globals().items()):
