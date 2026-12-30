@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T11:20:46",
+ "updated_at": "2026-12-30T12:33:45",
  "site": "https://pickdam.com",
  "checked": 13,
  "indexed": 6,
@@ -9,7 +9,7 @@
  "intended": 13,
  "posts_diag": {
   "http": 200,
-  "body_head": "[{\"modified\":\"2026-12-30T11:17:46\",\"link\":\"https:\\/\\/pickdam.com\\/mini-dryer-heatpump-cost-saving\\/\"},{\"modified\":\"2026-"
+  "body_head": "[{\"modified\":\"2026-12-30T11:21:39\",\"link\":\"https:\\/\\/pickdam.com\\/mini-dryer-heatpump-cost-saving\\/\"},{\"modified\":\"2026-"
  },
  "posts_n": 75,
  "results": [
@@ -22,7 +22,7 @@
   {
    "url": "https://pickdam.com/mini-dryer-heatpump-cost-saving/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -52,7 +52,7 @@
   {
    "url": "https://pickdam.com/drum-washer-19kg-installation-guide/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
@@ -70,19 +70,19 @@
   {
    "url": "https://pickdam.com/front-door-gasket-replacement-self-repair/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
    "url": "https://pickdam.com/auto-dispenser-cleaning-battery/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
    "url": "https://pickdam.com/coupang-kitchen-items-guide/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
@@ -102,7 +102,7 @@
   {
    "url": "https://pickdam.com/privacy-policy/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
