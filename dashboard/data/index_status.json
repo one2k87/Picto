@@ -1,17 +1,17 @@
 {
- "updated_at": "2026-12-28T11:54:45",
+ "updated_at": "2026-12-30T11:20:46",
  "site": "https://pickdam.com",
  "checked": 13,
- "indexed": 5,
+ "indexed": 6,
  "ghosts": [],
  "site_form": "sc-domain:pickdam.com",
  "form_err": "https://pickdam.com/ → <HttpError 403 when requesting https://searchconsole.googleapis.com/v1/urlInspection/index:inspect?alt=json returned \"You do not own this site, or the inspected",
  "intended": 13,
  "posts_diag": {
   "http": 200,
-  "body_head": "[{\"modified\":\"2026-12-28T10:49:21\",\"link\":\"https:\\/\\/pickdam.com\\/wireless-motion-sensor-light-compare\\/\"},{\"modified\":\""
+  "body_head": "[{\"modified\":\"2026-12-30T11:17:46\",\"link\":\"https:\\/\\/pickdam.com\\/mini-dryer-heatpump-cost-saving\\/\"},{\"modified\":\"2026-"
  },
- "posts_n": 74,
+ "posts_n": 75,
  "results": [
   {
    "url": "https://pickdam.com/",
@@ -20,9 +20,21 @@
    "lastCrawl": "2026-12-28"
   },
   {
-   "url": "https://pickdam.com/wireless-motion-sensor-light-compare/",
+   "url": "https://pickdam.com/mini-dryer-heatpump-cost-saving/",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
+   "lastCrawl": ""
+  },
+  {
+   "url": "https://pickdam.com/window-insulation-bubble-wrap-windproof-vinyl-comparison/",
+   "verdict": "PASS",
+   "state": "Submitted and indexed",
+   "lastCrawl": "2026-12-22"
+  },
+  {
+   "url": "https://pickdam.com/wireless-motion-sensor-light-compare/",
+   "verdict": "NEUTRAL",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -58,7 +70,7 @@
   {
    "url": "https://pickdam.com/front-door-gasket-replacement-self-repair/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
@@ -78,18 +90,6 @@
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "lastCrawl": "2026-10-31"
-  },
-  {
-   "url": "https://pickdam.com/auto-mixing-cup-battery-waterproof/",
-   "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
-   "lastCrawl": ""
-  },
-  {
-   "url": "https://pickdam.com/wireless-sensor-light-maintenance-cost/",
-   "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
-   "lastCrawl": ""
   }
  ],
  "extra": [
@@ -102,7 +102,7 @@
   {
    "url": "https://pickdam.com/privacy-policy/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
