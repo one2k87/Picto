@@ -1,23 +1,29 @@
 {
- "updated_at": "2027-01-01T11:15:17",
+ "updated_at": "2027-01-01T12:51:47",
  "site": "https://pickdam.com",
- "checked": 11,
+ "checked": 12,
  "indexed": 6,
  "ghosts": [],
  "site_form": "sc-domain:pickdam.com",
  "form_err": "https://pickdam.com/ → <HttpError 403 when requesting https://searchconsole.googleapis.com/v1/urlInspection/index:inspect?alt=json returned \"You do not own this site, or the inspected",
- "intended": 11,
+ "intended": 12,
  "posts_diag": {
   "http": 200,
-  "body_head": "[{\"modified\":\"2026-12-31T11:00:49\",\"link\":\"https:\\/\\/pickdam.com\\/lp-retro-magnet-kitchen-interior\\/\"},{\"modified\":\"2026"
+  "body_head": "[{\"modified\":\"2027-01-01T12:48:54\",\"link\":\"https:\\/\\/pickdam.com\\/all-in-one-kitchen-scissors-cleaning-standard\\/\"},{\"mo"
  },
- "posts_n": 75,
+ "posts_n": 76,
  "results": [
   {
    "url": "https://pickdam.com/",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "lastCrawl": "2026-12-28"
+  },
+  {
+   "url": "https://pickdam.com/all-in-one-kitchen-scissors-cleaning-standard/",
+   "verdict": "NEUTRAL",
+   "state": "URL is unknown to Google",
+   "lastCrawl": ""
   },
   {
    "url": "https://pickdam.com/lp-retro-magnet-kitchen-interior/",
@@ -28,7 +34,7 @@
   {
    "url": "https://pickdam.com/mini-dryer-heatpump-cost-saving/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -40,7 +46,7 @@
   {
    "url": "https://pickdam.com/wireless-motion-sensor-light-compare/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -70,7 +76,7 @@
   {
    "url": "https://pickdam.com/multi-cooker-capacity-coating-guide/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {

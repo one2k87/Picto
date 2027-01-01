@@ -1,41 +1,39 @@
 {
-  "updated_at": "2027-01-01T11:12:40+09:00",
+  "updated_at": "2027-01-01T12:49:01+09:00",
   "last_run": {
-    "at": "2027-01-01T11:12:40+09:00",
+    "at": "2027-01-01T12:49:01+09:00",
     "ok": true,
     "articles": 1,
-    "published": 0,
+    "published": 1,
     "draft": 0,
-    "held": 1,
+    "held": 0,
     "failed": 0,
-    "duration_s": 59,
+    "duration_s": 78,
     "cost": {
-      "month_krw": 84,
-      "llm_calls": 6
+      "month_krw": 168,
+      "llm_calls": 13
     },
-    "health_bad": [
-      "wordpress"
-    ],
+    "health_bad": [],
     "image_errors": []
   },
   "health": {
     "gemini": {
-      "last_ok": "2027-01-01T11:12:40+09:00"
+      "last_ok": "2027-01-01T12:48:59+09:00"
     },
     "wordpress": {
-      "last_ok": "2026-12-30T11:17:45+09:00"
+      "last_ok": "2027-01-01T12:48:53+09:00"
     },
     "indexnow": {
-      "last_ok": "2026-12-30T11:17:52+09:00"
+      "last_ok": "2027-01-01T12:49:01+09:00"
     }
   },
   "usage": {
     "month": "2027-01",
-    "llm_calls": 6,
-    "image_paid": 3,
+    "llm_calls": 13,
+    "image_paid": 6,
     "image_free": 0,
-    "est_cost_krw": 84,
+    "est_cost_krw": 168,
     "free_llm_daily": 1000,
-    "llm_today": 6
+    "llm_today": 7
   }
 }

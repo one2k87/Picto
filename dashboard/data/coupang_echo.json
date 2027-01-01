@@ -8,17 +8,17 @@
  "apply_trace": [
   {
    "stage": "진입",
-   "title": "3만 원대 자동 회전 믹스컵 충전식, 2주 만에 고",
+   "title": "주방 만능가위 20cm vs 25cm, 분해 세척 ",
    "enabled": false,
    "widget_len": 211,
-   "h2": 6
+   "h2": 5
   },
   {
    "stage": "중단:enabled=False",
-   "title": "3만 원대 자동 회전 믹스컵 충전식, 2주 만에 고",
+   "title": "주방 만능가위 20cm vs 25cm, 분해 세척 ",
    "enabled": false,
    "widget_len": 211,
-   "h2": 6
+   "h2": 5
   }
  ]
 }
